@@ -45,7 +45,7 @@ ok('工具条有格式刷按钮', /id="mbFmtBrush"[^>]*onclick="Mistake\.toggleB
 ok('工具条有正文（仅取消标题）按钮', has(HTML, "Mistake.applyFmt('plainBlock')"));
 ok('工具条有行内/块公式按钮', has(HTML, "Mistake.insertFormula('inline')") && has(HTML, "Mistake.insertFormula('block')"));
 ok('格式刷取粗斜体/字色/高亮/H1·H2', ['function toggleBrush', 'function captureFormat', 'f.bold', 'f.italic', 'f.color', 'f.bg', "f.block = el.tagName"].every(t => has(JS, t)));
-ok('格式刷套用 H1/H2 与 applyFmt 同源（styleWithCSS=false）', has(JS, "execFmt('formatBlock', f.block, false)"));
+ok('格式刷套用 H1/H2 与 applyFmt 同源（手改 DOM，不靠 execCommand）', has(JS, "setBlockTag(ctx.ed, f.block, ctx.range.cloneRange())") && !has(JS, "execFmt('formatBlock'"));
 ok('粗斜体只叠加源已有的格式（保护目标加粗）', has(JS, "document.queryCommandState(cmd)") && has(JS, "if (f.bold) setToggle('bold', true)") && !has(JS, "setToggle('bold', !!f.bold)"));
 ok('格式刷绝不调用 removeFormat', !has(JS, "execFmt('removeFormat'"));
 ok('格式刷套用后保持激活（可连续刷）', has(JS, "// 注意：这里刻意不 clearBrush()，否则格式刷只能用一次"));
@@ -67,7 +67,8 @@ ok('两栏全收正文放到 1340', has(NOTES_CSS, 'body.toc-collapsed.side-coll
 ok('公式块保留横向滚动兜底（变宽不截断）', has(NOTES_CSS, '.katex-display { margin: 28px 0; overflow-x: auto; overflow-y: hidden;') && has(NOTES_CSS, '.md-math { margin: 26px 0; overflow-x: auto; overflow-y: hidden;'));
 ok('易错本隐藏右栏目录与收起按钮', /body\.mb-open \.toc,\s*body\.mb-open \.toc-collapse \{ display: none !important; \}/.test(CSS));
 ok('易错本 mbView 无条件占满右缘', has(CSS, 'body.mb-open #mbView { margin-right: 0; }'));
-ok('正文按钮只 formatBlock P 不 removeFormat', /cmd === 'plainBlock'\) document\.execCommand\('formatBlock', false, 'P'\);[^\\n]*/.test(JS) && !/cmd === 'plainBlock'\)[^\\n]*removeFormat/.test(JS));
+ok('正文按钮只改块级为 P 不 removeFormat', /cmd === 'plainBlock'\) \{ setBlockTag\(ed, 'P', range\); return; \}/.test(JS) && !/cmd === 'plainBlock'\)[^\\n]*removeFormat/.test(JS));
+ok('空格：编辑器/预览/卡片用 pre-wrap，序列化不再写 nbsp', /\.mb-editor \{[^}]*white-space: pre-wrap;/.test(CSS) && /\.mb-preview \{[^}]*white-space: pre-wrap;/.test(CSS) && /\.mb-card-body \{[^}]*white-space: pre-wrap;/.test(CSS) && has(JS, "replace(/\\u00A0/g, ' ')") && !has(JS, "replace(/ {2,}/g"));
 ok('标题内部行内格式不再被丢弃', has(JS, 'run(ch, nc0, nh0, nb0, ni0)'));
 ok('格式刷高亮态样式存在', has(CSS, '.mb-toolbar button.on'));
 ok('图片点击不再新开标签页，改走放大遮罩', !has(JS, 'window.open(img.src') && has(JS, 'window.openLightbox') && has(JS, 'function bindZoom'));
@@ -224,7 +225,7 @@ saveP.then(() => {
             M.toggleBrush();
             const brushNames = fmtCalls.map(x => x[0]);
             ok('格式刷不清目标旧格式（加粗不会被抹）', !brushNames.includes('removeFormat'));
-            ok('格式刷套用源标题 H1（同源 formatBlock）', fmtCalls.some(x => x[0] === 'formatBlock' && x[1] === 'H1'));
+            ok('格式刷套用源标题 H1（手改 DOM）', !!ed2.querySelector('h1') && !ed2.querySelector('h2') && !fmtCalls.some(x => x[0] === 'formatBlock'));
             ok('格式刷套用加粗', brushNames.includes('bold'));
             ok('格式刷套用字色', fmtCalls.some(x => x[0] === 'foreColor' && x[1] === '#c0392b'));
             ok('格式刷套用高亮', fmtCalls.some(x => x[0] === 'hiliteColor' && x[1] === '#ffe8b8'));
@@ -235,7 +236,7 @@ saveP.then(() => {
             fmtCalls.length = 0;
             M.applyFmt('plainBlock');
             const plainNames = fmtCalls.map(x => x[0]);
-            ok('正文按钮只回 P', fmtCalls.some(x => x[0] === 'formatBlock' && x[1] === 'P'));
+            ok('正文按钮只回 P（手改 DOM）', !!ed2.querySelector('p b') && !ed2.querySelector('h2') && !fmtCalls.some(x => x[0] === 'formatBlock'));
             ok('正文按钮不清掉粗体/字色/高亮', !plainNames.includes('removeFormat'));
 
             ed2.innerHTML = '前置';
@@ -343,8 +344,38 @@ saveP.then(() => {
                     ok('双回车空行不叠成多余换行', b2 === '甲\n乙\n\n丙');
                     ok('[反向] 块间换行逻辑必须存在', has(JS, 'BLOCK_TAG.test'));
 
-                    console.log('\n易错本回归：' + pass + ' 通过 / ' + fail + ' 失败');
-                    process.exit(fail ? 1 : 0);
+                    // 本轮新增：nbsp / H2 选区丢失 / 手打字面标题 / 跨行旧标题
+                    M.openEditor();
+                    document.getElementById('mbTitle').value = '空格回归';
+                    document.getElementById('mbEditor').textContent = '甲\u00A0乙';
+                    return M.saveEditor().then(() => {
+                        const b = JSON.parse(localStorage.getItem('mistakeNotes'))[0].body;
+                        ok('nbsp 序列化还原为普通空格', b === '甲 乙' && b.indexOf('\u00A0') < 0);
+                        M.openEditor();
+                        document.getElementById('mbTitle').value = 'H2 无选区回归';
+                        document.getElementById('mbEditor').textContent = '无选区也能变标题';
+                        document.getElementById('mbTitle').focus(); // 模拟点 H2 时正文没焦点
+                        M.applyFmt('h2');
+                        ok('H2 选区丢失仍生效', document.getElementById('mbEditor').innerHTML.indexOf('<h2>') === 0);
+                        return M.saveEditor();
+                    }).then(() => {
+                        const b = JSON.parse(localStorage.getItem('mistakeNotes'))[0].body;
+                        ok('H2 无选区写回 token', b === '<h2>无选区也能变标题</h2>');
+                        M.openEditor();
+                        document.getElementById('mbTitle').value = '字面标题回归';
+                        document.getElementById('mbEditor').textContent = '<h2>正交</h2>';
+                        return M.saveEditor();
+                    }).then(() => {
+                        const b = JSON.parse(localStorage.getItem('mistakeNotes'))[0].body;
+                        ok('手打 <h2> 提升为标题节点并写回 token', b === '<h2>正交</h2>');
+                        localStorage.setItem('mistakeNotes', JSON.stringify([{ id: 'mbold', title: '旧', tags: [], body: '<h2>正交!!!\n幂等矩阵一定可对角化 </h2>', created: 1, updated: 1, pinned: false }]));
+                        M.open(); M.close();
+                        const html = document.getElementById('mbList').innerHTML;
+                        ok('跨行字面标题渲染为单一 h4 且无 <p> 嵌进标题', /<h4 class="mb-doc-h2">正交!!![\s\S]*幂等矩阵一定可对角化/.test(html) && !/<h4[^>]*>[\s\S]*?<p>/.test(html));
+
+                        console.log('\n易错本回归：' + pass + ' 通过 / ' + fail + ' 失败');
+                        process.exit(fail ? 1 : 0);
+                    });
                 });
             });
         });

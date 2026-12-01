@@ -198,7 +198,85 @@
             } else { emit(text.slice(i)); i = text.length; }
         }
     }
+    // 用户手打 <h1>/<h2> 字面文本时提升成真正的标题节点（按钮失效后的兜底，也修旧笔记）
+    function promoteLiteralHeadings(root) {
+        if (!root) return;
+        var walker = document.createTreeWalker(root, 4 /* SHOW_TEXT */, null, false), texts = [];
+        while (walker.nextNode()) {
+            var n = walker.currentNode;
+            if (n.nodeValue && /<\/?h[12]>/i.test(n.nodeValue)) texts.push(n);
+        }
+        texts.forEach(function (t) {
+            if (!t.parentNode) return;
+            var parts = t.nodeValue.split(/(<h[12]>[\s\S]*?<\/h[12]>)/ig);
+            if (parts.length < 2) return;
+            var frag = document.createDocumentFragment();
+            parts.forEach(function (p) {
+                if (!p) return;
+                var m = /^<h([12])>([\s\S]*?)<\/h\1>$/i.exec(p);
+                if (m) {
+                    var h = document.createElement('h' + m[1]);
+                    h.textContent = m[2];
+                    frag.appendChild(h);
+                } else frag.appendChild(document.createTextNode(p));
+            });
+            t.parentNode.replaceChild(frag, t);
+        });
+    }
+    // 不依赖 execCommand：浏览器 formatBlock 在选区丢失时会静默失败，手改 DOM 才稳
+    function blockElementsInRange(ed, range) {
+        if (!range) return [];
+        function isBlock(n) { return n && n.nodeType === 1 && /^(P|DIV|H[1-6]|BLOCKQUOTE|LI)$/.test(n.tagName); }
+        var root = range.commonAncestorContainer;
+        if (root.nodeType !== 1) root = root.parentElement;
+        var climb = root;
+        while (climb && climb !== ed && !isBlock(climb)) climb = climb.parentElement;
+        if (climb && isBlock(climb)) root = climb;
+        if (!root || !ed.contains(root)) root = ed;
+        var out = [];
+        function touches(el) { try { return range.intersectsNode(el); } catch (e) { return false; } }
+        if (root !== ed && isBlock(root) && touches(root)) out.push(root);
+        var walker = document.createTreeWalker(root, 1 /* SHOW_ELEMENT */, null, false), n;
+        while ((n = walker.nextNode())) if (isBlock(n) && touches(n)) out.push(n);
+        // 嵌套块只保留最内层，避免把 <p> 塞进 <h2>
+        return out.filter(function (el) {
+            return !out.some(function (other) { return other !== el && el.contains(other); });
+        });
+    }
+    function setBlockTag(ed, tag, range) {
+        if (!ed) return;
+        promoteLiteralHeadings(ed);
+        var sel = window.getSelection();
+        if (!range && sel && sel.rangeCount && ed.contains(sel.anchorNode)) range = sel.getRangeAt(0);
+        if (!range) {
+            range = document.createRange();
+            range.selectNodeContents(ed); range.collapse(false);
+        }
+        ed.focus();
+        var wanted = String(tag).toUpperCase(), blocks = blockElementsInRange(ed, range), last = null;
+        blocks.forEach(function (el) {
+            if (el.tagName === wanted) { last = el; return; }
+            var wrap = document.createElement(wanted);
+            while (el.firstChild) wrap.appendChild(el.firstChild);
+            el.parentNode.replaceChild(wrap, el);
+            last = wrap;
+        });
+        if (!blocks.length) {
+            var wrap = document.createElement(wanted);
+            while (ed.firstChild) wrap.appendChild(ed.firstChild);
+            ed.appendChild(wrap);
+            last = wrap;
+        }
+        if (last && sel) {
+            try {
+                var r = document.createRange(); r.selectNodeContents(last); r.collapse(false);
+                sel.removeAllRanges(); sel.addRange(r);
+            } catch (e) { }
+        }
+        markDirty();
+    }
     function editorToNote(el) {
+        promoteLiteralHeadings(el);
         var BLOCK_TAG = /^(DIV|P|H1|H2)$/;
         function run(n, c, h, b, it) {
             var s = '';
@@ -214,7 +292,8 @@
                     }
                 }
                 if (ch.nodeType === 3) {
-                    var t = ch.nodeValue.replace(/\u200B/g, '').replace(/ {2,}/g, function (m) { return m.replace(/ /g, '\u00A0'); });
+                    // Chrome 会把连续空格写成 &nbsp;；统一还原成普通空格，靠 CSS white-space:pre-wrap 保留显示
+                    var t = ch.nodeValue.replace(/\u200B/g, '').replace(/\u00A0/g, ' ');
                     if (!t) return;
                     var inner = t;
                     if (it) inner = '<i>' + inner + '</i>';
@@ -342,13 +421,18 @@
     function applyFmt(cmd, val) {
         var ed = document.getElementById('mbEditor');
         if (!ed) return;
-        var sel = window.getSelection();
         var blockCmd = cmd === 'h1' || cmd === 'h2' || cmd === 'plain' || cmd === 'plainBlock';
-        var needSel = !blockCmd;
-        if (!sel.rangeCount || !ed.contains(sel.anchorNode)) {
+        var sel = window.getSelection(), range = null;
+        if (sel && sel.rangeCount && ed.contains(sel.anchorNode)) range = sel.getRangeAt(0).cloneRange();
+        else if (!blockCmd) {
             if (!restoreRange(ed)) { mbHint('先把光标放到正文里'); return; }
             sel = window.getSelection();
         }
+        // 标题/正文改动走手改 DOM，不依赖 execCommand('formatBlock')；选区丢了也能落到文末
+        if (cmd === 'h1' || cmd === 'h2') { setBlockTag(ed, cmd, range); return; }
+        if (cmd === 'plainBlock') { setBlockTag(ed, 'P', range); return; }
+        if (cmd === 'plain') { setBlockTag(ed, 'P', range); document.execCommand('removeFormat'); markDirty(); return; }
+        if (!sel || !sel.rangeCount) { mbHint('先把光标放到正文里'); return; }
         // 光标停在 H1/H2 里没选字时，字色/高亮/清高亮直接作用整段标题（用户最常见的「标题改不了颜色」）
         if (sel.isCollapsed && (cmd === 'foreColor' || cmd === 'hiliteColor' || cmd === 'clearHl')) {
             var hd = closestHeading(sel.anchorNode, ed);
@@ -370,13 +454,10 @@
                 if (!explicit) { mbHint('标题本身已加粗；要取消粗体请点「正文」'); return; }
             }
         }
-        if (sel.isCollapsed && needSel) { mbHint('先选中要设置格式的文字'); return; }
+        if (sel.isCollapsed) { mbHint('先选中要设置格式的文字'); return; }
         ed.focus();
-        try { document.execCommand('styleWithCSS', false, !blockCmd); } catch (e) { }
-        if (cmd === 'h1' || cmd === 'h2') document.execCommand('formatBlock', false, cmd.toUpperCase());
-        else if (cmd === 'plain') { document.execCommand('formatBlock', false, 'P'); document.execCommand('removeFormat'); }
-        else if (cmd === 'plainBlock') document.execCommand('formatBlock', false, 'P'); // 只取消标题，保留加粗/斜体/字色/高亮
-        else if (cmd === 'clearHl') document.execCommand('hiliteColor', false, 'transparent'); // 只清高亮，字色不动
+        try { document.execCommand('styleWithCSS', false, true); } catch (e) { }
+        if (cmd === 'clearHl') document.execCommand('hiliteColor', false, 'transparent'); // 只清高亮，字色不动
         else document.execCommand(cmd, false, val || null);
         markDirty();
     }
@@ -493,7 +574,7 @@
         ctx.ed.focus();
         // ⚠️ 绝不能 removeFormat：它会把目标原有的加粗/字色一起抹掉（真机已复现「加粗被清除」）。
         // 格式刷只叠加源里「确实有」的格式；要主动清除请用「清高亮 / 清除格式」按钮。
-        execFmt('formatBlock', f.block, false);               // H1/H2 与 applyFmt 同源：styleWithCSS=false
+        setBlockTag(ctx.ed, f.block, ctx.range.cloneRange());  // H1/H2 与 applyFmt 同源：手改 DOM，不靠 execCommand
         if (f.bold) setToggle('bold', true);                  // 源有加粗才确保加粗，源没有则保留目标原样
         if (f.italic) setToggle('italic', true);
         if (f.color) execFmt('foreColor', f.color, true);
@@ -533,10 +614,32 @@
     }
     function mdBlock(s) {
         s = balanceDollars(s);
-        var lines = String(s).split('\n'), out = [], buf = null;
+        var lines = String(s).split('\n'), out = [], buf = null, hbuf = null, htag = null;
+        function headingHtml(tag, text) {
+            var el = tag === 'h1' ? 'h3' : 'h4', cls = tag === 'h1' ? 'mb-doc-h1' : 'mb-doc-h2';
+            return '<' + el + ' class="' + cls + '">' + mdInline(text).replace(/\n/g, '<br>') + '</' + el + '>';
+        }
         lines.forEach(function (raw) {
-            var l = raw.replace(/^[ \t]+/, function (m) { return m.replace(/[ \t]/g, '\u00A0'); })
-                .replace(/[ \t]+$/, '').replace(/ {2,}/g, function (m) { return m.replace(/ /g, '\u00A0'); });
+            var l = raw.replace(/[ \t]+$/, '');
+            // 旧笔记里用户手打的 <h2> 可能跨行，先把整段标题收成一个块，别让 <p> 插进 <h4>
+            if (hbuf !== null) {
+                hbuf += '\n' + l;
+                if (/<\/h[12]>\s*$/i.test(l)) {
+                    out.push(headingHtml(htag, hbuf.replace(/<\/h[12]>\s*$/i, '')));
+                    hbuf = null; htag = null;
+                }
+                return;
+            }
+            var hm = /^<(h[12])>/i.exec(l);
+            if (hm) {
+                htag = hm[1].toLowerCase();
+                hbuf = l.slice(hm[0].length);
+                if (/<\/h[12]>\s*$/i.test(hbuf)) {
+                    out.push(headingHtml(htag, hbuf.replace(/<\/h[12]>\s*$/i, '')));
+                    hbuf = null; htag = null;
+                }
+                return;
+            }
             if (!l) { if (buf) buf += '\n'; return; }
             if (buf === null && l.indexOf('$$') === 0 && l.lastIndexOf('$$') === l.length - 2 && l !== '$$') { out.push('<p>' + mdInline(l) + '</p>'); return; }
             if (buf === null && l.indexOf('$$') === 0 && (l.lastIndexOf('$$') !== l.length - 2 || l === '$$')) { buf = l; return; }
@@ -545,10 +648,10 @@
                 if (l.lastIndexOf('$$') === l.length - 2) { out.push('<p>' + mdInline(buf) + '</p>'); buf = null; }
                 return;
             }
-            if (l.indexOf('<h1>') === 0 || l.indexOf('<h2>') === 0) out.push(mdInline(l));
-            else out.push('<p>' + mdInline(l) + '</p>');
+            out.push('<p>' + mdInline(l) + '</p>');
         });
         if (buf) out.push('<p>' + mdInline(buf) + '</p>');
+        if (hbuf !== null) out.push(headingHtml(htag, hbuf)); // 未闭合也按标题渲染，不留裸标签
         return out.join('')
             .replace(/&lt;h:(#[0-9a-fA-F]{6})&gt;([\s\S]*?)&lt;\/h&gt;/g, '<mark style="background:$1">$2</mark>')
             .replace(/&lt;c:(#[0-9a-fA-F]{6})&gt;([\s\S]*?)&lt;\/c&gt;/g, '<span style="color:$1">$2</span>')
