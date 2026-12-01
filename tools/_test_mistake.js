@@ -372,6 +372,10 @@ saveP.then(() => {
                         M.open(); M.close();
                         const html = document.getElementById('mbList').innerHTML;
                         ok('跨行字面标题渲染为单一 h4 且无 <p> 嵌进标题', /<h4 class="mb-doc-h2">正交!!![\s\S]*幂等矩阵一定可对角化/.test(html) && !/<h4[^>]*>[\s\S]*?<p>/.test(html));
+                        localStorage.setItem('mistakeNotes', JSON.stringify([{ id: 'mbnbsp', title: '旧空格', tags: [], body: '甲\u00A0乙', created: 1, updated: 1, pinned: false }]));
+                        M.open();
+                        const nbspText = document.querySelector('.mb-card-body').textContent;
+                        ok('旧笔记读时清 NBSP', nbspText === '甲 乙' && nbspText.indexOf('\u00A0') < 0, JSON.stringify(nbspText));
 
                         console.log('\n易错本回归：' + pass + ' 通过 / ' + fail + ' 失败');
                         process.exit(fail ? 1 : 0);

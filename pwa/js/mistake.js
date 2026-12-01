@@ -46,7 +46,13 @@
     function load() {
         try {
             var a = JSON.parse(localStorage.getItem(LS) || '[]');
-            return Array.isArray(a) ? a : [];
+            if (!Array.isArray(a)) return [];
+            // 旧笔记里 Chrome 写入的 &nbsp; 读时归一化，避免无需编辑也一直显示多余空格
+            a.forEach(function (r) {
+                if (r && typeof r.body === 'string' && r.body.indexOf('\u00A0') >= 0)
+                    r.body = r.body.replace(/\u00A0/g, ' ');
+            });
+            return a;
         } catch (e) { return []; }
     }
     function save(list) {
