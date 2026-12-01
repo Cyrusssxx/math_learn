@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="546" viewBox="0 0 680 546" style="max-width:100%;height:auto;background:#fff" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<title>幂等、对合、幂零三类特殊矩阵对比</title>
+<desc>三列卡片分别对比幂等、对合、幂零矩阵的定义、特征值、可对角化、可逆性、常用结论与易错点；下方列出三条不可对角化信号与一句记忆口诀。</desc>
+<text x="40" y="38" dominant-baseline="central" font-size="15" font-weight="500" fill="#2C2C2A">幂等 / 对合 / 幂零：三类特殊矩阵对比</text>
+<rect x="40" y="60" width="188" height="324" rx="10" fill="#E6F4F1" stroke="#0F6E56" stroke-width="0.5"/>
+<rect x="246" y="60" width="188" height="324" rx="10" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<rect x="452" y="60" width="188" height="324" rx="10" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+<text x="134" y="84" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="500" fill="#04342C">幂等</text>
+<text x="340" y="84" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="500" fill="#042E60">对合</text>
+<text x="546" y="84" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="500" fill="#633806">幂零</text>
+<text x="134" y="108" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0F6E56">A² = A</text>
+<text x="340" y="108" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#185FA5">A² = E</text>
+<text x="546" y="108" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#BA7517">Aᵏ = O（k≥2）</text>
+<path d="M56 124 L212 124" stroke="#0F6E56" stroke-width="0.5" opacity="0.5"/>
+<path d="M262 124 L418 124" stroke="#185FA5" stroke-width="0.5" opacity="0.5"/>
+<path d="M468 124 L624 124" stroke="#BA7517" stroke-width="0.5" opacity="0.5"/>
+<text x="56" y="146" dominant-baseline="central" font-size="12" fill="#5F5E5A">特征值</text>
+<text x="56" y="166" dominant-baseline="central" font-size="12" font-weight="500" fill="#04342C">只能 0 或 1</text>
+<text x="262" y="146" dominant-baseline="central" font-size="12" fill="#5F5E5A">特征值</text>
+<text x="262" y="166" dominant-baseline="central" font-size="12" font-weight="500" fill="#042E60">只能 1 或 −1</text>
+<text x="468" y="146" dominant-baseline="central" font-size="12" fill="#5F5E5A">特征值</text>
+<text x="468" y="166" dominant-baseline="central" font-size="12" font-weight="500" fill="#633806">全是 0</text>
+<text x="56" y="192" dominant-baseline="central" font-size="12" fill="#5F5E5A">可对角化</text>
+<rect x="56" y="204" width="76" height="22" rx="5" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="94" y="215" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="500" fill="#04342C">一定可</text>
+<text x="262" y="192" dominant-baseline="central" font-size="12" fill="#5F5E5A">可对角化</text>
+<rect x="262" y="204" width="76" height="22" rx="5" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="300" y="215" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="500" fill="#04342C">一定可</text>
+<text x="468" y="192" dominant-baseline="central" font-size="12" fill="#5F5E5A">可对角化</text>
+<rect x="468" y="204" width="86" height="22" rx="5" fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.5"/>
+<text x="511" y="215" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="500" fill="#501313">非零不可</text>
+<text x="56" y="246" dominant-baseline="central" font-size="12" fill="#5F5E5A">可逆性</text>
+<text x="56" y="266" dominant-baseline="central" font-size="12" font-weight="500" fill="#04342C">只有 A=E 可逆</text>
+<text x="262" y="246" dominant-baseline="central" font-size="12" fill="#5F5E5A">可逆性</text>
+<text x="262" y="266" dominant-baseline="central" font-size="12" font-weight="500" fill="#042E60">一定可逆，A⁻¹=A</text>
+<text x="468" y="246" dominant-baseline="central" font-size="12" fill="#5F5E5A">可逆性</text>
+<text x="468" y="266" dominant-baseline="central" font-size="12" font-weight="500" fill="#633806">一定不可逆</text>
+<text x="56" y="294" dominant-baseline="central" font-size="12" fill="#5F5E5A">常用结论</text>
+<text x="56" y="314" dominant-baseline="central" font-size="12" font-weight="500" fill="#04342C">trA = r(A)</text>
+<text x="262" y="294" dominant-baseline="central" font-size="12" fill="#5F5E5A">常用结论</text>
+<text x="262" y="314" dominant-baseline="central" font-size="12" font-weight="500" fill="#042E60">trA = p−q，|A| = ±1</text>
+<text x="468" y="294" dominant-baseline="central" font-size="12" fill="#5F5E5A">常用结论</text>
+<text x="468" y="314" dominant-baseline="central" font-size="12" font-weight="500" fill="#633806">trA = |A| = 0</text>
+<text x="468" y="334" dominant-baseline="central" font-size="12" font-weight="500" fill="#633806">E+A 可逆</text>
+<text x="56" y="358" dominant-baseline="central" font-size="11" fill="#A32D2D">易错：A²=A ⇏ A=E</text>
+<text x="262" y="358" dominant-baseline="central" font-size="11" fill="#A32D2D">易错：别漏 −1 特征值</text>
+<text x="468" y="358" dominant-baseline="central" font-size="11" fill="#A32D2D">易错：特征值全 0 ≠ O</text>
+<rect x="40" y="400" width="600" height="104" rx="10" fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.5"/>
+<text x="56" y="422" dominant-baseline="central" font-size="13" font-weight="500" fill="#501313">三条不可对角化信号（充分条件）</text>
+<text x="56" y="446" dominant-baseline="central" font-size="12" fill="#501313">① Aᵏ=O 且 A≠O → 非零幂零：特征值全 0，凑不出 n 个无关特征向量</text>
+<text x="56" y="468" dominant-baseline="central" font-size="12" fill="#501313">② λ₀ 为 n 重特征值但 A≠λ₀E　③ r(A)=1 且 trA=0 → 幂零指数 2</text>
+<text x="56" y="490" dominant-baseline="central" font-size="11" fill="#A32D2D">没命中也要继续算特征值 / 秩，这三条不是必要条件</text>
+<rect x="40" y="516" width="600" height="26" rx="6" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="56" y="529" dominant-baseline="central" font-size="12" font-weight="500" fill="#2C2C2A">记忆：幂等、对合凑齐 n 个无关特向必可对角化；非零幂零只有 0 特征值，凑不齐。</text>
+</svg>
