@@ -284,7 +284,7 @@ html.dark .bg-btn:hover { background: #2d3640; }
 .q-nt-sep { width: 1px; height: 16px; background: var(--border); margin: 0 3px; align-self: center; }
 .q-note-input {
     border: 1px dashed var(--border); border-radius: 8px; padding: 8px 10px;
-    min-height: 42px; background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.7;
+    min-height: 42px; background: var(--bg); color: var(--text); font-size: 15px; line-height: 1.7;  /* 与 .q-note-preview 同基准 */
     outline: none; overflow-wrap: break-word; word-break: break-word;
 }
 .q-note-input:focus { border-color: var(--accent, #4a90d9); }
@@ -941,14 +941,14 @@ html.dark .pp-nav .nav-q.mark-unk.on { background: #e03131; border-color: #ff878
     display: flex; gap: 8px; align-items: flex-start;
     margin: 10px 0 2px; padding: 9px 11px; border-radius: 9px;
     background: rgba(var(--pp-rgb), .06); border: 1px solid rgba(var(--pp-rgb), .18);
-    cursor: pointer; font-size: 13.5px; line-height: 1.65; color: var(--text-dim);
+    cursor: pointer; font-size: 14.5px; line-height: 1.65; color: var(--text-dim);
 }
 .pp-note-view:hover { background: rgba(var(--pp-rgb), .11); }
 .pp-note-ico { flex: none; }
 .pp-note-body { flex: 1; min-width: 0; }
 .pp-note-body p { margin: 0 0 3px; }
-.pp-note-body h1 { font-size: 16px; margin: 5px 0 2px; color: var(--text); }
-.pp-note-body h2 { font-size: 14.5px; margin: 4px 0 2px; color: var(--text); }
+.pp-note-body h1 { font-size: 18px; margin: 6px 0 4px; color: var(--text); }
+.pp-note-body h2 { font-size: 16px; margin: 5px 0 3px; color: var(--text); }
 .pp-note-edit { flex: none; font-size: 11.5px; color: var(--text-faint); }
 
 .pp-note-box { width: min(680px, calc(100vw - 40px)); }
@@ -959,11 +959,12 @@ html.dark .pp-nav .nav-q.mark-unk.on { background: #e03131; border-color: #ff878
 }
 .pp-note-input {
     min-height: 150px; max-height: 46vh; overflow-y: auto;
-    padding: 12px 14px; font-size: 14px; line-height: 1.7; color: var(--text);
+    padding: 12px 14px; font-size: 14.5px; line-height: 1.7; color: var(--text);
     background: var(--bg); outline: none;
 }
 .pp-note-input:empty::before { content: "点这里开始写：这卷的失分点、时间分配、下次注意什么…"; color: var(--text-faint); }
 .pp-note-input h1 { font-size: 18px; margin: 6px 0 4px; }
 .pp-note-input h2 { font-size: 16px; margin: 5px 0 3px; }
+/* 编辑/渲染标题同源：上面两组字号边距必须逐条一致，所见即所得 */
 .pp-note-input p { margin: 0 0 4px; }
 .pp-note-foot { margin-top: 8px; font-size: 11.5px; color: var(--text-faint); }

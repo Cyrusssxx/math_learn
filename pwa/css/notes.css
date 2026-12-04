@@ -962,7 +962,7 @@ li.hl-b:hover, p.hl-b:hover, li.hl-r:hover, p.hl-r:hover {
     background: var(--bg);
     color: var(--text);
     font: inherit;
-    font-size: 13.5px;
+    font-size: 14.5px;   /* 与 .ann-box/.ann-text 同基准，H1/H2 的 em 字号三态才一致 */
     line-height: 1.7;
     outline: none;
     box-sizing: border-box;
@@ -1107,11 +1107,14 @@ mark.note-hl {
 }
 .ann-hint.show { opacity: 1; }
 
-/* 渲染态富文本：批注显示框内标题/粗/斜（与编辑器输出对齐） */
-.ann-text h1 { font-size: 1.25em; font-weight: 800; margin: .4em 0 .25em; line-height: 1.4; }
-.ann-text h2 { font-size: 1.12em; font-weight: 700; margin: .35em 0 .25em; line-height: 1.4; }
-.ann-text b, .ann-text strong { font-weight: 800; }
-.ann-text i, .ann-text em { font-style: italic; }
+/* 批注富文本标题：编辑框 / 实时预览 / 保存后渲染三处必须同源。
+   2026-12-04 修复：此前只有 .ann-text 定义了 h1/h2，编辑态与实时预览掉回浏览器
+   默认（h2 ≈ 22px、margin-top 42px，还会继承字色变成「又大又红」），保存后却缩到
+   16px——所见非所得。三个容器一起定义，字号/字重/间距完全一致。 */
+.ann-text h1, .ann-edit h1, .ann-preview h1 { font-size: 1.25em; font-weight: 800; margin: .4em 0 .25em; line-height: 1.4; }
+.ann-text h2, .ann-edit h2, .ann-preview h2 { font-size: 1.12em; font-weight: 700; margin: .35em 0 .25em; line-height: 1.4; }
+.ann-text b, .ann-edit b, .ann-preview b, .ann-text strong, .ann-edit strong, .ann-preview strong { font-weight: 800; }
+.ann-text i, .ann-edit i, .ann-preview i, .ann-text em, .ann-edit em, .ann-preview em { font-style: italic; }
 
 /* 批注里的高亮（编辑器 execCommand 写入的 mark[style*=background]）：
    2026-11-10：显式给底色，覆盖浏览器 <mark> 默认的亮黄 yellow（原先没写 background，
@@ -1139,7 +1142,7 @@ mark.note-hl {
     border: 1px dashed var(--border);
     border-radius: 8px;
     background: var(--bg-side);
-    font-size: 13.5px;
+    font-size: 14.5px;   /* 与 .ann-box/.ann-text 同基准，所见即所得 */
     color: var(--text);
     white-space: pre-wrap;
     word-break: break-word;

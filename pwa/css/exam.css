@@ -912,7 +912,7 @@ html.dark .q-tips-btn.on, html.dark .q-tips-btn:hover { background: #2e2545; }
     border-radius: 8px;
     padding: 8px 10px;
     font: inherit;
-    font-size: 14px;
+    font-size: 15px;   /* 与 .q-note-preview 同基准，H1/H2 所见即所得 */
     line-height: 1.7;
     background: var(--bg);
     color: var(--text);
@@ -1008,10 +1008,8 @@ mark.note-hl {
 .q-note-preview:empty { display: none; }
 
 /* 富文本笔记里的标题/粗体/斜体渲染样式（与真题页编辑器输出对齐） */
-.q-note-preview h1 { font-size: 1.55em; font-weight: 800; margin: .55em 0 .3em; line-height: 1.35; }
-.q-note-preview h2 { font-size: 1.32em; font-weight: 700; margin: .5em 0 .28em; line-height: 1.4; border-left: 3px solid var(--accent, #4a90d9); padding-left: 8px; }
-.q-note-input h1 { font-size: 1.5em; font-weight: 800; margin: .5em 0 .25em; }
-.q-note-input h2 { font-size: 1.3em; font-weight: 700; margin: .45em 0 .25em; }
+.q-note-preview h1, .q-note-input h1 { font-size: 1.55em; font-weight: 800; margin: .55em 0 .3em; line-height: 1.35; }
+.q-note-preview h2, .q-note-input h2 { font-size: 1.32em; font-weight: 700; margin: .5em 0 .28em; line-height: 1.4; border-left: 3px solid var(--accent, #4a90d9); padding-left: 8px; }
 .q-note-preview b, .q-note-preview strong { font-weight: 800; }
 .q-note-preview i, .q-note-preview em { font-style: italic; }
 
