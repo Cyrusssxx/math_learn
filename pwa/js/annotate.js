@@ -287,10 +287,17 @@ const Annot = (() => {
     function fillImgs(box) {
         box.querySelectorAll('img.ann-img[data-img]').forEach(img => {
             const id = img.dataset.img;
+            if (img.src && img.src.startsWith('blob:')) return;   // 已回填，跳过避免重复 createObjectURL
             imgSrc(id).then(u => {
                 if (!img.isConnected) return;          // 已被重渲染丢弃的节点，别再赋值
-                if (u) img.src = u;
-                else img.replaceWith('[图片已丢失]');
+                if (u) { img.src = u; return; }
+                // 首屏 / IndexedDB 刚打开偶发读失败：短延迟重试一次（修「刷新才有」）。
+                // 只读态仍替换成文本仅影响显示、不伤 localStorage 里的 [图:id] 令牌。
+                setTimeout(() => imgSrc(id).then(u2 => {
+                    if (!img.isConnected) return;
+                    if (u2) img.src = u2;
+                    else img.replaceWith('[图片已丢失]');
+                }), 300);
             });
         });
     }
@@ -340,24 +347,17 @@ const Annot = (() => {
     // 与 category.js 的 notePasteImg 对齐：遍历全部 image item，无独立 image item 时
     // 再从 text/html 里提取 data: 图兜底。
     function onPasteImg(e) {
-        const items = [...(e.clipboardData?.items || [])];
-        let files = items.filter(i => i.type.startsWith('image/')).map(it => it.getAsFile()).filter(Boolean);
-        if (!files.length && e.clipboardData?.getData) {
-            let html = '';
-            try { html = e.clipboardData.getData('text/html') || ''; } catch (err) { }
-            if (html) {
-                const srcs = [...html.matchAll(/<img[^>]+src=["'](data:image\/[^"']+)["']/gi)].map(m => m[1]);
-                files = srcs.map(src => {
-                    try {
-                        const i = src.indexOf(','), meta = src.slice(5, i);
-                        return new File([Uint8Array.from(atob(src.slice(i + 1)), c => c.charCodeAt(0))], 'img.png', { type: meta.split(';')[0] });
-                    } catch (err) { return null; }
-                }).filter(Boolean);
-            }
-        }
-        if (!files.length) return;
+        const cd = e.clipboardData;
+        if (!(typeof window.clipboardHasImage === 'function' && window.clipboardHasImage(cd))) return;
         e.preventDefault();
-        files.forEach(f => pasteOneAnnImg(e.target, f));
+        // 焦点可能在工具栏按钮/标题框（用户点完 H 按钮直接 Ctrl+V）：事件 target 不是编辑器。
+        // 从事件所在 .ann-box 反查 .ann-edit，保证「没写正文也能贴图」。
+        const box = e.target && e.target.closest ? e.target.closest('.ann-box') : null;
+        const ed = box && box.querySelector('.ann-edit');
+        if (!ed) return;
+        const put = files => files.forEach(f => pasteOneAnnImg(ed, f));
+        if (typeof window.clipboardImageFiles === 'function') window.clipboardImageFiles(cd).then(put);
+        else put([]);
     }
 
     // 粘贴单张图：同步登记缩略图卡片（令牌载体）→ 异步写库 → 回填 blob
@@ -412,7 +412,9 @@ const Annot = (() => {
                 <div class="ann-preview"></div>`;
             const ed = box.querySelector('.ann-edit');
             if (text) annNoteToEditor(ed, text);
-            ed.addEventListener('paste', onPasteImg);
+            // paste 绑到整个 box：焦点在工具栏按钮（点完 H1/H2 直接 Ctrl+V）时事件也能被捕获，
+            // onPasteImg 再从 box 反查 .ann-edit 作为插图目标。
+            box.addEventListener('paste', onPasteImg);
             ed.addEventListener('input', () => annPreviewOnInput(ed));
             if (text) {
                 const pv0 = box.querySelector('.ann-preview');

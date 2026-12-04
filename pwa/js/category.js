@@ -756,23 +756,20 @@ function renderNotePreview(ta) {
 // 压缩后存 IndexedDB；每张图独立 id/节点/写库任务，杜绝「多图只存一张」。
 
 function notePasteImg(e) {
-    const ta = e.target;
-    const items = [...(e.clipboardData?.items || [])];
-    let files = items.filter(i => i.type.startsWith('image/')).map(it => it.getAsFile()).filter(Boolean);
-    // 无独立 image item（Word/网页复制图文混排常只有 text/html）：提取其中的 data: 图兜底
-    if (!files.length && e.clipboardData?.getData) {
-        let html = '';
-        try { html = e.clipboardData.getData('text/html') || ''; } catch (err) { }
-        if (html) {
-            const srcs = [...html.matchAll(/<img[^>]+src=["'](data:image\/[^"']+)["']/gi)].map(m => m[1]);
-            files = srcs.map(src => {
-                try {
-                    const i = src.indexOf(','), meta = src.slice(5, i);
-                    return new File([Uint8Array.from(atob(src.slice(i + 1)), c => c.charCodeAt(0))], 'img.png', { type: meta.split(';')[0] });
-                } catch (err) { return null; }
-            }).filter(Boolean);
-        }
+    // 焦点可能在工具栏按钮（点完格式按钮直接 Ctrl+V）：事件 target 不是编辑器。
+    // 从所在 .q-note 反查 .q-note-input 作为插图目标，保证「没写正文也能贴图」。
+    const sec = e.target && e.target.closest ? e.target.closest('.q-note') : null;
+    const ta = (sec && sec.querySelector('.q-note-input')) || e.target;
+    const cd = e.clipboardData;
+    if (typeof window.clipboardHasImage === 'function' && window.clipboardHasImage(cd)) {
+        e.preventDefault();
+        const put = files => files.forEach(file => pasteOneNoteImg(ta, file));
+        if (typeof window.clipboardImageFiles === 'function') window.clipboardImageFiles(cd).then(put);
+        return;
     }
+    // 图片提取统一走 common.js 的 clipboardImageFiles（支持 image item / data: / http(s)）
+    const items = [...(cd?.items || [])];
+    const files = items.filter(i => i.type.startsWith('image/')).map(it => it.getAsFile()).filter(Boolean);
     if (!files.length) {
         // 纯文本粘贴：降级为纯文本，防外来 HTML 污染编辑器
         if (ta.tagName !== 'TEXTAREA' && e.clipboardData?.getData) {

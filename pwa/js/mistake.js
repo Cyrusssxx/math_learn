@@ -387,23 +387,16 @@
         });
     }
     function pasteImg(e) {
-        var ed = e.target;
-        var items = Array.prototype.slice.call((e.clipboardData && e.clipboardData.items) || []);
-        var files = items.filter(function (i) { return i.type && i.type.indexOf('image/') === 0; })
-            .map(function (i) { return i.getAsFile(); }).filter(Boolean);
-        if (!files.length && e.clipboardData && e.clipboardData.getData) {
-            var html = '';
-            try { html = e.clipboardData.getData('text/html') || ''; } catch (err) { }
-            files = Array.prototype.slice.call(html.matchAll(/<img[^>]+src=["'](data:image\/[^"']+)["']/gi)).map(function (m) {
-                try {
-                    var src = m[1], i = src.indexOf(','), meta = src.slice(5, i);
-                    return new File([Uint8Array.from(atob(src.slice(i + 1)), function (c) { return c.charCodeAt(0); })], 'img.png', { type: meta.split(';')[0] });
-                } catch (err) { return null; }
-            }).filter(Boolean);
-        }
-        if (!files.length) return; // 纯文本走浏览器默认粘贴，input 事件里 markDirty
+        var cd = e.clipboardData;
+        if (!(typeof window.clipboardHasImage === 'function' && window.clipboardHasImage(cd))) return; // 纯文本走浏览器默认粘贴
         e.preventDefault();
-        files.forEach(function (file) { pasteOne(ed, file); });
+        // 焦点可能在标题框 / 格式按钮（新建笔记后焦点在 #mbTitle，直接 Ctrl+V 贴图会派发到 input）。
+        // 监听提升到 #mbEditView 后从这里反查编辑器，保证「没写正文也能贴图」。
+        var ed = document.getElementById('mbEditor');
+        if (!ed) return;
+        var put = function (files) { files.forEach(function (file) { pasteOne(ed, file); }); };
+        if (typeof window.clipboardImageFiles === 'function') window.clipboardImageFiles(cd).then(put);
+        else put([]);
     }
     function pasteOne(ed, raw) {
         var id = uid();
@@ -928,7 +921,7 @@
     // ============ 启动 ============
     function init() {
         if (!document.getElementById('mbView')) return;
-        document.getElementById('mbEditor').addEventListener('paste', pasteImg);
+        document.getElementById('mbEditView').addEventListener('paste', pasteImg);
         document.getElementById('mbEditor').addEventListener('input', markDirty);
         document.addEventListener('selectionchange', rememberRange);
         document.addEventListener('keydown', function (e) {

@@ -129,6 +129,43 @@ window.copyMdAttr = function (md) {
 window.examImgRefs = function (t) {
     return [...(t || '').matchAll(/\[图:([a-z0-9]+)\]/g)].map(m => m[1]);
 };
+// ============ 剪贴板图片提取（批注 / 做题笔记 / 易错本共用，2026-12-04）============
+// 背景：焦点在标题框或格式按钮时按 Ctrl+V，paste 事件派发到那个元素，到不了编辑器——
+// 用户表现为「没写正文时贴图插不进去」。各编辑器把监听提升到编辑容器后统一调这两个函数：
+//   ① clipboardHasImage 同步判定（决定是否 preventDefault）
+//   ② clipboardImageFiles 异步取图（image item + text/html 里的 data: / http(s) 图）
+// 支持 http(s) URL 是为了兼容「从网页复制图片」——剪贴板只有 text/html 里的远程图地址。
+window.clipboardHasImage = function (cd) {
+    if (!cd) return false;
+    const items = [...(cd.items || [])];
+    if (items.some(i => i.type && i.type.indexOf('image/') === 0)) return true;
+    let html = '';
+    try { html = cd.getData && cd.getData('text/html') || ''; } catch (e) { }
+    return /<img[^>]+src=["'](?:data:image\/|https?:\/\/)/i.test(html);
+};
+window.clipboardImageFiles = function (cd) {
+    const items = [...((cd && cd.items) || [])];
+    const files = items.filter(i => i.type && i.type.indexOf('image/') === 0)
+        .map(i => { try { return i.getAsFile(); } catch (e) { return null; } }).filter(Boolean);
+    let html = '';
+    try { html = (cd && cd.getData && cd.getData('text/html')) || ''; } catch (e) { }
+    if (!html) return Promise.resolve(files);
+    const srcs = [...html.matchAll(/<img[^>]+src=["'](data:image\/[^"']+|https?:\/\/[^"']+)["']/gi)].map(m => m[1]);
+    return Promise.all(srcs.map(src => {
+        if (src.indexOf('data:') === 0) {
+            try {
+                const i = src.indexOf(','), meta = src.slice(5, i), b64 = atob(src.slice(i + 1));
+                const arr = new Uint8Array(b64.length);
+                for (let k = 0; k < b64.length; k++) arr[k] = b64.charCodeAt(k);
+                return Promise.resolve(new File([arr], 'img.png', { type: meta.split(';')[0] || 'image/png' }));
+            } catch (e) { return Promise.resolve(null); }
+        }
+        // http(s) 远程图：fetch 成 blob（跨域失败就跳过，不影响其它图）
+        return fetch(src).then(r => r.ok ? r.blob() : null)
+            .then(b => b && b.size ? new File([b], 'img.png', { type: b.type || 'image/png' }) : null)
+            .catch(() => null);
+    })).then(more => files.concat(more.filter(Boolean)));
+};
 (function () {
     var TIP_LABEL = { gs: '公式', yc: '易错', jq: '技巧', zy: '注意' };
     function escC(s) {
