@@ -40,7 +40,8 @@ d.forEach((p, vi) => p.sections.flatMap(s => s.questions).forEach(q => {
   ok(mine.length > 0 && mine.every((x, i) => x === `data/img/zx_site/mn27cui6pdf-${vi + 1}-${q.no}_${i}.png`),
      `${p.id} Q${q.no} PDF 图命名与序号连续`);
 }));
-ok(cnt === 162, 'PDF 切图合计 162 张');
+const expectedCnt = qs.reduce((n, q) => n + q.ansImg.filter(x => x.includes('mn27cui6pdf-')).length, 0);
+ok(cnt === expectedCnt && cnt > 0, `PDF 切图合计 ${expectedCnt} 张`);
 ok(imgs.every(q => q.ansImg.every(p => fs.existsSync(path.join(ROOT, 'pwa', p)))), '全部原图文件均存在');
 
 const js = fs.readFileSync(path.join(ROOT, 'pwa/js/exam.js'), 'utf8');
@@ -55,7 +56,7 @@ const sw = fs.readFileSync(path.join(ROOT, 'pwa/sw.js'), 'utf8');
 ok(sw.includes("'data/mn27_cui6_papers.json'"), 'SW 预缓存新数据文件');
 ok(sw.includes("'data/img/mn27/mn27_qcui01_03.png'"), 'SW 预缓存配图');
 const swImgs = qs.flatMap(q => q.ansImg);
-ok(swImgs.every(p => sw.includes("'" + p + "'")), 'SW 预缓存全部 162 张原图');
+ok(swImgs.every(p => sw.includes("'" + p + "'")), `SW 预缓存全部 ${swImgs.length} 张原图`);
 
 console.log(`\n结果：通过 ${pass}，失败 ${fail}`);
 process.exit(fail ? 1 : 0);

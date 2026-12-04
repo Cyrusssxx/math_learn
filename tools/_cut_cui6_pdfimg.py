@@ -26,20 +26,22 @@ FIX = {(5, 8): (5, 580.9), (5, 10): (6, 478.0)}
 
 
 def locate(doc):
-    """返回 {no: [(page_idx, y0), ...]}，题号锚点（取第一个匹配）。"""
+    """返回 {no: (page_idx, y0)}，解析册正文里的题号锚点。
+
+    ⚠️ 必须跳过 p0：p0 是试卷首页，含考生须知（1）（2）（3），
+    旧版从 p0 开始搜会把 Q1/Q2/Q3 的锚点定到须知条目，导致前三题答案全丢。
+    全角优先：半角 (n) 在解答里大量作为分问编号出现，只有全角找不到时才用。
+    """
     pos = {}
     for expected in range(1, 23):
-        # 卷五部分题号用半角 (8)/(10)，其余多为全角（8）
-        keys = [f'（{expected}）', f'({expected})']
         hits = []
-        for pi in range(len(doc)):
-            found = []
-            for key in keys:
+        for key in (f'（{expected}）', f'({expected})'):
+            for pi in range(1, len(doc)):
                 for r in doc[pi].search_for(key):
                     if Y_TOP <= r.y0 <= Y_BOT:
-                        found.append((pi, r.y0))
-            if found:
-                hits.append(min(found, key=lambda x: x[1]))
+                        hits.append((pi, r.y0))
+            if hits:
+                break  # 全角优先
         hits.sort()
         # 只接受排在前一题之后的锚点
         prev = pos.get(expected - 1)
@@ -69,9 +71,9 @@ def segments(doc, anchors):
         if nxt is None:
             # 最后一题：切到本题所在页页脚前；若后续页仍有正文，续到文档末
             for pi in range(p0, len(doc)):
-                segs.append((pi, max(Y_TOP, y0 - 8) if pi == p0 else Y_TOP, Y_BOT))
+                segs.append((pi, max(Y_TOP, y0 - 2) if pi == p0 else Y_TOP, Y_BOT))
         elif p0 == nxt[0]:
-            segs.append((p0, max(Y_TOP, y0 - 8), min(Y_BOT, nxt[1] - 6)))
+            segs.append((p0, max(Y_TOP, y0 - 2), min(Y_BOT, nxt[1] - 6)))
         else:
             segs.append((p0, max(Y_TOP, y0 - 8), Y_BOT))
             for pi in range(p0 + 1, nxt[0]):

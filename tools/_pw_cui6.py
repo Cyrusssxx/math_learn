@@ -49,6 +49,24 @@ with sync_playwright() as p:
     assert q3['idea'] and q3['ansTab'] == ['文字解析', '原图解析']
     assert '崔命六套卷' in (q3['sub'] or '')
 
+    # 修复回归：Q1/Q2/Q3 首图必须是解析册对应题号，不能是试卷首页考生须知
+    for no in (1, 2, 3):
+        page.goto(URL + '?paper=mn27-cui6-1&no=%d' % no, wait_until='load')
+        page.wait_for_timeout(1200)
+        page.evaluate("""(no) => {
+            const c = document.querySelector('#q-mn27-cui6-1-' + no + ' [data-act="answer"]');
+            if (c) c.click();
+            const t = [...document.querySelectorAll('#q-mn27-cui6-1-' + no + ' .q-answer .ans-tab')]
+                .find(b => b.textContent.includes('原图'));
+            if (t) t.click();
+        }""", no)
+        page.wait_for_timeout(400)
+        imgs = page.evaluate("""(no) => [...document.querySelectorAll('#q-mn27-cui6-1-' + no + ' .q-answer img.q-ans-img')]
+            .map(i => ({src: i.getAttribute('src'), w: i.naturalWidth, h: i.naturalHeight}))""", no)
+        print('V1Q%d imgs:' % no, imgs)
+        assert imgs and all(i['w'] > 0 for i in imgs), 'V1Q%d 原图应加载' % no
+        assert all('mn27cui6pdf-1-%d_' % no in i['src'] for i in imgs), 'V1Q%d 原图命名' % no
+
     # 卷五 Q10（人工补锚点）原图
     page.goto(URL + '?paper=mn27-cui6-5&no=10', wait_until='load')
     page.wait_for_timeout(1500)

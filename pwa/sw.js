@@ -2,7 +2,7 @@
  * 预缓存全部页面/样式/脚本/笔记数据/KaTeX/图标，安装后完全离线可用。
  * 升级笔记数据或代码后：改 CACHE_VER 版本号即可让客户端自动换新缓存。
  */
-const CACHE_VER = 'mathcards-59410b1838';
+const CACHE_VER = 'mathcards-5a011c2b6e';
 
 /* 图片独立缓存（2026-10-31）：图片占 190MB，跟着 CACHE_VER 一起换代会导致「每次发版全部重下」。
    这里用固定的 cache 名，activate 时**不删**它，发版后图片仍然命中缓存。
@@ -84,9 +84,8 @@ const PRECACHE = [
     'data/img/zx_site/mn27cui6pdf-1-22_0.png',
     'data/img/zx_site/mn27cui6pdf-1-22_1.png',
     'data/img/zx_site/mn27cui6pdf-1-2_0.png',
+    'data/img/zx_site/mn27cui6pdf-1-2_1.png',
     'data/img/zx_site/mn27cui6pdf-1-3_0.png',
-    'data/img/zx_site/mn27cui6pdf-1-3_1.png',
-    'data/img/zx_site/mn27cui6pdf-1-3_2.png',
     'data/img/zx_site/mn27cui6pdf-1-4_0.png',
     'data/img/zx_site/mn27cui6pdf-1-5_0.png',
     'data/img/zx_site/mn27cui6pdf-1-5_1.png',
@@ -117,9 +116,8 @@ const PRECACHE = [
     'data/img/zx_site/mn27cui6pdf-2-22_1.png',
     'data/img/zx_site/mn27cui6pdf-2-22_2.png',
     'data/img/zx_site/mn27cui6pdf-2-2_0.png',
+    'data/img/zx_site/mn27cui6pdf-2-2_1.png',
     'data/img/zx_site/mn27cui6pdf-2-3_0.png',
-    'data/img/zx_site/mn27cui6pdf-2-3_1.png',
-    'data/img/zx_site/mn27cui6pdf-2-3_2.png',
     'data/img/zx_site/mn27cui6pdf-2-4_0.png',
     'data/img/zx_site/mn27cui6pdf-2-4_1.png',
     'data/img/zx_site/mn27cui6pdf-2-5_0.png',
@@ -152,9 +150,8 @@ const PRECACHE = [
     'data/img/zx_site/mn27cui6pdf-3-21_1.png',
     'data/img/zx_site/mn27cui6pdf-3-22_0.png',
     'data/img/zx_site/mn27cui6pdf-3-2_0.png',
+    'data/img/zx_site/mn27cui6pdf-3-2_1.png',
     'data/img/zx_site/mn27cui6pdf-3-3_0.png',
-    'data/img/zx_site/mn27cui6pdf-3-3_1.png',
-    'data/img/zx_site/mn27cui6pdf-3-3_2.png',
     'data/img/zx_site/mn27cui6pdf-3-4_0.png',
     'data/img/zx_site/mn27cui6pdf-3-4_1.png',
     'data/img/zx_site/mn27cui6pdf-3-5_0.png',
@@ -184,8 +181,6 @@ const PRECACHE = [
     'data/img/zx_site/mn27cui6pdf-4-22_1.png',
     'data/img/zx_site/mn27cui6pdf-4-2_0.png',
     'data/img/zx_site/mn27cui6pdf-4-3_0.png',
-    'data/img/zx_site/mn27cui6pdf-4-3_1.png',
-    'data/img/zx_site/mn27cui6pdf-4-3_2.png',
     'data/img/zx_site/mn27cui6pdf-4-4_0.png',
     'data/img/zx_site/mn27cui6pdf-4-5_0.png',
     'data/img/zx_site/mn27cui6pdf-4-6_0.png',
@@ -215,9 +210,8 @@ const PRECACHE = [
     'data/img/zx_site/mn27cui6pdf-5-22_0.png',
     'data/img/zx_site/mn27cui6pdf-5-22_1.png',
     'data/img/zx_site/mn27cui6pdf-5-2_0.png',
+    'data/img/zx_site/mn27cui6pdf-5-2_1.png',
     'data/img/zx_site/mn27cui6pdf-5-3_0.png',
-    'data/img/zx_site/mn27cui6pdf-5-3_1.png',
-    'data/img/zx_site/mn27cui6pdf-5-3_2.png',
     'data/img/zx_site/mn27cui6pdf-5-4_0.png',
     'data/img/zx_site/mn27cui6pdf-5-5_0.png',
     'data/img/zx_site/mn27cui6pdf-5-6_0.png',
@@ -225,6 +219,7 @@ const PRECACHE = [
     'data/img/zx_site/mn27cui6pdf-5-8_0.png',
     'data/img/zx_site/mn27cui6pdf-5-8_1.png',
     'data/img/zx_site/mn27cui6pdf-5-9_0.png',
+    'data/img/mn27/mn27_qcui01_03.png',
     'data/mn26_papers.json',
     'data/mn27_yt4_papers.json',
     'data/mn27_zs4_papers.json',
