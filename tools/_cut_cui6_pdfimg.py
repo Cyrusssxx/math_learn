@@ -10,7 +10,9 @@ IMG_DIR = r'D:/ai code/math-note/pwa/data/img/zx_site'
 PREFIX = 'mn27cui6pdf-'
 CN = ['一', '二', '三', '四', '五']
 Y_TOP, Y_BOT = 48.0, 800.0
-SCALE = 2.0
+# 3x ≈ 216dpi（1786px 宽）。2x 只有 1191px，放大弹窗里文字发糊；
+# PDF 正文是矢量字，提高渲染倍率直接变清晰，不需要 OCR 重排。
+SCALE = 3.0
 MIN_H = 16.0
 
 
