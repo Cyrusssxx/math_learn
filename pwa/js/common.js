@@ -696,6 +696,90 @@ window.zoomMediaBase = function (img, src, cb) {
     setTimeout(go, 1200);
 };
 
+/* 位图放大锐化（2026-12-07）：页面里图是缩小显示（下采样）所以锐利；放大后一个源像素
+   摊成多个屏幕像素（上采样）必然发虚。放大遮罩里先做一次 UnsharpMask 再交给 <img>，
+   只作用于放大视图，不改源文件/数据。SVG 跳过（矢量重绘已锐利）；跨域取不到像素时
+   降级返回原 src。结果按 src 缓存，LRU 32 条。 */
+function _zoomClamp255(v) { return v < 0 ? 0 : v > 255 ? 255 : v; }
+function _zoomBoxBlur3(data, w, h) {
+    var tmp = new Uint8ClampedArray(data.length), out = new Uint8ClampedArray(data.length);
+    var x, y, i, a, b, off;
+    for (y = 0; y < h; y++) {
+        var row = y * w * 4;
+        for (x = 0; x < w; x++) {
+            i = row + x * 4;
+            a = row + (x === 0 ? 0 : x - 1) * 4;
+            b = row + (x === w - 1 ? w - 1 : x + 1) * 4;
+            tmp[i]     = (data[a]     + 2 * data[i]     + data[b])     >> 2;
+            tmp[i + 1] = (data[a + 1] + 2 * data[i + 1] + data[b + 1]) >> 2;
+            tmp[i + 2] = (data[a + 2] + 2 * data[i + 2] + data[b + 2]) >> 2;
+            tmp[i + 3] = data[i + 3];
+        }
+    }
+    for (y = 0; y < h; y++) {
+        var r0 = (y === 0 ? 0 : y - 1) * w * 4;
+        var r1 = y * w * 4;
+        var r2 = (y === h - 1 ? h - 1 : y + 1) * w * 4;
+        for (x = 0; x < w; x++) {
+            off = x * 4;
+            out[r1 + off]     = (tmp[r0 + off]     + 2 * tmp[r1 + off]     + tmp[r2 + off])     >> 2;
+            out[r1 + off + 1] = (tmp[r0 + off + 1] + 2 * tmp[r1 + off + 1] + tmp[r2 + off + 1]) >> 2;
+            out[r1 + off + 2] = (tmp[r0 + off + 2] + 2 * tmp[r1 + off + 2] + tmp[r2 + off + 2]) >> 2;
+            out[r1 + off + 3] = 255;
+        }
+    }
+    return out;
+}
+window.zoomSharpenBitmap = function (src, cb) {
+    var fired = false;
+    function finish(u) { if (!fired) { fired = true; cb(u || src); } }
+    if (/\.svg(?:[?#]|$)/i.test(src) || /^data:image\/svg\+xml/i.test(src)) { finish(src); return; }
+    var cache = window._zoomSharpenCache || (window._zoomSharpenCache = new Map());
+    if (cache.has(src)) { finish(cache.get(src)); return; }
+    var pending = window._zoomSharpenPending || (window._zoomSharpenPending = new Map());
+    if (pending.has(src)) { pending.get(src).push(finish); return; }
+    pending.set(src, [finish]);
+    function notify(u) {
+        var list = pending.get(src) || [];
+        pending.delete(src);
+        cache.set(src, u);
+        if (cache.size > 32) {
+            var oldest = cache.keys().next().value;
+            var oldUrl = cache.get(oldest);
+            if (/^blob:/.test(oldUrl)) URL.revokeObjectURL(oldUrl);
+            cache.delete(oldest);
+        }
+        list.forEach(function (f) { f(u); });
+    }
+    var img = new Image();
+    img.onload = function () {
+        try {
+            var w = img.naturalWidth, h = img.naturalHeight;
+            if (!(w > 0 && h > 0)) { notify(src); return; }
+            var cv = document.createElement('canvas');
+            cv.width = w; cv.height = h;
+            var ctx = cv.getContext('2d', { willReadFrequently: true });
+            if (!ctx) { notify(src); return; }
+            ctx.drawImage(img, 0, 0);
+            var im = ctx.getImageData(0, 0, w, h);
+            var blur = _zoomBoxBlur3(im.data, w, h);
+            var d = im.data, amount = 1.2;
+            for (var i = 0; i < d.length; i += 4) {
+                d[i]     = _zoomClamp255(d[i]     + amount * (d[i]     - blur[i]));
+                d[i + 1] = _zoomClamp255(d[i + 1] + amount * (d[i + 1] - blur[i + 1]));
+                d[i + 2] = _zoomClamp255(d[i + 2] + amount * (d[i + 2] - blur[i + 2]));
+            }
+            ctx.putImageData(im, 0, 0);
+            if (!cv.toBlob) { notify(src); return; }
+            cv.toBlob(function (blob) {
+                notify(blob ? URL.createObjectURL(blob) : src);
+            }, 'image/png');
+        } catch (e) { notify(src); }
+    };
+    img.onerror = function () { notify(src); };
+    img.src = src;
+};
+
 (function () {
     var st = { s: 1, x: 0, y: 0, drag: null, svg: false, bw: 0, bh: 0, seq: 0 };
     function box() { return document.getElementById('zoomOverlay'); }
@@ -802,6 +886,14 @@ window.zoomMediaBase = function (img, src, cb) {
             im.style.maxWidth = base ? 'none' : '';
             im.style.maxHeight = base ? 'none' : '';
             apply();
+            // 位图换锐化版：只在放大视图生效，源图不变；换了 src 后基准宽高不变
+            if (!base && window.zoomSharpenBitmap) {
+                window.zoomSharpenBitmap(src, function (sharp) {
+                    if (seq !== st.seq || sharp === src) return;
+                    im.src = sharp;
+                    apply();
+                });
+            }
         });
         o.classList.add('show');
     };

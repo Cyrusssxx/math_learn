@@ -1353,6 +1353,14 @@ function openLightbox(src) {
         img.style.maxWidth = base ? 'none' : '';
         img.style.maxHeight = base ? 'none' : '';
         lbApply();
+        // 位图换锐化版：只作用于放大视图，SVG 走矢量重绘不动
+        if (!base && window.zoomSharpenBitmap) {
+            window.zoomSharpenBitmap(src, sharp => {
+                if (seq !== lbState.seq || sharp === src) return;
+                img.src = sharp;
+                lbApply();
+            });
+        }
     });
     lb.classList.add('show');
     document.body.classList.add('lb-open');
