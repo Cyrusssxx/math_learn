@@ -25,7 +25,10 @@
       "tips": {
        "yc": "$\\lim f'(x)$ 存在并不能推出 $f$ 在该点连续或可导；必须另加连续性条件，才能由中值定理得到 $f'(0)=\\lim f'(x)$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       367,
+       328
+      ],
       "origin": "01 / Q1",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-1_0.png"
@@ -46,7 +49,9 @@
       "tips": {
        "yc": "$h'(x)\\ge0$ 且零点孤立才能保证严格单调；仅有 $\\arctan$ 连续还不够——$\\arctan x_n$ 收敛时 $x_n$ 可以像 $n$ 一样发散，因为 $\\arctan$ 有界且其反函数只在有界区间内定义。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       329
+      ],
       "origin": "01 / Q2",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-2_0.png",
@@ -68,7 +73,9 @@
       "tips": {
        "yc": "极值点只可能出现在驻点或不可导点，但驻点未必是极值点；拐点对应 $f'$ 的单调性变化，即使 $f'$ 在该点不连续也需计入。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "01 / Q3",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-3_0.png"
@@ -89,7 +96,9 @@
       "tips": {
        "yc": "变上限积分的奇偶性由被积函数奇偶性决定：奇函数的变上限积分是偶函数，偶函数的变上限积分是奇函数；正的周期函数累积后是单调递增而非周期函数。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2321
+      ],
       "origin": "01 / Q4",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-4_0.png"
@@ -110,7 +119,9 @@
       "tips": {
        "yc": "$\\lim f(x)/x=1$ 同时给出 $f(0)=0$ 与 $f'(0)=1$；由 $f''>0$ 只能得 $f'(x)>f'(0)=1$（$x>0$），不能直接写出 $f$ 的表达式，需用辅助函数比较。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "01 / Q5",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-5_0.png",
@@ -132,7 +143,10 @@
       "tips": {
        "yc": "换元后必须同步改写微分与上下限：$x=0$ 对应 $t=0$，$x\\to+\\infty$ 对应 $t\\to+\\infty$；$\\dfrac{2t}{t^2+1}$ 中的因子 $t$ 与分母的根号相消，不能漏掉。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       228,
+       2321
+      ],
       "origin": "01 / Q6",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-6_0.png"
@@ -153,7 +167,9 @@
       "tips": {
        "yc": "本题在 $x\\in(1,2)$ 内层积分是「从大到小」，必须加负号；(C) 把负号吸收进交换后的上下限，(D) 的第二个积分上下限顺序相反且无负号，故错。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       562
+      ],
       "origin": "01 / Q7",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-7_0.png",
@@ -175,7 +191,10 @@
       "tips": {
        "yc": "矩阵取伴随与取转置一般不可交换，即 $(A^T)^*\\ne(A^*)^*$ 常成立；验证「不一定成立」只需一个反例，无需一般证明。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       25,
+       24
+      ],
       "origin": "01 / Q8",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-8_0.png",
@@ -197,7 +216,10 @@
       "tips": {
        "yc": "$r(A-\\lambda E)=n-\\dim\\ker(A-\\lambda E)$，二重特征值未必给出两个线性无关特征向量；必须由 Jordan 块结构（即 $r(A^*-\\lambda E)$）判断几何重数。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       25,
+       178
+      ],
       "origin": "01 / Q9",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-9_0.png"
@@ -218,7 +240,10 @@
       "tips": {
        "yc": "二次型矩阵的对角元是平方项系数、非对角元是交叉项系数的一半；本题交叉项系数若为 $2x_1x_2$ 形式才对应非对角元 $1$，需按 $A\\alpha=\\alpha$ 的分量方程整体核对。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       208,
+       201
+      ],
       "origin": "01 / Q10",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-10_0.png",
@@ -240,7 +265,9 @@
       "tips": {
        "yc": "$\\tan(\\sin x)-x$ 与 $x^3$ 同阶但不能分别把 $\\tan(\\sin x)$、$x$ 各自替换成低阶近似后相减；用中值定理或拆成 $[\\tan(\\sin x)-\\sin x]+[\\sin x-x]$ 更稳妥。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       329
+      ],
       "origin": "01 / Q11",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-11_0.png"
@@ -256,7 +283,9 @@
       "tips": {
        "yc": "题目求的是 $d^2x/dy^2$ 而非 $d^2y/dx^2$，求导变量不能搞反；符号上 $x'=-2/3$ 为负，二次求导后 $x''$ 仍为负，答案带负号。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       366
+      ],
       "origin": "01 / Q12",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-12_0.png"
@@ -272,7 +301,9 @@
       "tips": {
        "yc": "绕 $y$ 轴旋转的面积公式是 $2\\pi\\int x\\sqrt{1+(y')^2}\\,dx$，半径是 $x$ 不是 $y$；根式化简时 $\\sqrt{(\\frac x2+\\frac1{2x})^2}$ 要取正值，区间内该式为正。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2322
+      ],
       "origin": "01 / Q13",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-13_0.png"
@@ -288,7 +319,9 @@
       "tips": {
        "yc": "「存在无界解」只需一个特解无界，即较大特征根为正即可；重根 $-1/2$ 情形虽有因子 $x$，但被 $e^{-x/2}$ 压制仍有界。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       760
+      ],
       "origin": "01 / Q14",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-14_0.png",
@@ -305,7 +338,9 @@
       "tips": {
        "yc": "$z=\\frac{x+y}{xy}$ 应拆成 $\\frac1x+\\frac1y$ 再求导更简单；不要误把 $f'$ 的项保留下来，也不要漏掉乘积法则中 $y f(z)$ 与 $x f(z)$ 两项。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       484
+      ],
       "origin": "01 / Q15",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-15_0.png"
@@ -321,7 +356,10 @@
       "tips": {
        "yc": "矩阵 $A$ 的三列依次是 $\\alpha_1+\\alpha_2$、$\\alpha_2+\\alpha_3$、$\\alpha_1-\\alpha_2-2\\alpha_3$，写成 $PB$ 时 $B$ 的各列要与之对应；$\\alpha_4$ 的坐标是 $(1,2,1)^T$ 而不是 $(1,1,1)^T$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       119,
+       135
+      ],
       "origin": "01 / Q16",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-16_0.png",
@@ -343,7 +381,10 @@
       "tips": {
        "yc": "右支是 $e^{-1/x}$，其差商极限为 $0$；$\\ln\\left|\\frac{1+x}{1-x}\\right|$ 在 $x=0$ 附近的绝对值可去掉，但 $x=-1$ 是本题真正的奇点；$x=0$ 处虽分段但左右导数相等，$f'$ 在 $0$ 连续。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       367,
+       328
+      ],
       "origin": "01 / Q17",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-17_0.png"
@@ -359,7 +400,10 @@
       "tips": {
        "yc": "换元后第二式右端是 $\\frac{3\\sqrt{1+t^2}}{t}$ 而非 $3\\sqrt{1+t^2}$，需先把 $t$ 换回 $1/x$ 再整理；面积积分中的常数项 $\\int_0^2\\sqrt{1+x^2}dx$ 与切点无关，求导时可整体看作常数。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365,
+       2322
+      ],
       "origin": "01 / Q18",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-18_0.png",
@@ -376,7 +420,10 @@
       "tips": {
        "yc": "$AC-B^2=0$ 时不能断定是极值点，必须进一步分析；本题沿不同 $k$ 值的抛物线方向函数值异号，恰好说明不是极值。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       484,
+       486
+      ],
       "origin": "01 / Q19",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-19_0.png",
@@ -393,7 +440,9 @@
       "tips": {
        "yc": "轮换对称性要求区域关于 $y=x$ 对称，本题三角域满足；$\\frac{x}{x+y}$ 与 $\\frac{y}{x+y}$ 在对称区域上积分相等，二者之和为 $1$，故各占一半。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       562
+      ],
       "origin": "01 / Q20",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-20_0.png"
@@ -409,7 +458,9 @@
       "tips": {
        "yc": "$F'$ 的因子 $2f'(x)\\le0$ 与 $f''-f\\le0$ 相乘为非负，单调方向不能弄反；最后取 $x=1$ 是因为 $\\frac1{x^2}+1$ 随 $x$ 增大而减小，最大值在最小的 $x=1$ 处取得。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       368
+      ],
       "origin": "01 / Q21",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-21_0.png"
@@ -425,7 +476,10 @@
       "tips": {
        "yc": "三对角行列式递推的初值是 $D_1=2,D_2=3$（不是 $D_0=1$ 直接套用会差一项）；规范型要求系数只为 $1$ 或 $-1$，故需把配方系数开方并入新变量，而不能停在 $2z_1^2+\\frac32z_2^2+\\frac43z_3^2$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       210,
+       204
+      ],
       "origin": "01 / Q22",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-1-22_0.png",
@@ -462,7 +516,9 @@
       "tips": {
        "yc": "$x=0$ 处 $\\dfrac{\\ln(1-x^2)}{x^2}\\to-1$ 本身有限，起决定作用的是 $\\mathrm{e}^{-\\frac1{|x|}}\\to0$；$x=\\pm1$ 处 $\\sin(x+1)$ 的极限分别是 $\\sin2\\ne0$ 与 $0$，二者结论完全不同。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       328
+      ],
       "origin": "02 / Q1",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-1_0.png"
@@ -483,7 +539,9 @@
       "tips": {
        "yc": "二阶导数存在的含义是导函数在该点可导，须用 $f'(x)$ 在 0 处的差商，不能把 $x<0$ 的二阶导公式 $2a-\\cos x$ 直接代入 $x=0$；选项 B 的 $a\\ne\\frac12$（正号）与正确条件 $a\\ne-\\frac12$ 只差一个符号。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       367
+      ],
       "origin": "02 / Q2",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-2_0.png",
@@ -505,7 +563,9 @@
       "tips": {
        "yc": "导数恒正只说明单调，不能推出有极值；也不能仅凭 $f(0)<0$ 就断言有零点，必须确认另一端函数值为正。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "02 / Q3",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-3_0.png"
@@ -526,7 +586,9 @@
       "tips": {
        "yc": "\"对任意正整数 $m,n$ 均收敛\"必须取所有 $m,n$ 的交集，不能只验证某一个固定取值；$\\ln^n(x+1)$ 在 0 附近提供的是 $x^n$ 因子，不应误当成 $x$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       228
+      ],
       "origin": "02 / Q4",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-4_0.png",
@@ -548,7 +610,9 @@
       "tips": {
        "yc": "$m$ 是引入的中间指数，最后必须消去；齐次条件要求 $z'$ 右端只能通过 $\\frac zx$ 依赖变量，不能残留 $x^\\alpha$ 与 $z$ 的独立幂次。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       761
+      ],
       "origin": "02 / Q5",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-5_0.png"
@@ -569,7 +633,10 @@
       "tips": {
        "yc": "$|y|/y$ 在 $y\\to0^-$ 时为 $-1$，正因为这一符号差异才逼出 $g(0,0)=0$；只检查 $x\\to0^+$ 一个方向不足以得到必要性。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       483,
+       484
+      ],
       "origin": "02 / Q6",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-6_0.png"
@@ -590,7 +657,9 @@
       "tips": {
        "yc": "连续奇函数的原函数是偶函数（差一个常数），此处取 $F(0)=0$ 最方便；累积积分 $\\int_0^xF(y)dy$ 的奇偶性与 $F$ 相反，不要混淆。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2321
+      ],
       "origin": "02 / Q7",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-7_0.png",
@@ -612,7 +681,9 @@
       "tips": {
        "yc": "$P$ 不可逆时不能直接由 $y_1^2+y_2^2-y_3^2$ 下结论，必须验证原二次型；负惯性指数为 0 等价于二次型半正定，可找一个使函数值为负的点来排除。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       208
+      ],
       "origin": "02 / Q8",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-8_0.png"
@@ -633,7 +704,10 @@
       "tips": {
        "yc": "\"同解\"指两个方程组的解集合完全相同，仅维数（秩）相同不够；分块矩阵作行变换时要保证变换可逆，才能保持解集不变。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       30,
+       132
+      ],
       "origin": "02 / Q9",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-9_0.png",
@@ -656,7 +730,10 @@
       "tips": {
        "yc": "$A^2$ 正定的原因是对任意 $x\\ne0$，$x^TA^2x=(Ax)^T(Ax)>0$（$A$ 可逆）；勿把\"可逆\"与\"正定\"混为一谈。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       180,
+       209
+      ],
       "origin": "02 / Q10",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-10_0.png"
@@ -677,7 +754,9 @@
       "tips": {
        "yc": "指数是 $\\dfrac{x}{\\ln x}$ 而不是 $\\dfrac1{\\ln x}$；若在换元 $t=\\ln x$ 后忘记 $x=\\mathrm{e}^t$，会使主项相消关系出错。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       329
+      ],
       "origin": "02 / Q11",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-11_0.png",
@@ -694,7 +773,9 @@
       "tips": {
        "yc": "$\\left(\\int_0^{xy}\\mathrm{e}^{t^2}dt\\right)'=\\mathrm{e}^{x^2y^2}(y+xy')$，不能只写 $\\mathrm{e}^{x^2y^2}$；$x=0$ 时积分上限为 0，边界项中的 $\\mathrm{e}^{u^2}=1$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       366
+      ],
       "origin": "02 / Q12",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-12_0.png"
@@ -710,7 +791,10 @@
       "tips": {
        "yc": "$x=2t+\\sin t$ 在 $t=2\\pi$ 时等于 $4\\pi$ 而非 $2\\pi$，故积分上限 $2\\pi$ 对应的是 $t=\\pi$；参数方程求导必须写 $\\frac{dy/dt}{dx/dt}$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2321,
+       366
+      ],
       "origin": "02 / Q13",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-13_0.png"
@@ -726,7 +810,9 @@
       "tips": {
        "yc": "公共部分在 $|\\theta|\\le\\frac\\pi2$ 取的是圆 $r=1$，不是心形线；$\\int_{\\pi/2}^{3\\pi/2}2\\cos\\theta\\,d\\theta=-4$，不要漏掉负号。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2322
+      ],
       "origin": "02 / Q14",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-14_0.png"
@@ -742,7 +828,9 @@
       "tips": {
        "yc": "$(0,0)$ 处 $AC-B^2=4-4=0$，判别法失效，需另作判断：沿 $b=a$ 取充分小的 $a\\ne0$ 时 $f=2a^4-4a^2<0$，故原点不是最小值点；不要把 $f(0,0)=0$ 当成最小值。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       486
+      ],
       "origin": "02 / Q15",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-15_0.png"
@@ -758,7 +846,10 @@
       "tips": {
        "yc": "$B\\ne O$ 仅能保证 $-1$ 是特征值；正是 $r(B)=2$ 才保证 $-1$ 的重数至少为 2，否则无法确定第三个特征值。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       27,
+       177
+      ],
       "origin": "02 / Q16",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-16_0.png",
@@ -780,7 +871,9 @@
       "tips": {
        "yc": "$D_2$ 关于 $y$ 轴对称的前提是它同时落在 $x+y\\ge0$ 的半圆内；$\\int_0^1\\frac{r^4}{1+r^2}dr$ 要先做多项式除法，不能误用 $\\ln(1+r^2)$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       562
+      ],
       "origin": "02 / Q17",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-17_0.png"
@@ -796,7 +889,9 @@
       "tips": {
        "yc": "题目只保证 $f$ 在 $x=1$ 处可导，不能对原极限使用洛必达法则，必须先有理化再用导数定义；分子有理化后分母的极限是 2 而不是 1。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "02 / Q18",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-18_0.png"
@@ -812,7 +907,9 @@
       "tips": {
        "yc": "积分\"常数\"是另一变量的函数，必须由给定边界条件确定；$u+v=(2x+y)+(x-2y)=3x-y$，不是 $3x-2y$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       484
+      ],
       "origin": "02 / Q19",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-19_0.png"
@@ -828,7 +925,10 @@
       "tips": {
        "yc": "$\\sqrt{1+(f')^2}$ 化简为 $\\frac12\\mathrm{e}^{x/2}+\\frac12\\mathrm{e}^{-x/2}$，不能直接写成 $\\sqrt{1+(f')^2}=f'(x)$；形心公式的分母是弧长 $L=\\mathrm{e}-\\frac1{\\mathrm{e}}$，不是区间长度 2。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       762,
+       2322
+      ],
       "origin": "02 / Q20",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-20_0.png",
@@ -845,7 +945,9 @@
       "tips": {
        "yc": "$\\varphi'(x)=\\frac2x-2-\\ln x$ 在 $x>1$ 恒负，需 $x(1+\\ln x)>0$ 才能得 $g'<0$；取极限时不能直接断言 $A>1$，否则 $g(A)<0$ 与 $g(A)=0$ 矛盾，正是这一点说明 $A=1$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       329
+      ],
       "origin": "02 / Q21",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-21_0.png",
@@ -862,7 +964,9 @@
       "tips": {
        "yc": "$a=0$ 时 $\\lambda=2$ 虽为二重根但 $r(A-2E)=1$，此时 $A$ 可对角化，必须舍去；相似矩阵特征值必须相同，这是排除 $a=9$ 的最快方法；$P$ 的列顺序要与 $B$ 的若尔当块结构对应，不能随意交换。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       179
+      ],
       "origin": "02 / Q22",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-2-22_0.png",
@@ -900,7 +1004,9 @@
       "tips": {
        "yc": "阶数最高指趋于零最快，即幂次最大；累次积分中内层上限是 $x$，被积函数与 $t$ 无关时才可直接提出因子 $x$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       327
+      ],
       "origin": "03 / Q1",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-1_0.png"
@@ -921,7 +1027,9 @@
       "tips": {
        "yc": "对 $y$ 求偏导时链式法则产生因子 $1+\\dfrac{\\partial z}{\\partial y}$；分母是 $e^{y+z}-x$，符号颠倒会误选 D。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       484
+      ],
       "origin": "03 / Q2",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-2_0.png",
@@ -943,7 +1051,9 @@
       "tips": {
        "yc": "$x\\to-\\infty$ 时 $\\sqrt{x^2+1}\\sim -x$（不是 $x$）；斜率 $k$ 存在不代表截距 $b$ 存在，必须两者都存在才有斜渐近线。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "03 / Q3",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-3_0.png"
@@ -964,7 +1074,9 @@
       "tips": {
        "yc": "$f$ 在 $x=1$ 处是二重零点，故 $f'$ 在 $x=1$ 处只有一重零点；次数已是四次，不能再凭空增加零点。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "03 / Q4",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-4_0.png",
@@ -986,7 +1098,9 @@
       "tips": {
        "yc": "特解中乘 $x^k$ 的 $k$ 恰为 $1$ 作为特征根的重数；共轭复根情形下 $1$ 不可能是特征根。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       760
+      ],
       "origin": "03 / Q5",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-5_0.png"
@@ -1007,7 +1121,9 @@
       "tips": {
        "yc": "$I_1$ 的被积函数是 $t\\ln t$ 而非 $\\ln t$；比较 $t\\ln t$ 与 $t-1$ 要构造 $h(t)$ 并用 $h(1)=0$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       563
+      ],
       "origin": "03 / Q6",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-6_0.png",
@@ -1029,7 +1145,9 @@
       "tips": {
        "yc": "必要性中不能只由 $f(1/x)\\to0$ 就断言 $f'(0)=0$，必须借助 $f(t)/t$ 的极限与 $\\int dx/x$ 发散推出矛盾。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       228
+      ],
       "origin": "03 / Q7",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-7_0.png",
@@ -1051,7 +1169,10 @@
       "tips": {
        "yc": "$A$ 可逆时左乘 $A$ 不改变秩；$A^*(A-E)=|A|E-A^*=-2E-A^*$，这里 $|A|=-2$ 的符号不能弄错。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       25,
+       27
+      ],
       "origin": "03 / Q8",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-8_0.png"
@@ -1072,7 +1193,9 @@
       "tips": {
        "yc": "$\\lambda\\ne0$ 只能推出 $B\\alpha\\ne0$ 与 $A(B\\alpha)=\\lambda\\alpha$，不能直接认定 $A\\alpha$ 与 $B\\alpha$ 之间的倍数关系。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       177
+      ],
       "origin": "03 / Q9",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-9_0.png",
@@ -1094,7 +1217,10 @@
       "tips": {
        "yc": "伴随矩阵的特征值是 $|M|/\\lambda_i$ 而非 $\\lambda_i$；正交变换保持 $x^Tx$ 不变，约束才化为 $y_1^2+y_2^2+y_3^2=5$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       206,
+       25
+      ],
       "origin": "03 / Q10",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-10_0.png"
@@ -1115,7 +1241,10 @@
       "tips": {
        "yc": "$y=2t+t\\ln t$ 的导数是 $3+\\ln t$ 而非 $2+\\ln t$；由 $x=1$ 解 $t$ 时要舍去负根。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       329,
+       366
+      ],
       "origin": "03 / Q11",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-11_0.png",
@@ -1132,7 +1261,9 @@
       "tips": {
        "yc": "三阶乘积求导的系数是 $1,6,6$，不能漏掉 $6xg''$ 项；$g''$ 的分子是 $2\\cos x+1$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       366
+      ],
       "origin": "03 / Q12",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-12_0.png"
@@ -1148,7 +1279,9 @@
       "tips": {
        "yc": "上限是 $ab$，求导得 $bf(ab)$，不要漏乘 $b$；\"$f(e^{-x}+1)$\"是把 $e^{-x}+1$ 作为自变量代入 $f$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2321
+      ],
       "origin": "03 / Q13",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-13_0.png",
@@ -1165,7 +1298,9 @@
       "tips": {
        "yc": "抛物线 $x=2\\sqrt y$ 即 $y=x^2/4$；面积是直线减抛物线在 $[0,X]$ 上的积分，不要漏掉线段 $OA$ 对应的部分。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "03 / Q14",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-14_0.png"
@@ -1181,7 +1316,9 @@
       "tips": {
        "yc": "换元后须把 $(u,v)$ 重新记为 $(x,y)$ 才是 $f$ 的表达式；也可直接对原式两边微分，解关于 $f'_1,f'_2$ 的线性方程组。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       484
+      ],
       "origin": "03 / Q15",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-15_0.png",
@@ -1198,7 +1335,10 @@
       "tips": {
        "yc": "系数矩阵奇异只是必要条件，还须保证相容性（增广矩阵秩也降低），不能只算一个行列式就结束。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       119,
+       120
+      ],
       "origin": "03 / Q16",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-16_0.png"
@@ -1219,7 +1359,10 @@
       "tips": {
        "yc": "单调区间的分界是 $\\sqrt n$ 而非 $n$；$1^\\infty$ 型极限须取对数，不能直接用底数极限代替。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       329,
+       365
+      ],
       "origin": "03 / Q17",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-17_0.png",
@@ -1236,7 +1379,10 @@
       "tips": {
        "yc": "中点纵坐标是 $\\dfrac{y+(y-xy')}{2}$，不能漏掉 $P$ 自身的 $y$；第一象限要求 $0<x<2$，与正半轴围成三角形又要求 $x>1$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       761,
+       2322
+      ],
       "origin": "03 / Q18",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-18_0.png",
@@ -1253,7 +1399,10 @@
       "tips": {
        "yc": "由 $e^{\\cos y}=1$ 应推出 $\\cos y=0$ 而非 $\\cos y=1$；驻点 $\\left(0,\\dfrac\\pi2+k\\pi\\right)$ 是鞍点，不是极值点。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       484,
+       486
+      ],
       "origin": "03 / Q19",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-19_0.png",
@@ -1270,7 +1419,9 @@
       "tips": {
        "yc": "$D_1$ 与 $D_2$ 的被积函数根号内符号相反，不能在整块 $D$ 上直接用 $\\sqrt{xy-y^2}$；$D_2$ 的结果是 $\\pi/24$ 而非 $2/9$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       562
+      ],
       "origin": "03 / Q20",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-20_0.png"
@@ -1286,7 +1437,9 @@
       "tips": {
        "yc": "$F''$ 含因子 $(t-a)$，只在 $t\\ge a$ 时符号才由 $f''$ 决定；必要性宜用逆否命题，不能直接由积分不等式推出 $f''$ 点点非负。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       368
+      ],
       "origin": "03 / Q21",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-21_0.png",
@@ -1303,7 +1456,10 @@
       "tips": {
        "yc": "$A$ 是 $2\\times4$ 矩阵，$r(A)=2$ 要求两行线性无关，即 $\\begin{vmatrix}c_1&c_2\\\\ c_3&c_4\\end{vmatrix}\\ne0$；同解只需 $B\\alpha_i=0$，不必要求 $B$ 与 $A$ 行等价。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       157,
+       135
+      ],
       "origin": "03 / Q22",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-3-22_0.png"
@@ -1339,7 +1495,9 @@
       "tips": {
        "yc": "同阶只要求比值趋于非零常数，等价还要求比值恰为 1。$\\beta$ 的被积函数 $\\arctan t/\\sqrt t\\sim\\sqrt t$，积分主项是 $\\frac23u^{3/2}$，不能漏掉平方根带来的 $3/2$ 次幂。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       327
+      ],
       "origin": "04 / Q1",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-1_0.png"
@@ -1360,7 +1518,9 @@
       "tips": {
        "yc": "$a>0$ 保证 $f''>0$，极小值点是全局最小值点；但必须同时验证 $x\\to-\\infty$ 时 $f\\to+\\infty$（因 $-bx\\to+\\infty$），否则两个零点无从谈起。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "04 / Q2",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-2_0.png"
@@ -1381,7 +1541,9 @@
       "tips": {
        "yc": "倒置圆锥尖端在下，相似关系是 $h=2r$ 而非 $r=2h$；液面面积变化率须对 $S=\\pi r^2$ 求导，不能直接拿体积变化率代入。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "04 / Q3",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-3_0.png"
@@ -1402,7 +1564,9 @@
       "tips": {
        "yc": "严格单调递增不保证 $f'(x_0)>0$（导数可为 0）；凹凸性在复合 $f(x^3)$ 后未必保持，因为内层在 $x_0\\ne0$ 处二阶导数不为 0，会改变二阶导符号。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       367
+      ],
       "origin": "04 / Q4",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-4_0.png"
@@ -1423,7 +1587,9 @@
       "tips": {
        "yc": "端点 $x=0$ 处两个分式都是 $0/0$ 型，比较应在 $(0,1]$ 上进行；比较 $J,K$ 不能直接交叉相乘后默认不等号方向，需验证 $1+x>0$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2321
+      ],
       "origin": "04 / Q5",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-5_0.png"
@@ -1444,7 +1610,9 @@
       "tips": {
        "yc": "$\\dfrac{x+y}{\\sqrt{x^2+y^2}}$ 的极限不存在但有界，不能说它发散就断定不可微；必须把整项乘上趋于 0 的因子一并判断。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       483
+      ],
       "origin": "04 / Q6",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-6_0.png",
@@ -1466,7 +1634,9 @@
       "tips": {
        "yc": "$\\sin\\dfrac{i\\pi}{2n}=\\sin(\\pi y)$，不要误写成 $\\sin\\dfrac{\\pi y}{2}$；内层求和从 $j=i$ 开始，因此下限是 $x=2y$ 而不是 $y$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       562
+      ],
       "origin": "04 / Q7",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-7_0.png"
@@ -1487,7 +1657,10 @@
       "tips": {
        "yc": "$C_1=AB$ 的列落在 $A$ 的列空间而非 $B$ 的列空间；$r(A,B)\\le r(A)+r(B)$ 是上界而不是等式，不能随意加强。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       119,
+       27
+      ],
       "origin": "04 / Q8",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-8_0.png"
@@ -1508,7 +1681,9 @@
       "tips": {
        "yc": "「解都是解」只给出行空间包含，还要用「不同解」排除行空间相等的情形；$a=-1$ 时 $A$ 的三行线性相关，恰是同解的临界情形。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       157
+      ],
       "origin": "04 / Q9",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-9_0.png",
@@ -1530,7 +1705,9 @@
       "tips": {
        "yc": "$A$ 与 $A^T$ 相似（特征值相同）但特征向量不同，相似≠能由同一个可逆矩阵同时对角化；(C) 中要通过计算发现 $B$ 是 $A$ 的伴随而不是凭对角元素猜测。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       179
+      ],
       "origin": "04 / Q10",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-10_0.png"
@@ -1551,7 +1728,9 @@
       "tips": {
        "yc": "不能把 $y=x+1$ 直接当作反函数的渐近线；对称操作是交换 $x,y$，故截距由 $+1$ 变为 $-1$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "04 / Q11",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-11_0.png"
@@ -1567,7 +1746,9 @@
       "tips": {
        "yc": "二阶导数必须再除以 $dx/dt$，不能只对 $dy/dx$ 关于 $t$ 求导；$t=0$ 对应点 $(0,0)$ 要先验证。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365
+      ],
       "origin": "04 / Q12",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-12_0.png"
@@ -1583,7 +1764,9 @@
       "tips": {
        "yc": "$x^2+2x+2=(x+1)^2+1$ 恒正，其对数无需绝对值；常数项 $C=-2$ 来自比较 $x$ 的一次项系数。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2321
+      ],
       "origin": "04 / Q13",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-13_0.png"
@@ -1599,7 +1782,9 @@
       "tips": {
        "yc": "三个特解互差给出两个齐次解，但 $x$ 与 $x^3$ 在 $x=0$ 处不构成通常意义的基础解系，方程应写成不显含奇点的整式形式；不能直接把 $y_1=e^x$ 当作齐次解。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       758
+      ],
       "origin": "04 / Q14",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-14_0.png"
@@ -1615,7 +1800,9 @@
       "tips": {
        "yc": "$-1\\le y\\le0$ 段是圆环而非整圆盘，必须减去内壁截面；内外壁之间「距离相等」只说明两半球同心，不能把壁厚当作竖直厚度。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2322
+      ],
       "origin": "04 / Q15",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-15_0.png"
@@ -1631,7 +1818,10 @@
       "tips": {
        "yc": "$A^*$ 是伴随矩阵而非转置矩阵，其特征值是 $|A|/\\lambda$ 即 $6,3,2$，所以 $(A+A^*)\\alpha_1=7\\alpha_1$、$(A+A^*)\\alpha_2=5\\alpha_2$；若误当成转置会得到 $2\\alpha_1,4\\alpha_2$，结果错为 $8$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       180,
+       25
+      ],
       "origin": "04 / Q16",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-16_0.png"
@@ -1652,7 +1842,10 @@
       "tips": {
        "yc": "二阶导换元时必须同时对 $\\sec^2x$ 求导，产生 $2\\sec^2x\\tan x\\cdot dy/dt$ 项；切线条件 $y'(0)=0$ 是对 $x$ 的导数，因 $t'(0)=1$，恰好也等于 $dy/dt|_{t=0}$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       761,
+       228
+      ],
       "origin": "04 / Q17",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-17_0.png"
@@ -1668,7 +1861,9 @@
       "tips": {
        "yc": "约束是圆弧而非整圆，必须补查端点 $(\\pm\\sqrt3,0)$；由 $z^3+2z=c$ 求 $z$ 时注意该三次函数严格递增，根唯一。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       486
+      ],
       "origin": "04 / Q18",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-18_0.png"
@@ -1684,7 +1879,9 @@
       "tips": {
        "yc": "$D$ 只在第一、三象限，不是整个平面；对称消去的是一次项 $y$，不能把 $3xy$ 也消掉；极坐标中 $r$ 的上限是 $\\sqrt{2\\sin2\\theta}$ 而非 $2\\sin2\\theta$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       562
+      ],
       "origin": "04 / Q19",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-19_0.png",
@@ -1701,7 +1898,10 @@
       "tips": {
        "yc": "递推因子是 $\\left(-\\dfrac\\pi4\\right)^k$，求面积时取绝对值得到公比 $\\dfrac\\pi4<1$；$f'(0)=1$ 要由 $[(1-x)\\arctan x]'$ 在 $0$ 处取值确认，不能想当然。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       367,
+       2322
+      ],
       "origin": "04 / Q20",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-20_0.png",
@@ -1718,7 +1918,9 @@
       "tips": {
        "yc": "$F'(x)$ 中 $xg^2(x)$ 与新引入的 $-2g(x)\\int_0^x g$ 必须同时保留才能配方；$f'$ 连续保证上述积分与求导合法，题设 $f(0)=0$ 是 $f=\\int f'$ 的关键。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       368
+      ],
       "origin": "04 / Q21",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-21_0.png"
@@ -1734,7 +1936,10 @@
       "tips": {
        "yc": "$Q$ 来自 $A$，$R$ 来自 $B$，两者对应同一标准形 $z_1^2+z_2^2$，故组合方式是 $P=QR^T$ 而不是 $Q^TR$；$\\lambda=1$ 的特征子空间是二维的，$\\gamma_1,\\gamma_2$ 的选取只要正交单位即可，不唯一。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       209,
+       203
+      ],
       "origin": "04 / Q22",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-4-22_0.png",
@@ -1771,7 +1976,9 @@
       "tips": {
        "yc": "$1-\\cos(x-1)$ 的等价无穷小是关于 $x-1$ 的；在 $x=-1$ 与 $x=0$ 处它趋于非零常数，误用 $u^2/2$ 会得出错误结论。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       328
+      ],
       "origin": "05 / Q1",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-1_0.png"
@@ -1792,7 +1999,9 @@
       "tips": {
        "yc": "$1-\\cos u\\sim u^2/2$ 只在 $u\\to0$ 时成立，本题必须用严格不等式 $1-\\cos u<u^2/2$（可由函数 $u^2/2-(1-\\cos u)$ 单调递增证明）才能层层递推。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       327
+      ],
       "origin": "05 / Q2",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-2_0.png",
@@ -1814,7 +2023,9 @@
       "tips": {
        "yc": "在 $(-2,2)$ 内 $|\\sin x|$ 的不可导点只有 $x=0$（$\\pm\\pi$ 不在区间内）；不能因为 $x^2-1$ 有零点就误判 $f$ 在 $\\pm1$ 不可导。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       367
+      ],
       "origin": "05 / Q3",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-3_0.png"
@@ -1835,7 +2046,9 @@
       "tips": {
        "yc": "变上限积分 $\\int_0^{\\varphi(x)}h(t)dt$ 的奇偶性由 $\\varphi$ 与 $h$ 共同决定：本题 $\\varphi=\\sin x$ 为奇、$h$ 为奇，结果才是偶函数；不要把「奇函数的变上限积分必为偶函数」当通用结论。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2321
+      ],
       "origin": "05 / Q4",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-4_0.png"
@@ -1856,7 +2069,9 @@
       "tips": {
        "yc": "复根情形不能只写 $a>0$ 就结束，还须由判别式小于零得到 $b>a^2/4$，合并后才得到 $a>0,\\ b>0$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       760
+      ],
       "origin": "05 / Q5",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-5_0.png"
@@ -1877,7 +2092,9 @@
       "tips": {
        "yc": "原式上限 $-\\sin x$ 小于下限 $\\sin\\frac{x}{2}$，必须先提出负号；$y<0$ 时 $\\arcsin y<0$，右边界是 $\\pi+\\arcsin y$ 而不是 $\\pi-\\arcsin y$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       562
+      ],
       "origin": "05 / Q6",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-6_0.png"
@@ -1898,7 +2115,9 @@
       "tips": {
        "yc": "$\\int^{+\\infty}\\dfrac{dx}{x\\ln x}$ 发散而 $\\int^{+\\infty}\\dfrac{dx}{x\\ln^2x}$ 收敛，只差一个对数幂次；构造反例时还要注意 $f\\ge0$ 且连续。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       228
+      ],
       "origin": "05 / Q7",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-7_0.png"
@@ -1919,7 +2138,9 @@
       "tips": {
        "yc": "等价要求两个向量组互相能线性表示，只检查 $r(\\alpha)=r(\\beta)$ 不够，必须检验合并矩阵不增秩；题中 $\\alpha_2=(1,3,m)^T$ 的 $m$ 出现在第三行第五列，不要与 $\\beta$ 的分量混淆。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       121
+      ],
       "origin": "05 / Q8",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-8_0.png",
@@ -1941,7 +2162,9 @@
       "tips": {
        "yc": "由 $AA^T\\beta=0$ 到 $A^T\\beta=0$ 必须借助 $\\beta^TAA^T\\beta=\\|A^T\\beta\\|^2$ 的正定性，不能两边直接「约去」$A$；$A^TAX=0$ 解唯一需要 $r(A)=n$，题中没有这个条件。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       132
+      ],
       "origin": "05 / Q9",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-9_0.png"
@@ -1962,7 +2185,10 @@
       "tips": {
        "yc": "$\\alpha\\beta^T$ 非对称，不能直接拿它求惯性指数；二次型对应的对称阵是 $\\dfrac{\\alpha\\beta^T+\\beta\\alpha^T}{2}$，其特征值为 $\\pm\\dfrac{1}{2},0$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       208,
+       201
+      ],
       "origin": "05 / Q10",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-10_0.png",
@@ -1984,7 +2210,9 @@
       "tips": {
        "yc": "$\\xi$ 依赖于 $x$ 且随 $x\\to0$ 而趋于 $0$，须先取对数把指数拉下来；若误把 $\\xi$ 当作与 $x$ 同阶的独立变量直接代入会得到错误系数。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       329
+      ],
       "origin": "05 / Q11",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-11_0.png"
@@ -2000,7 +2228,9 @@
       "tips": {
        "yc": "$\\frac{dx}{dt}=e^{-t^2}$ 而非 $e^{t^2}$，做商后指数变为 $e^{t^2+y}$；不要忘记先由 $x=0$ 定出 $t=1$ 再由隐式方程定出 $y=0$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       366
+      ],
       "origin": "05 / Q12",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-12_0.png"
@@ -2016,7 +2246,10 @@
       "tips": {
        "yc": "上限是 $2n$ 而非 $n$，积分区间是 $[0,2]$；第一项虽趋于 0 但仍须单独说明，不能直接丢弃。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       329,
+       2321
+      ],
       "origin": "05 / Q13",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-13_0.png",
@@ -2033,7 +2266,9 @@
       "tips": {
        "yc": "积分下限是终点到近端的距离 $a$；$\\ln\\dfrac{x}{x+a}$ 在无穷远处趋于 $0$、在 $x=a$ 处为 $\\ln\\dfrac{1}{2}$，相减得 $\\ln2$，符号不能弄反。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       2322
+      ],
       "origin": "05 / Q14",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-14_0.png"
@@ -2049,7 +2284,10 @@
       "tips": {
        "yc": "$f(0,\\sin t)$ 需乘上 $\\frac{\\sin t}{t}\\to1$ 才能凑成对 $y$ 的差商；沿路径 $(t,t)$ 的差商极限是 $f_x+f_y$，不能只写 $f_x$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       485,
+       484
+      ],
       "origin": "05 / Q15",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-15_0.png",
@@ -2066,7 +2304,10 @@
       "tips": {
        "yc": "$A_{31}$ 的余子式是删去第 3 行第 1 列后剩下的 $\\begin{pmatrix}b&1\\\\a&-1\\end{pmatrix}$，其中右下角元素是 $A$ 的 $(2,2)$ 元 $a$；符号 $(-1)^{i+j}$ 须逐项确认。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       11,
+       25
+      ],
       "origin": "05 / Q16",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-16_0.png"
@@ -2087,7 +2328,9 @@
       "tips": {
        "yc": "$\\int\\arctan t\\,dt=t\\arctan t-\\frac{1}{2}\\ln(1+t^2)$；代入上下限后出现 $\\arctan1=\\frac{\\pi}{4}$ 与 $\\ln\\frac{5}{2}$，符号容易弄反；极坐标中角度上限是 $\\frac{\\pi}{3}$（由 $2\\cos\\theta\\ge1$ 定出）。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       562
+      ],
       "origin": "05 / Q17",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-17_0.png"
@@ -2103,7 +2346,10 @@
       "tips": {
        "yc": "先对 $x$ 积分时出现的「常数」是 $y$ 的函数，必须由 $f'_y(0,y)$ 确定；旋转体面积是 $\\pi(y-1)^2$，其中半径的平方已消去绝对值，但不能漏乘 $\\pi$。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       484,
+       2322
+      ],
       "origin": "05 / Q18",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-18_0.png"
@@ -2119,7 +2365,9 @@
       "tips": {
        "yc": "驻点处虽 $z'_x=z'_y=0$，但 $\\dfrac{1}{e}(\\ln z+1)$ 随点变化：$(0,0)$ 处为 $1$、$(1,1)$ 处为 $2$，代入时不能用同一个系数；$z''_{yy}$ 方程中的常数是 $+6$，故 $C$ 为负。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       486
+      ],
       "origin": "05 / Q19",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-19_0.png",
@@ -2136,7 +2384,10 @@
       "tips": {
        "yc": "曲率半径公式中分母是 $y''$ 而非 $|y''|$（本题凹函数 $y''>0$），法线斜率是 $-\\frac1{y'}$；降阶后取 $p=\\sqrt{y^2-1}$ 的正根要由 $y'(0)=1$ 确定。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       365,
+       761
+      ],
       "origin": "05 / Q20",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-20_0.png",
@@ -2153,7 +2404,9 @@
       "tips": {
        "yc": "两个泰勒余项中的 $\\xi_1,\\xi_2$ 一般不同，不能合并；消去 $f'(x_0)$ 的权重是 $(1-x_0)$ 与 $x_0$，不是随便取的数。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       368
+      ],
       "origin": "05 / Q21",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-21_0.png"
@@ -2169,7 +2422,10 @@
       "tips": {
        "yc": "$P$ 的列必须与 $B$ 的特征向量列按相同特征值顺序对应，直接用 $P_1$ 而不乘 $P_2^{-1}$ 一般得不到 $B$；$Q_1,Q_2$ 不唯一，给出一种满足 $A=Q_1Q_2$、$B=Q_2Q_1$ 的分解即可。"
       },
-      "categoryIds": [],
+      "categoryIds": [
+       179,
+       32
+      ],
       "origin": "05 / Q22",
       "ansImg": [
        "data/img/zx_site/mn27cui6pdf-5-22_0.png",

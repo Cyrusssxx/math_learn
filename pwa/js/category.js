@@ -1305,6 +1305,9 @@ let sideClosed = (function () { try { return localStorage.getItem(CAT_SIDE_KEY) 
 const YEAR_SORT_KEY = 'catYearSortDesc';
 let yearSortDesc = (function () { try { return localStorage.getItem(YEAR_SORT_KEY) !== '0'; } catch (e) { return true; } })();
 let examPapers = [];    // 真题套卷（含后并入的大观园习题卷）
+// 崔命六套卷 5 套 110 题：只喂 ♥ 汇总页 / 复测页（allEntriesAllSources），
+// 不进分类页主树，也不进拼卷池（用户口径：拼卷只刷核心题库）。
+let cui6Papers = [];
 let corePapers = [];    // 核心题库（单「卷」，12 节：高数 6 节 + 线代 6 节=臻选题）
 let examStemSet = new Set();   // 真题题干归一化集合（仅真题，不含大观园习题卷）——供大观园题库精确去重
 
@@ -1849,7 +1852,7 @@ function renderTree() {
     })();
     if (!entries.length) {
         el.innerHTML = HEART_MODE
-            ? '<div class="empty-tip">还没有 ♥ 过的题。在拼卷页或核心题库题卡右侧点一下 ♡ 即可。</div>'
+            ? '<div class="empty-tip">还没有 ♥ 过的题。在真题页、拼卷页或核心题库题卡右侧点一下 ♡ 即可。</div>'
             : '<div class="empty-tip">当前筛选条件下没有题目。到真题页点 ☆ 收藏，或点题右侧「不熟/不会」打标记后，这里会按章节汇总。</div>';
         return;
     }
@@ -2592,6 +2595,7 @@ function allEntriesAllSources() {
         }
     };
     pushPapers(examPapers);
+    pushPapers(cui6Papers);          // 崔6：只在 ♥ 页/复测页可见，分类页主树不收
     pushPapers(corePapers);          // 已含并入的线代重点题（fromX）与线代臻选题（替代原 346 题线代）
     for (const list of [bankItems, ysItems]) {
         for (const e of (list || [])) out.push({ paper: e.paper, secTitle: e.secTitle || '', q: e.q });
@@ -2706,7 +2710,7 @@ function renderReview() {
     rvSetupAutoMore();
 }
 
-// ============ ♥ 喜欢页（category.html?heart=1）：拼卷或核心题库里标过 ♥ 的题汇总 ============
+// ============ ♥ 喜欢页（category.html?heart=1）：真题页/拼卷/核心题库标过 ♥ 的题汇总 ============
 /** 独立视图：只显示 localStorage.ppHeart 里的题，跨全部题库来源；在拼卷/核心题库题卡上点 ♥ 即加入。
  *  不与抽题池互通（不改 qDraw / 不占名额），收藏/状态/笔记仍走原 qid，自动同步。 */
 function applyHeartMode() {
@@ -2724,7 +2728,7 @@ function applyHeartMode() {
     if (sideT) sideT.textContent = '♥ 知识点分类';
     const sub = document.getElementById('examSub');
     if (sub) {
-        sub.textContent = '拼卷或核心题库里标过 ♥ 的题目汇总 · 跨全部题库来源 · 可在此取消标记 · 与真题/分类页实时同步';
+        sub.textContent = '真题页/拼卷/核心题库标过 ♥ 的题目汇总 · 跨全部题库来源 · 可在此取消标记 · 与真题/分类页实时同步';
         sub.hidden = false;
     }
     ['srcToggle', 'unmarkedFirst', 'yearSortBtn'].forEach(id => {
@@ -2820,13 +2824,13 @@ function renderHeart() {
         : '';
     let html = `<div class="paper-head">
         <h1>♥ · ${counts.all} 题${catNode ? ` <span class="hf-cat-count">/ 共 ${totalAll} 题</span>` : ''}</h1>
-        <div class="paper-sub">拼卷题卡或核心题库题卡上点 ♥ 的题都会汇总到这里（跨全部题库来源）· 左侧按知识点分类 · 标记不进抽题池 · 状态/笔记实时同步</div>
+        <div class="paper-sub">真题页/拼卷/核心题库题卡上点 ♥ 的题都会汇总到这里（跨全部题库来源）· 左侧按知识点分类 · 标记不进抽题池 · 状态/笔记实时同步</div>
         ${catTip}
         <div class="hf-filter">${btns}</div>
     </div>`;
     if (!list.length) {
         html += `<div class="empty-tip">${catNode ? '该知识点下还没有 ♥ 过的题。点左侧「♥ 全部」回到全部，或换个知识点。'
-            : (counts.all ? '当前筛选下没有题目。' : '还没有标记过 ♥。到拼卷页或核心题库做题时，在题卡右侧状态栏点一下 ♡ 即可。')}</div>`;
+            : (counts.all ? '当前筛选下没有题目。' : '还没有标记过 ♥。到真题页、拼卷页或核心题库做题时，在题卡右侧状态栏点一下 ♡ 即可。')}</div>`;
         el.innerHTML = html;
         renderNav();            // 空列表也要把题号球清成「—」
         return;
@@ -2869,7 +2873,7 @@ window.addEventListener('storage', (e) => {
 // 拼卷模式：独立页 paper.html（强刷首帧即拼卷骨架，不闪分类页）或旧链接 category.html?paper=1（兼容旧书签/入口）
 // ⚠️ 两种入口必须等价：pathname 命中 paper.html 即拼卷，不再依赖 URL 参数是否被 SW/刷新保留。
 const PAPER_MODE = /(?:^|\/)paper\.html$/i.test(location.pathname) || new URLSearchParams(location.search).get('paper') === '1';
-/** ♥ 喜欢页（category.html?heart=1）：汇总所有在拼卷或核心题库里标过 ♥ 的题（跨全部题库来源） */
+/** ♥ 喜欢页（category.html?heart=1）：汇总所有在真题页/拼卷/核心题库里标过 ♥ 的题（跨全部题库来源） */
 const HEART_MODE = new URLSearchParams(location.search).get('heart') === '1';
 
 /** 卷面结构 + 分值（解答题 4×12 + 2×11 = 70，与选择 50 + 填空 30 合计 150） */
@@ -4559,10 +4563,11 @@ let _examLoaded = false;        // 真题/大观园数据是否已到位（拼�
 function loadExamSources() {
     if (_examSrc) return _examSrc;
     _examSrc = (async () => {
-        const [er, br, dgyr] = await Promise.all([
+        const [er, br, dgyr, cr] = await Promise.all([
             fetch('data/exam.json').catch(() => null),
             fetch('data/bank_questions.json').catch(() => null),
             fetch('data/dgy_items.json').catch(() => null),
+            fetch('data/mn27_cui6_papers.json').catch(() => null),
         ]);
         if (!er || !er.ok) throw new Error('加载真题失败: ' + (er && er.status));
         const t0 = performance.now();
@@ -4612,6 +4617,11 @@ function loadExamSources() {
             const ns = normStem(e.q.stem);
             return !(ns.length >= 20 && examStemSet.has(ns));
         });
+    }
+    // 崔6只给 ♥ 页/复测页查题源，不改 examPapers（分类树与拼卷池口径保持原样）
+    if (cr && cr.ok) {
+        try { cui6Papers = await cr.json(); }
+        catch (e) { console.warn('崔6题库解析失败', e); }
     }
         _examLoaded = true;
         _ppIdx = null;          // 索引可能建在真题数据到位之前 → 必须失效重建

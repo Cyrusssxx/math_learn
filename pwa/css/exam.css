@@ -513,6 +513,16 @@ html.dark .exam-btn.on { color: #e5c860; }
 .q-st-btn.q-st-mst.on { background: #2f9e44; border-color: #2f9e44; color: #fff; }
 .q-st-btn.q-st-unfam.on { background: #f59f00; border-color: #f59f00; color: #fff; }
 .q-st-btn.q-st-unk.on { background: #e03131; border-color: #e03131; color: #fff; }
+/* ♥ 喜欢标记：与分类页同款，独立于掌握度三态（不会被状态切换抹掉） */
+.q-st-btn.q-st-heart {
+    font-size: 17px;
+    line-height: 1;
+    padding: 7px 12px;
+    border-radius: 50%;
+    color: var(--text-faint, #888);
+}
+.q-st-btn.q-st-heart:hover { color: #e64980; border-color: #e64980; }
+.q-st-btn.q-st-heart.on { background: #e64980; border-color: #e64980; color: #fff; }
 /* 窄屏：侧条收进卡片右缘内侧，避免溢出视口 */
 @media (max-width: 760px) {
     #examMain .q-status-rail, #catMain .q-status-rail { right: 8px; }

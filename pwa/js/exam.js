@@ -81,6 +81,42 @@ function migrateFavTimes() {
     if (changed) favSave(f);
 }
 migrateFavTimes();
+
+// ============ ♥ 喜欢标记（与分类页 category.js 共用同一份 localStorage ppHeart） ============
+// 真题页题卡也能标 ♥，写进 ?heart=1 汇总页；收藏/掌握是另外两套状态，互不干扰。
+const EXAM_HEART_KEY = 'ppHeart';
+function heartGet() {
+    try { return JSON.parse(localStorage.getItem(EXAM_HEART_KEY)) || {}; } catch (e) { return {}; }
+}
+function heartSave(obj) {
+    try { localStorage.setItem(EXAM_HEART_KEY, JSON.stringify(obj)); }
+    catch (e) { console.error('♥ 标记保存失败:', e); }
+}
+function isHeart(qid) { return !!heartGet()[qid]; }
+function toggleHeart(qid, btn) {
+    const h = heartGet();
+    const on = !h[qid];
+    if (on) h[qid] = { t: Date.now() }; else delete h[qid];
+    heartSave(h);
+    if (btn) {
+        btn.classList.toggle('on', on);
+        btn.textContent = on ? '♥' : '♡';
+        btn.title = on ? '已标记喜欢（再点取消，♥ 页汇总）' : '标记喜欢（♥ 页汇总）';
+    }
+    return on;
+}
+// 跨标签页同步：分类页/拼卷页改了 ♥，真题页按钮实时跟着变
+window.addEventListener('storage', function (e) {
+    if (e.key !== EXAM_HEART_KEY) return;
+    document.querySelectorAll('.q-status-rail .q-st-heart').forEach(b => {
+        const rail = b.closest('.q-status-rail');
+        const qid = rail && rail.dataset.qid;
+        const on = qid ? isHeart(qid) : false;
+        b.classList.toggle('on', on);
+        b.textContent = on ? '♥' : '♡';
+    });
+});
+
 function toggleFav(qid, btn) {
     const f = favGet();
     if (f[qid]) delete f[qid]; else f[qid] = { t: Date.now() };
@@ -1361,6 +1397,7 @@ function qCard(p, sec, q, secIdx) {
             <button class="q-st-btn q-st-mst${statusOf(qid) === 'mastered' ? ' on' : ''}" onclick="toggleQStatus(this,'${qid}','mastered')" title="标记为「掌握」（绿色；再点取消）">掌握</button>
             <button class="q-st-btn q-st-unfam${statusOf(qid) === 'unfamiliar' ? ' on' : ''}" onclick="toggleQStatus(this,'${qid}','unfamiliar')" title="标记为「不熟」（黄色；再点取消）">不熟</button>
             <button class="q-st-btn q-st-unk${statusOf(qid) === 'unknown' ? ' on' : ''}" onclick="toggleQStatus(this,'${qid}','unknown')" title="标记为「不会」（红色；再点取消）">不会</button>
+            <button class="q-st-btn q-st-heart${isHeart(qid) ? ' on' : ''}" onclick="toggleHeart('${qid}',this)" title="${isHeart(qid) ? '已标记喜欢（再点取消，♥ 页汇总）' : '标记喜欢（♥ 页汇总）'}">${isHeart(qid) ? '♥' : '♡'}</button>
         </div>
         <div class="q-body">${stem}${figHtml}${options}</div>
         <div class="q-ops">
