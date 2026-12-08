@@ -55,10 +55,23 @@ function extractFn(src, name) {
     throw new Error('抽取失败（括号不配平）: ' + name);
 }
 
-const FN_NAMES = ['normFont', 'searchTokens', 'searchBlob', 'entrySearchBlob', 'setCatSearchKw', 'catSearchMatch'];
+const FN_NAMES = ['normFont', 'searchTokens', 'searchBlob', 'entryNoteBlob', 'entrySearchBlob', 'setCatSearchKw', 'catSearchMatch'];
 const body = 'let catSearchKw="";let catSearchToks=[];\n' + FN_NAMES.map(n => extractFn(SRC, n)).join('\n');
-// cats 作为外部依赖注入
-const factory = new Function('cats', body + '\nreturn {normFont,searchTokens,searchBlob,entrySearchBlob,setCatSearchKw,catSearchMatch,getTok:()=>catSearchToks};');
+// cats / qidOf / localStorage 作为外部依赖注入（笔记存在 examNote-<qid>，测试用内存 store）
+const stubQid = (p, n) => p + '-' + n;
+function factory(catsArg, seed) {
+    const store = Object.assign({}, seed || {});
+    const ls = {
+        getItem(k) { return Object.prototype.hasOwnProperty.call(store, k) ? store[k] : null; },
+        setItem(k, v) { store[k] = String(v); },
+        removeItem(k) { delete store[k]; },
+    };
+    const api = new Function('cats', 'qidOf', 'localStorage',
+        body + '\nreturn {normFont,searchTokens,searchBlob,entryNoteBlob,entrySearchBlob,setCatSearchKw,catSearchMatch,getTok:()=>catSearchToks};'
+    )(catsArg, stubQid, ls);
+    api.__store = store;
+    return api;
+}
 
 /* ---------- 断言器 ---------- */
 let pass = 0, fail = 0;
@@ -144,6 +157,25 @@ M2.setCatSearchKw('随便');
 M2.catSearchMatch(e2);
 ok('二次调用复用缓存', e2._sb === firstSb);
 
+// A5 题目笔记纳入搜索（examNote-<qid>；同一 entry 改笔记立即生效）
+const eN = mkEntry('一道普通题');
+M2.__store['examNote-p-1'] = '我的易错点：先把分母有理化';
+M2.setCatSearchKw('有理化');
+ok('搜到题卡笔记里的中文字', M2.catSearchMatch(eN), 'blob=' + M2.entrySearchBlob(eN));
+M2.setCatSearchKw('有理化 不存在');
+ok('笔记同样遵守 AND', !M2.catSearchMatch(eN));
+M2.__store['examNote-p-1'] = '改成用等价无穷小替换';
+M2.setCatSearchKw('等价无穷小');
+ok('改完笔记立刻搜到新词（同一 entry 不缓存旧笔记）', M2.catSearchMatch(eN));
+M2.setCatSearchKw('有理化');
+ok('改完笔记旧词立刻搜不到', !M2.catSearchMatch(eN));
+M2.__store['examNote-p-1'] = '注意 $\\int_0^1 f(t)\\,dt$ 的换元';
+M2.setCatSearchKw('int01');
+ok('笔记里的 LaTeX 公式也能搜', M2.catSearchMatch(eN), 'blob=' + M2.entrySearchBlob(eN));
+delete M2.__store['examNote-p-1'];
+M2.setCatSearchKw('等价无穷小');
+ok('删掉笔记后搜不到旧词', !M2.catSearchMatch(eN));
+
 /* ================= B. 真实题库命中数 ================= */
 console.log('=== B. 真实题库 ===');
 const catsReal = JSON.parse(fs.readFileSync(path.join(ROOT, 'pwa/data/exam_categories.json'), 'utf8'));
@@ -192,9 +224,19 @@ ok('首轮全库搜索 < 2000ms', Math.max(...Object.values(report).map(r => r.m
 /* ================= C. 变异反向验证（证明上面的断言不是恒真） ================= */
 console.log('=== C. 变异反向验证 ===');
 function buildFrom(src, catsArg) {
-    return new Function('cats', 'let catSearchKw="";let catSearchToks=[];\n' +
+    const store = {};
+    const ls = {
+        getItem(k) { return Object.prototype.hasOwnProperty.call(store, k) ? store[k] : null; },
+        setItem(k, v) { store[k] = String(v); },
+        removeItem(k) { delete store[k]; },
+    };
+    const api = new Function('cats', 'qidOf', 'localStorage',
+        'let catSearchKw="";let catSearchToks=[];\n' +
         FN_NAMES.map(n => extractFn(src, n)).join('\n') +
-        '\nreturn {normFont,searchTokens,searchBlob,entrySearchBlob,setCatSearchKw,catSearchMatch};')(catsArg);
+        '\nreturn {normFont,searchTokens,searchBlob,entryNoteBlob,entrySearchBlob,setCatSearchKw,catSearchMatch};'
+    )(catsArg, stubQid, ls);
+    api.__store = store;
+    return api;
 }
 
 // 变异 1：去掉「结构符号当分隔」这一步 → `\int_0^x` 里的 _ ^ 会留在结果里，搜 int0x 应失败
@@ -220,6 +262,16 @@ if (V2SRC !== SRC) {
     const e1y = mkEntry('求极限 $\\lim\\limits_{x\\to0}\\dfrac{\\sin x}{x}$');
     V2.setCatSearchKw('极限 不存在');
     ok('变异2 后 AND 失效（证明 AND 断言有效）', V2.catSearchMatch(e1y));
+}
+
+// 变异 3：把笔记从 blob 里摘掉 → 搜「独立暗号词」必须失败（证明笔记断言不是恒真）
+const V3SRC = SRC.replace('e._sb = e._sbDoc + entryNoteBlob(e);', 'e._sb = e._sbDoc;');
+ok('变异3 替换点存在', V3SRC !== SRC);
+if (V3SRC !== SRC) {
+    const V3 = buildFrom(V3SRC, cats);
+    V3.__store['examNote-p-1'] = '独立暗号词';
+    V3.setCatSearchKw('独立暗号词');
+    ok('变异3 后笔记词搜不到（证明笔记断言有效）', !V3.catSearchMatch(mkEntry('普通题')));
 }
 
 /* ================= 汇总 ================= */

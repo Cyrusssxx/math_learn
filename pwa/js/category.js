@@ -4082,14 +4082,27 @@ function searchBlob(md) {
         .replace(/[${}^_&\\`*]/g, ' ');             // 结构符号一律当分隔
     return t.toLowerCase().replace(/\s+/g, '');
 }
-/** 每题只算一次（allEntries 里的对象在切源 / 改标记前不会重建） */
+/** 题卡笔记（examNote-<qid>）并入搜索：用户自己写的文字也应能搜到。
+ *  文档部分可缓存；笔记随时会改，不缓存，每次现读现归一化，避免搜到旧文字。 */
+function entryNoteBlob(e) {
+    let raw = '';
+    try {
+        const qid = qidOf(e.paper && e.paper.id, e.q && e.q.no);
+        raw = localStorage.getItem('examNote-' + qid) || '';
+    } catch (err) { return ''; }
+    return raw ? searchBlob(raw) : '';
+}
+/** 文档部分每题只算一次（allEntries 里的对象在切源 / 改标记前不会重建）；
+ *  笔记部分每次拼上，保证改完笔记立刻能搜到新词。 */
 function entrySearchBlob(e) {
-    if (e._sb != null) return e._sb;
-    const q = e.q || {}, p = e.paper || {};
-    const c = cats[String(e.catId)];
-    const path = c ? (c.path || c.name || c.display || '') : '';
-    e._sb = searchBlob([p.year, p.title, q.no, q.source, q.stem, q.idea, q.answer,
+    if (e._sbDoc == null) {
+        const q = e.q || {}, p = e.paper || {};
+        const c = cats[String(e.catId)];
+        const path = c ? (c.path || c.name || c.display || '') : '';
+        e._sbDoc = searchBlob([p.year, p.title, q.no, q.source, q.stem, q.idea, q.answer,
                         q.tips ? JSON.stringify(q.tips) : '', path, e.secTitle].join(' '));
+    }
+    e._sb = e._sbDoc + entryNoteBlob(e);
     return e._sb;
 }
 /** 统一入口：改搜索词必须走这里，保证原文与分词同步 */
@@ -4122,7 +4135,7 @@ function clearCatSearch() {
     renderMain();
 }
 
-// 搜索匹配：题干 / 答案 / 思路 / 易错 / 年份 / 题号 / 知识点路径 —— 所有分词全部命中才算
+// 搜索匹配：题干 / 答案 / 思路 / 易错 / 我的笔记 / 年份 / 题号 / 知识点路径 —— 所有分词全部命中才算
 function catSearchMatch(e) {
     if (!catSearchToks.length) return true;
     const blob = entrySearchBlob(e);
