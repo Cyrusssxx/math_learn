@@ -2,7 +2,7 @@
  * 预缓存全部页面/样式/脚本/笔记数据/KaTeX/图标，安装后完全离线可用。
  * 升级笔记数据或代码后：改 CACHE_VER 版本号即可让客户端自动换新缓存。
  */
-const CACHE_VER = 'mathcards-cd6e9a571a';
+const CACHE_VER = 'mathcards-285f062702';
 
 /* 图片独立缓存（2026-10-31）：图片占 190MB，跟着 CACHE_VER 一起换代会导致「每次发版全部重下」。
    这里用固定的 cache 名，activate 时**不删**它，发版后图片仍然命中缓存。
@@ -62,6 +62,7 @@ const PRECACHE = [
     // 27 模拟卷精选题（亚瑟爱数学 2026.11，37 题）——分类题库独立大分类 + 拼卷池
     'data/ys27_items.json',
     'data/mn27_cui6_papers.json',
+    'data/mn27_cui_final_papers.json',
     'data/img/mn27/mn27_qcui01_03.png',
     'data/img/zx_site/mn27cui6pdf-1-10_0.png',
     'data/img/zx_site/mn27cui6pdf-1-10_1.png',
@@ -717,7 +718,42 @@ const PRECACHE = [
     'vendor/katex/fonts/KaTeX_Size4-Regular.woff2',
     'vendor/katex/fonts/KaTeX_Typewriter-Regular.woff2',
     'icons/icon-192.png',
-    'icons/icon-512.png'
+    'icons/icon-512.png',
+    'data/img/zx_site/mn27cuifinal-10_0.png',
+    'data/img/zx_site/mn27cuifinal-11_0.png',
+    'data/img/zx_site/mn27cuifinal-12_0.png',
+    'data/img/zx_site/mn27cuifinal-13_0.png',
+    'data/img/zx_site/mn27cuifinal-14_0.png',
+    'data/img/zx_site/mn27cuifinal-15_0.png',
+    'data/img/zx_site/mn27cuifinal-16_0.png',
+    'data/img/zx_site/mn27cuifinal-16_1.png',
+    'data/img/zx_site/mn27cuifinal-17_0.png',
+    'data/img/zx_site/mn27cuifinal-17_1.png',
+    'data/img/zx_site/mn27cuifinal-18_0.png',
+    'data/img/zx_site/mn27cuifinal-18_1.png',
+    'data/img/zx_site/mn27cuifinal-19_0.png',
+    'data/img/zx_site/mn27cuifinal-19_1.png',
+    'data/img/zx_site/mn27cuifinal-1_0.png',
+    'data/img/zx_site/mn27cuifinal-20_0.png',
+    'data/img/zx_site/mn27cuifinal-20_1.png',
+    'data/img/zx_site/mn27cuifinal-21_0.png',
+    'data/img/zx_site/mn27cuifinal-21_1.png',
+    'data/img/zx_site/mn27cuifinal-22_0.png',
+    'data/img/zx_site/mn27cuifinal-2_0.png',
+    'data/img/zx_site/mn27cuifinal-3_0.png',
+    'data/img/zx_site/mn27cuifinal-3_1.png',
+    'data/img/zx_site/mn27cuifinal-4_0.png',
+    'data/img/zx_site/mn27cuifinal-4_1.png',
+    'data/img/zx_site/mn27cuifinal-5_0.png',
+    'data/img/zx_site/mn27cuifinal-5_1.png',
+    'data/img/zx_site/mn27cuifinal-6_0.png',
+    'data/img/zx_site/mn27cuifinal-6_1.png',
+    'data/img/zx_site/mn27cuifinal-7_0.png',
+    'data/img/zx_site/mn27cuifinal-7_1.png',
+    'data/img/zx_site/mn27cuifinal-8_0.png',
+    'data/img/zx_site/mn27cuifinal-8_1.png',
+    'data/img/zx_site/mn27cuifinal-9_0.png',
+    'data/img/zx_site/mn27cuifinal-9_1.png',
 ];
 
 self.addEventListener('install', (e) => {

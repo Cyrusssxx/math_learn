@@ -1,0 +1,865 @@
+[
+ {
+  "id": "mn27-cui-final",
+  "year": "27模拟",
+  "title": "27 小崔说数·终极模拟卷",
+  "group": "mock",
+  "source": "小崔说数-考研数学\"终极\"模拟卷解析（数二）.pdf",
+  "pages": "试卷 p1–p6",
+  "sections": [
+   {
+    "title": "一、选择题（1—16）",
+    "questions": [
+     {
+      "no": 1,
+      "kind": "choice",
+      "stem": "曲线 $y=(x-1)(x-2)^2(x-3)^3(x-4)^4$ 的拐点是（ ）.",
+      "options": [
+       "$(1,0)$",
+       "$(2,0)$",
+       "$(3,0)$",
+       "$(4,0)$"
+      ],
+      "answer": "C\n\n令 \n$$\ny=(x-3)^3g(x),\\quad g(x)=(x-1)(x-2)^2(x-4)^4.\n$$\n 有 $g(3)=2\\ne0$。求二阶导可得 \n$$\ny''=(x-3)\\left[6g(x)+6(x-3)g'(x)+(x-3)^2g''(x)\\right].\n$$\n 方括号内函数在 $x=3$ 处取值为 $6g(3)=12\\gt0$，故在 $x=3$ 附近保持正号，于是 $y''$ 的符号由 $x-3$ 决定，在 $x=3$ 两侧变号，所以 $(3,0)$ 是拐点。其余选项对应因子重数分别为 $1,2,4$，不能由此产生二阶导数变号的拐点。选 C。",
+      "idea": "① 因子 $(x-3)^3$ 是奇重数，其余因子 $(x-1),(x-2)^2,(x-4)^4$ 在 $x=3$ 处不为零；② 提出 $(x-3)^3$ 并记 $g(3)=2\\ne0$，求二阶导得 $y''=(x-3)[6g(3)+\\cdots]$，括号附近保持正号；③ $y''$ 符号由 $(x-3)$ 决定并在两侧变号，故 $(3,0)$ 是拐点；偶重数因子（$x_2,x_4$）与一重一次因子（$x_1$）均不产生拐点。",
+      "categoryIds": [
+       365
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=7&t=22",
+        "label": "2011 数一 第1题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=7&t=42",
+        "label": "李艳芳 · 李艳芳 2011年数学一（1） · 高次幂乘积拐点",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1z9H4z2EyY/?p=1&t=19905",
+        "label": "帕拉迪宇 · 帕拉迪宇 2011年数学一（1） · 高次幂乘积拐点",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=34&t=3",
+        "label": "汤家凤 · 汤家凤 2011年数学一（1） · 高次幂乘积拐点",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 1838,
+      "tips": {},
+      "origin": "终极卷 / Q1（2011 数一，复用 core_bank #225）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-1_0.png"
+      ]
+     },
+     {
+      "no": 2,
+      "kind": "choice",
+      "stem": "已知 $a_n=\\sqrt[n]{n}-\\dfrac{(-1)^n}{n}(n=1,2,\\cdots)$，则 $\\{a_n\\}$（ ）",
+      "options": [
+       "有最大值，有最小值。",
+       "有最大值，没有最小值。",
+       "没有最大值，有最小值。",
+       "没有最大值，没有最小值。"
+      ],
+      "answer": "A\n\n记 $a_n=n^{1/n}-\\frac{(-1)^{n}}{n}$，即\n$$\na_n=\\begin{cases}n^{1/n}+\\dfrac1n,& n\\ \\text{为奇数},\\\\[4pt] n^{1/n}-\\dfrac1n,& n\\ \\text{为偶数}.\\end{cases}\n$$\n\n最大值：$a_1=1+\\frac11=2$。当 $n\\ge2$ 时 $n^{1/n}\\le\\sqrt2<1.5$，且 $\\frac1n\\le\\frac12$，故 $a_n<2$。\n\n所以最大值为 $a_1=2$。\n\n最小值：奇数项 $a_n=n^{1/n}+\\frac1n>1$（$n\\ge3$）；偶数项 $a_2=\\sqrt2-\\frac12\\approx0.914$，而 $n\\ge4$ 的偶数项满足 $n^{1/n}-\\frac1n\\ge\\sqrt[4]4-\\frac14>1$。\n\n故最小值为 $a_2=\\sqrt2-\\dfrac12$。\n\n因此数列既有最大值又有最小值，选 A。",
+      "idea": "① 比较各项大小，先估计上界（看 $\\sqrt[n]{n}$ 随 $n$ 的变化及 $\\pm\\dfrac1n$ 的影响）；② 分奇偶项讨论取值范围；③ 判断数列是否有界、是否单调、极限趋势。",
+      "categoryIds": [
+       329
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV13b411H74Q/?p=72&t=613",
+        "label": "2022 数三 第2题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV13b411H74Q/?p=72&t=615",
+        "label": "李艳芳 · 李艳芳 2022年数学三（2） · 数列极限最值",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=69&t=68",
+        "label": "汤家凤 · 汤家凤 2022年数学三（2） · 数列极限最值",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": null,
+      "tips": {},
+      "origin": "终极卷 / Q2（2022 数三，复用 core_bank #70）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-2_0.png"
+      ]
+     },
+     {
+      "no": 3,
+      "kind": "choice",
+      "stem": "已知函数 $f(x)=\\begin{cases}x, & x\\le 0,\\\\ \\frac{1}{n}, & \\frac{1}{n+1}<x\\le\\frac{1}{n}, n=1,2,\\cdots,\\end{cases}$ 则 ( )",
+      "options": [
+       "$x=0$ 是 $f(x)$ 的第一类间断点",
+       "$x=0$ 是 $f(x)$ 的第二类间断点",
+       "$f(x)$ 在 $x=0$ 处连续但不可导",
+       "$f(x)$ 在 $x=0$ 处可导"
+      ],
+      "answer": "连续性：$f(0)=0$。当 $x\\to0^{-}$ 时 $f(x)=x\\to0$。当 $x\\to0^{+}$ 时，取 $n$ 使 $\\frac{1}{n+1}<x\\leqslant\\frac1n$，则 $f(x)=\\frac1n\\to0$，故右极限也为 0，连续。\n\n可导性：左导数\n$$\nf'_{-}(0)=\\lim_{x\\to0^{-}}\\frac{f(x)-f(0)}{x}=\\lim_{x\\to0^{-}}\\frac{x}{x}=1.\n$$\n右导数：对上述 $x$ 有 $n\\leqslant\\frac1x<n+1$，于是\n$$\n1\\leqslant\\frac{f(x)}{x}=\\frac{1}{nx}<\\frac{n+1}{n}=1+\\frac1n,\n$$\n由夹逼准则\n$$\nf'_{+}(0)=\\lim_{x\\to0^{+}}\\frac{f(x)}{x}=1.\n$$\n左右导数相等，故 $f$ 在 0 处可导且 $f'(0)=1$，选 D。",
+      "idea": "① 先判连续：$x<0$ 时 $f=x\\to0$；$x>0$ 时落在区间 $(\\frac1{n+1},\\frac1n]$ 上，$f=\\frac1n\\to0$，与 $f(0)=0$ 相等；② 左导数显然为 1；③ 右导数是难点：把 $\\frac{f(x)}{x}=\\frac{1}{nx}$ 夹在 $1$ 与 $1+\\frac1n$ 之间，用夹逼得 1，左右相等即可导。",
+      "categoryIds": [
+       367
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=37&t=1980",
+        "label": "李艳芳 · 李艳芳 2016年数学一（4） · 连续，可导",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1z9H4z2EyY/?p=1&t=8073",
+        "label": "帕拉迪宇 · 2016数一第4题 · 02:14:33",
+        "status": "confirmed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=49&t=547",
+        "label": "汤家凤 · 汤家凤 2016年数学一（4） · 连续，可导",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 1407,
+      "tips": {},
+      "origin": "终极卷 / Q3（2016 数一，复用 core_bank #144）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-3_0.png",
+       "data/img/zx_site/mn27cuifinal-3_1.png"
+      ]
+     },
+     {
+      "no": 4,
+      "kind": "choice",
+      "stem": "设数列 $\\{x_n\\}$ 满足 $-\\dfrac{\\pi}{2}\\le x_n\\le\\dfrac{\\pi}{2}$，则（ ）",
+      "options": [
+       "若 $\\lim_{n\\to\\infty}\\cos(\\sin x_n)$ 存在，则 $\\lim_{n\\to\\infty}x_n$ 存在。",
+       "若 $\\lim_{n\\to\\infty}\\sin(\\cos x_n)$ 存在，则 $\\lim_{n\\to\\infty}x_n$ 存在。",
+       "若 $\\lim_{n\\to\\infty}\\cos(\\sin x_n)$ 存在，则 $\\lim_{n\\to\\infty}\\sin x_n$ 存在，但 $\\lim_{n\\to\\infty}x_n$ 不一定存在。",
+       "若 $\\lim_{n\\to\\infty}\\sin(\\cos x_n)$ 存在，则 $\\lim_{n\\to\\infty}\\cos x_n$ 存在，但 $\\lim_{n\\to\\infty}x_n$ 不一定存在。"
+      ],
+      "answer": "D\n\n令 $X_n = \\begin{cases} -\\frac{\\pi}{2}, & n \\text{\\text{为奇数}} \\\\ \\frac{\\pi}{2}, & n \\text{\\text{为偶数}} \\end{cases}$，则 $\\lim_{n\\to\\infty}\\cos(\\sin X_n) = \\cos 1$，$\\lim_{n\\to\\infty}\\sin(\\cos X_n) = 0$，但 $\\lim_{n\\to\\infty}x_n$ 与 $\\lim_{n\\to\\infty}\\sin x_n$ 均不存在。\n\n因此选项 D 正确。",
+      "idea": "① 关键是判断 $\\{x_n\\}$ 本身能否收敛，构造在区间端点间振荡的反例；② 分别考察 $\\cos(\\sin x_n)$、$\\sin(\\cos x_n)$ 等复合量在外层函数作用下的取值规律；③ 由「外层变规矩但内层不收敛」排除错误项。",
+      "categoryIds": [
+       329
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=72&t=992",
+        "label": "2022 数一 第3题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1NKVpzREDV/?p=1&t=15705",
+        "label": "帕拉迪宇 · 帕拉迪宇 2022年数学一/二 · 数列收敛发散问题",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=67&t=293",
+        "label": "汤家凤 · 汤家凤 2022年数学一/二 · 数列收敛发散问题",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": null,
+      "tips": {},
+      "origin": "终极卷 / Q4（2022 数一/二，复用 core_bank #68）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-4_0.png",
+       "data/img/zx_site/mn27cuifinal-4_1.png"
+      ]
+     },
+     {
+      "no": 5,
+      "kind": "choice",
+      "stem": "设 $f(x)$ 在 $x=x_0$ 处有二阶导数，则（ ）",
+      "options": [
+       "当 $f(x)$ 在 $x_0$ 的某邻域内单调增加时，$f'(x_0)>0$.",
+       "当 $f'(x_0)>0$ 时，$f(x)$ 在 $x_0$ 的某邻域内单调增加.",
+       "当 $f(x)$ 在 $x_0$ 的某邻域内是凹函数时，$f''(x_0)>0$.",
+       "当 $f''(x_0)>0$ 时，$f(x)$ 在 $x_0$ 的某邻域内是凹函数."
+      ],
+      "answer": "(B)\n由 $f'(x_0)>0$ 且 $f'$ 在 $x_0$ 处连续（$f$ 二阶可导），知 $f'(x)$ 在 $x_0$ 的某邻域内恒正，故 $f(x)$ 在该邻域内单调增加。A 不成立，例如 $f(x)=x^3$ 在 $0$ 附近单调增加但 $f'(0)=0$；C 不成立，例如 $f(x)=x^4$ 在 $0$ 附近为凹函数但 $f''(0)=0$；D 仅由一点处 $f''(x_0)>0$ 不能保证整个邻域凹凸性。选(B)。",
+      "idea": "由 $f''$ 存在知 $f'$ 连续，用保号性。\n① $f'(x_0)>0$ 且 $f'$ 连续 ⇒ 某邻域内 $f'>0$，$f$ 单调增加。\n② 反例：$x^3$ 排除 A，$x^4$ 排除 C。\n③ 一点 $f''(x_0)>0$ 不足以保证邻域凹凸性，选 B。",
+      "categoryIds": [
+       365
+      ],
+      "videos": [],
+      "siteId": null,
+      "tips": {},
+      "origin": "终极卷 / Q5（2022 数二，复用 core_bank #207）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-5_0.png",
+       "data/img/zx_site/mn27cuifinal-5_1.png"
+      ]
+     },
+     {
+      "no": 6,
+      "kind": "choice",
+      "stem": "若 $I_1=\\int_0^1 \\frac{x}{2(1+\\cos x)}\\,\\mathrm{d}x$，$I_2=\\int_0^1 \\frac{\\ln(1+x)}{1+\\cos x}\\,\\mathrm{d}x$，$I_3=\\int_0^1 \\frac{2x}{1+\\sin x}\\,\\mathrm{d}x$，则（　　）",
+      "options": [
+       "$I_1<I_2<I_3$.",
+       "$I_2<I_1<I_3$.",
+       "$I_1<I_3<I_2$.",
+       "$I_3<I_2<I_1$."
+      ],
+      "answer": "(A)\n当 $0<x<1$ 时，$\\ln(1+x)>\\frac{x}{2}$，故 $I_2$ 的被积函数大于 $I_1$ 的。另一方面 $\\ln(1+x)<x$，且\n$$2(1+\\cos x)-(1+\\sin x)=1+2\\cos x-\\sin x>0,$$\n所以\n$$\\frac{2x}{1+\\sin x}>\\frac{x}{1+\\cos x}>\\frac{\\ln(1+x)}{1+\\cos x}.$$\n故 $I_1<I_2<I_3$，选(A)。",
+      "idea": "① 在同一区间 $(0,1)$ 上用 $\\ln(1+x)$ 与 $\\dfrac x2$、$x$ 的大小关系；② 比较 $\\dfrac1{1+\\cos x}$ 与 $\\dfrac1{2(1+\\cos x)}$、$\\dfrac2{1+\\sin x}$ 的大小；③ 由积分保号性比较三个积分。",
+      "categoryIds": [
+       2321
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV164411o7Qo/?p=79&t=819",
+        "label": "李艳芳 · 李艳芳 2022年数学二（7） · 定积分比大小",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=68&t=950",
+        "label": "汤家凤 · 汤家凤 2022年数学二（7） · 定积分比大小",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 8074,
+      "tips": {},
+      "origin": "终极卷 / Q6（2022 数一/二/三，复用 core_bank #392）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-6_0.png",
+       "data/img/zx_site/mn27cuifinal-6_1.png"
+      ]
+     },
+     {
+      "no": 7,
+      "kind": "choice",
+      "stem": "设函数 $f(x)$ 在区间 $[0,1]$ 上连续，则 $\\int_0^1 f(x)\\,dx=(\\quad)$.",
+      "options": [
+       "$\\lim_{n\\to\\infty}\\sum_{k=1}^{n}f\\left(\\frac{2k-1}{2n}\\right)\\frac{1}{2n}$",
+       "$\\lim_{n\\to\\infty}\\sum_{k=1}^{n}f\\left(\\frac{2k-1}{2n}\\right)\\frac{1}{n}$",
+       "$\\lim_{n\\to\\infty}\\sum_{k=1}^{2n}f\\left(\\frac{k-1}{2n}\\right)\\frac{1}{n}$",
+       "$\\lim_{n\\to\\infty}\\sum_{k=1}^{2n}f\\left(\\frac{k}{2n}\\right)\\frac{2}{n}$"
+      ],
+      "answer": "(B)\n将 $[0,1]$ 分成 $n$ 等份，第 $k$ 个小区间 $\\left[\\dfrac{k-1}{n},\\dfrac{k}{n}\\right]$ 的中点恰为 $\\dfrac{2k-1}{2n}$，取中点函数值作定积分定义中的黎曼和，有\n$$\\int_0^1 f(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{k=1}^n f\\left(\\frac{2k-1}{2n}\\right)\\cdot\\frac1n.$$\n故选(B)。",
+      "idea": "① 定积分是黎曼和的极限，把 $[0,1]$ 等分并取每个小区间中点作求和；② 写出对应的黎曼和表达式（步长 $\\dfrac1n$、节点 $\\dfrac{2k-1}{2n}$）；③ 对照选项。",
+      "categoryIds": [
+       329
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1HfBSB6ECN/?p=33&t=486",
+        "label": "千羽 · 千羽 张宇1000题 · 26版1000 第八章基础 1 · [0,1]，非 n 等分，任意取点",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1HfBSB6ECN/?p=30&t=486",
+        "label": "千羽 · 千羽 张宇1000题 · 26版1000 第八章基础 1 · [0,1]，非 n 等分，任意取点",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": null,
+      "tips": {},
+      "origin": "终极卷 / Q7（2021 数一/二，复用 core_bank #58）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-7_0.png",
+       "data/img/zx_site/mn27cuifinal-7_1.png"
+      ]
+     },
+     {
+      "no": 8,
+      "kind": "choice",
+      "stem": "设 $p$ 为常数，若反常积分 $\\int_0^1 \\frac{\\ln x}{x^p(1-x)^{1-p}}\\,\\mathrm{d}x$ 收敛，则 $p$ 的取值范围是（　）",
+      "options": [
+       "$(-1,1)$.",
+       "$(-1,2)$.",
+       "$(-\\infty,1)$.",
+       "$(-\\infty,2)$."
+      ],
+      "answer": "(A)\n在 $x\\to0^+$ 时，被积函数主要为 $\\frac{\\ln x}{x^p}$，收敛要求 $p<1$。在 $x\\to1^-$ 时，$\\ln x\\sim-(1-x)$，被积函数主要为 $-(1-x)^p$，收敛要求 $p>-1$。\n\n故 $-1<p<1$，选(A)。",
+      "idea": "在 $x\\to0^+$ 与 $x\\to1^-$ 两端分别判断。\n① $x\\to0^+$：被积函数主项 $\\tfrac{\\ln x}{x^p}$，收敛需 $p<1$。\n② $x\\to1^-$：$\\ln x\\sim-(1-x)$，主项 $-(1-x)^p$，收敛需 $p>-1$。\n③ 取交集 $-1<p<1$，选 A。",
+      "categoryIds": [
+       228
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV164411o7Qo/?p=78&t=1953",
+        "label": "2022 数二 第5题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1hEykBjEdX/?p=1&t=2908",
+        "label": "帕拉迪宇 · 帕拉迪宇 反常积分大观 · 纯幂函数",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV164411o7Qo/?p=78&t=1955",
+        "label": "李艳芳 · 李艳芳 李艳芳数二真题精讲 · 纯幂函数",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=68&t=542",
+        "label": "汤家凤 · 汤家凤 历年真题全解析 · 纯幂函数",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 2148,
+      "tips": {},
+      "origin": "终极卷 / Q8（2022 数二，复用 core_bank #375）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-8_0.png",
+       "data/img/zx_site/mn27cuifinal-8_1.png"
+      ]
+     },
+     {
+      "no": 9,
+      "kind": "choice",
+      "stem": "设 $m,n$ 均为正整数，则反常积分 $\\int_0^1 \\frac{\\sqrt[n]{\\ln^2(1-x)}}{\\sqrt[m]{x}}\\,\\mathrm{d}x$ 的收敛性（　）",
+      "options": [
+       "仅与 $m$ 的取值有关.",
+       "仅与 $n$ 的取值有关.",
+       "与 $m,n$ 的取值都有关.",
+       "与 $m,n$ 的取值都无关."
+      ],
+      "answer": "(D).\n$x=0$ 与 $x=1$ 都是瑕点，应分成\n$$\\int_{0}^{1}\\frac{\\sqrt[m]{\\ln^{2}(1-x)}}{\\sqrt[n]{x}}\\mathrm{d}x=\\int_{0}^{\\frac{1}{2}}\\frac{\\sqrt[m]{\\ln^{2}(1-x)}}{\\sqrt[n]{x}}\\mathrm{d}x+\\int_{\\frac{1}{2}}^{1}\\frac{\\sqrt[m]{\\ln^{2}(1-x)}}{\\sqrt[n]{x}}\\mathrm{d}x,$$\n用比较判别法的极限形式，对于 $\\displaystyle\\int_{0}^{\\frac{1}{2}}\\frac{\\sqrt[m]{\\ln^{2}(1-x)}}{\\sqrt[n]{x}}\\mathrm{d}x$，由于 $\\displaystyle\\lim_{x\\to 0^{+}}\\frac{[\\ln^{2}(1-x)]^{\\frac{1}{m}}}{\\dfrac{1}{x^{\\frac{n}{m}}}}=1$。\n显然，当 $0<\\dfrac{1}{n}-\\dfrac{2}{m}<1$，则该反常积分收敛。\n当 $\\dfrac{1}{n}-\\dfrac{2}{m}\\leq 0$，$\\displaystyle\\lim_{x\\to 0^{+}}\\frac{[\\ln^{2}(1-x)]^{\\frac{1}{m}}}{x^{n}}$ 存在，此时 $\\displaystyle\\int_{0}^{\\frac{1}{2}}\\frac{\\sqrt[m]{\\ln^{2}(1-x)}}{\\sqrt[n]{x}}\\mathrm{d}x$ 实际上不是反常积分，故收敛。\n故不论 $m,n$ 是什么正整数，$\\displaystyle\\int_{0}^{\\frac{1}{2}}\\frac{\\sqrt[m]{\\ln^{2}(1-x)}}{\\sqrt[n]{x}}\\mathrm{d}x$ 总收敛。对于 $\\displaystyle\\int_{\\frac{1}{2}}^{1}\\frac{\\sqrt[m]{\\ln^{2}(1-x)}}{\\sqrt[n]{x}}\\mathrm{d}x$，取 $0<\\delta<1$，不论 $m,n$ 是什么正整数，\n$$\\lim_{x\\to 1^{-}}\\frac{[\\ln^{2}(1-x)]^{\\frac{1}{m}}}{\\dfrac{1}{(1-x)^{\\delta}}}=\\lim_{x\\to 1^{-}}\\ln^{2}(1-x)^{\\frac{1}{m}}(1-x)^{\\delta}=0,$$\n所以 $\\displaystyle\\int_{\\frac{1}{2}}^{1}\\frac{\\sqrt[m]{\\ln^{2}(1-x)}}{\\sqrt[n]{x}}\\mathrm{d}x$ 收敛，故选(D)。",
+      "idea": "① 双瑕点在 $x\\to0^+$ 与 $x\\to1^-$，分开判断；② 在每端用等价量写出被积函数的阶，与 $p$ 型判据比较；③ 判断收敛性是否与 $m,n$ 无关。",
+      "categoryIds": [
+       228
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=1&t=847",
+        "label": "2010 数一 第3题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV164411o7Qo/?p=1&t=1003",
+        "label": "2010 数二 第4题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=1&t=867",
+        "label": "李艳芳 · 2010数一第3题／数二第4题 · 14:27",
+        "status": "confirmed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV164411o7Qo/?p=1&t=1022",
+        "label": "李艳芳 · 李艳芳 2010年数学一/二（一3、二4） · ln 相关",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1hEykBjEdX/?p=1&t=3041",
+        "label": "帕拉迪宇 · 帕拉迪宇 2010年数学一/二（一3、二4） · ln 相关",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=31&t=264",
+        "label": "汤家凤 · 汤家凤 2010年数学一/二（一3、二4） · ln 相关",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=32&t=370",
+        "label": "汤家凤 · 汤家凤 2010年数学一/二（一3、二4） · ln 相关",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": null,
+      "tips": {},
+      "origin": "终极卷 / Q9（2010 数一/二，复用 core_bank #373）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-9_0.png",
+       "data/img/zx_site/mn27cuifinal-9_1.png"
+      ]
+     },
+     {
+      "no": 10,
+      "kind": "choice",
+      "stem": "如果函数 $f(x,y)$ 在点 $(0,0)$ 处连续，那么下列命题正确的是（  ）.",
+      "options": [
+       "若极限 $\\lim\\limits_{\\substack{x\\to0\\\\y\\to0}}\\dfrac{f(x,y)}{|x|+|y|}$ 存在，则 $f(x,y)$ 在点 $(0,0)$ 处可微",
+       "若极限 $\\lim\\limits_{\\substack{x\\to0\\\\y\\to0}}\\dfrac{f(x,y)}{x^2+y^2}$ 存在，则 $f(x,y)$ 在点 $(0,0)$ 处可微",
+       "若 $f(x,y)$ 在点 $(0,0)$ 处可微，则极限 $\\lim\\limits_{\\substack{x\\to0\\\\y\\to0}}\\dfrac{f(x,y)}{|x|+|y|}$ 存在",
+       "若 $f(x,y)$ 在点 $(0,0)$ 处可微，则极限 $\\lim\\limits_{\\substack{x\\to0\\\\y\\to0}}\\dfrac{f(x,y)}{x^2+y^2}$ 存在"
+      ],
+      "answer": "**答案：B**\n\n由 $\\lim\\limits_{\\substack{x\\to0\\\\y\\to0}}\\dfrac{f(x,y)}{x^2+y^2}$ 存在，且 $f$ 在 $(0,0)$ 连续，得 $f(0,0)=0$。于是\n\n$$f_x(0,0)=\\lim\\limits_{x\\to0}\\dfrac{f(x,0)}{x}=\\lim\\limits_{x\\to0}\\dfrac{f(x,0)}{x^2}\\cdot x=0,$$同理 $f_y(0,0)=0$。再由可微定义\n\n$$\\lim\\limits_{\\substack{x\\to0\\\\y\\to0}}\\dfrac{f(x,y)-f(0,0)-f_x(0,0)x-f_y(0,0)y}{\\sqrt{x^2+y^2}}=\\lim\\limits_{\\substack{x\\to0\\\\y\\to0}}\\dfrac{f(x,y)}{\\sqrt{x^2+y^2}}=\\lim\\limits_{\\substack{x\\to0\\\\y\\to0}}\\dfrac{f(x,y)}{x^2+y^2}\\cdot\\sqrt{x^2+y^2}=0,$$故 $f$ 在 $(0,0)$ 处可微。",
+      "idea": "**排除 A**：取 $f(x,y)=|x|+|y|$，在 $(0,0)$ 连续且 $\\lim\\dfrac{f(x,y)}{|x|+|y|}=1$ 存在，但 $|x|$ 在 $x=0$ 处不可导，故 $f$ 在 $(0,0)$ 不可微。\n\n**排除 C、D**：取 $f(x,y)\\equiv1$，显然处处可微（偏导均为 $0$），但两个极限都不存在。\n\n**核心判据**：$\\dfrac{f(x,y)}{\\sqrt{x^2+y^2}}\\to0$ 才是可微定义；分母换成 $|x|+|y|$ 与 $x^2+y^2$ 都不能直接套。",
+      "tips": {
+       "yc": "可微只看 $\\lim\\dfrac{f-f(0,0)-f_x x-f_y y}{\\rho}=0$，$\\rho=\\sqrt{x^2+y^2}$。$\\dfrac{f}{x^2+y^2}$ 有界能推出 $\\dfrac{f}{\\rho}\\to0$（多乘一个 $\\rho$）；$\\dfrac{f}{|x|+|y|}$ 有界推不出——$|x|+|y|$ 虽然与 $\\rho$ 等价，但选项 A 是「极限存在」而非「趋于 0」，常数非零就不满足可微。"
+      },
+      "categoryIds": [
+       486
+      ],
+      "origin": "终极卷 / Q10（2012 数一第3题，题库无）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-10_0.png"
+      ]
+     },
+     {
+      "no": 11,
+      "kind": "choice",
+      "stem": "设函数 $ u(x,y) $ 在有界闭区域D上连续，在D的内部具有二阶连续偏导数，且满足 $ \\frac{\\partial^{2}u}{\\partial x\\partial y}\\neq0 $ 及 $ \\frac{\\partial^{2}u}{\\partial x^{2}}+\\frac{\\partial^{2}u}{\\partial y^{2}}=0 $，则（）",
+      "options": [
+       "$ u(x,y) $ 的最大值和最小值都在 D 的边界上取得",
+       "$ u(x,y) $ 的最大值和最小值都在 D 的内部取得",
+       "$ u(x,y) $ 的最大值在 D 的内部取得, 最小值在 D 的边界上取得",
+       "$ u(x,y) $ 的最小值在 D 的内部取得, 最大值在 D 的边界上取得"
+      ],
+      "answer": "设 $(x_0,y_0)$ 是区域内部的驻点，则 $u_x=u_y=0$。由条件 $u_{xx}+u_{yy}=0$ 得 $A=u_{xx}=-u_{yy}=-C$，又 $B=u_{xy}\\ne0$，二阶判别式为\n$$\nAC-B^{2}=-u_{yy}^{2}-u_{xy}^{2}<0,\n$$\n故内部驻点都不是极值点。\n\n连续函数在有界闭区域上的最大、最小值必定存在，内部又没有极值候选，故最大、最小值都在区域边界 $D$ 上取得，选 (A)。",
+      "idea": "① 结论只可能在「内部无极值」与「边界上」之间选，先看内部驻点；② 用二阶判别式 $AC-B^2$，配合条件 $u_{xx}+u_{yy}=0$（即 $A=-C$）与 $B=u_{xy}\\ne0$ 推出判别式恒负；③ 有界闭区域上连续函数最值存在，内部无候选则全在边界。",
+      "categoryIds": [
+       486
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV164411o7Qo/?p=26&t=448",
+        "label": "2014 数二 第6题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1FShNzVErn/?p=1&t=18974",
+        "label": "帕拉迪宇 · 帕拉迪宇 2014年数学二（6） · 判断最值点位置",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV164411o7Qo/?p=26&t=449",
+        "label": "李艳芳 · 李艳芳 2014年数学二（6） · 判断最值点位置",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=44&t=606",
+        "label": "汤家凤 · 汤家凤 2014年数学二（6） · 判断最值点位置",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 2763,
+      "tips": {},
+      "origin": "终极卷 / Q11（2014 数二，复用 core_bank #460）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-11_0.png"
+      ]
+     },
+     {
+      "no": 12,
+      "kind": "choice",
+      "stem": "关于函数 $f(x,y)=\\begin{cases}xy, & xy\\neq 0,\\\\ x, & y=0,\\\\ y, & x=0,\\end{cases}$ 给出以下结论：\n① $\\left.\\frac{\\partial f}{\\partial x}\\right|_{(0,0)}=1$；② $\\left.\\frac{\\partial^2 f}{\\partial x\\partial y}\\right|_{(0,0)}=1$；③ $\\lim_{(x,y)\\to(0,0)}f(x,y)=0$；④ $\\lim_{y\\to 0}\\lim_{x\\to 0}f(x,y)=0$\n其中正确的个数为（　　）",
+      "options": [
+       "4.",
+       "3.",
+       "2.",
+       "1."
+      ],
+      "answer": "(B)\n① $f_x(0,0)=\\lim\\limits_{x\\to0}\\frac{f(x,0)-f(0,0)}{x}=\\lim\\limits_{x\\to0}\\frac{x}{x}=1$，正确。\n② 对 $x\\ne0$，$\\frac{\\partial f}{\\partial y}(x,0)=\\lim\\limits_{y\\to0}\\frac{f(x,y)-f(x,0)}{y}=\\lim\\limits_{y\\to0}\\frac{xy-x}{y}$ 不存在，故 $\\frac{\\partial^2f}{\\partial x\\partial y}$ 在 $(0,0)$ 不存在，错误。\n③ 当 $xy\\ne0$ 时 $f(x,y)=xy\\to0$；当 $y=0$ 时 $f(x,y)=x\\to0$；当 $x=0$ 时 $f(x,y)=y\\to0$，故 $\\lim\\limits_{(x,y)\\to(0,0)}f(x,y)=0$，正确。\n④ 对 $y\\ne0$，$\\lim\\limits_{x\\to0}f(x,y)=\\lim\\limits_{x\\to0}xy=0$；$y=0$ 时 $\\lim\\limits_{x\\to0}f(x,0)=0$，故 $\\lim\\limits_{y\\to0}\\lim\\limits_{x\\to0}f(x,y)=0$，正确。\n共 3 个正确，选(B)。",
+      "idea": "逐项验证，注意混合偏导与累次极限的定义。\n① ①按定义 $f_x(0,0)=\\lim_{x\\to0}\\tfrac{f(x,0)}x=1$，正确。\n② ②$\\tfrac{\\partial f}{\\partial y}(x,0)$ 对 $x\\ne0$ 已不存在，故混合偏导不存在，错误。\n③ ③重极限、④累次极限均为 $0$，正确；共 3 个，选 B。",
+      "categoryIds": [
+       483
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV164411o7Qo/?p=68&t=12",
+        "label": "2020 数二 第5题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV164411o7Qo/?p=68&t=54",
+        "label": "李艳芳 · 李艳芳 2020年数学二（5） · 已知具体多元函数判断其他",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1FShNzVErn/?p=1&t=1852",
+        "label": "帕拉迪宇 · 帕拉迪宇 2020年数学二（5） · 已知具体多元函数判断其他",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=61&t=457",
+        "label": "汤家凤 · 汤家凤 2020年数学二（5） · 已知具体多元函数判断其他",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 2178,
+      "tips": {},
+      "origin": "终极卷 / Q12（2020 数二，复用 core_bank #402）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-12_0.png"
+      ]
+     },
+     {
+      "no": 13,
+      "kind": "choice",
+      "stem": "若矩阵 $A$ 经过初等列变换化成 $B$，则（ ）",
+      "options": [
+       "存在矩阵 $P$，使得 $PA=B$",
+       "存在矩阵 $P$，使得 $BP=A$",
+       "存在矩阵 $P$，使得 $PB=A$",
+       "方程组 $AX=0$ 与 $BX=0$ 同解"
+      ],
+      "answer": "（B）\n\n初等列变换等价于右乘可逆矩阵，故存在可逆矩阵 $Q$ 使 $B=AQ$。于是 $A=BQ^{-1}$，即存在矩阵 $P=Q^{-1}$ 使 $BP=A$，选 B。",
+      "idea": "① 初等列变换等价于右乘可逆矩阵，即 $B=AQ$；\n② 两边右乘 $Q^{-1}$ 得 $A=BQ^{-1}$，改写为 $BP=A$（$P=Q^{-1}$）；\n③ 注意列变换不保持 $AX=0$ 与 $BX=0$ 同解（只有行变换保持）。",
+      "categoryIds": [
+       29
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=62&t=12",
+        "label": "2020 数一 第5题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=62&t=41",
+        "label": "李艳芳 · 李艳芳 2020年数学一（5） · 初等变换与初等矩阵",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1shzdYqEXq/?p=1&t=9596",
+        "label": "帕拉迪宇 · 帕拉迪宇 2020年数学一（5） · 初等变换与初等矩阵",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=62&t=934",
+        "label": "汤家凤 · 汤家凤 2020年数学一（5） · 初等变换与初等矩阵",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1shzdYqEXq/?p=1&t=9605",
+        "label": "帕拉迪宇 · 2020数一",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 250,
+      "tips": {
+       "gs": "初等矩阵左乘 = 行变换，右乘 = 列变换；$|E_{ij}(k)|=1$、$|E_{ij}|=-1$、$|E_i(k)|=k$。",
+       "zy": "「左行右列」别搞反；$(P_1P_2)^{-1}=P_2^{-1}P_1^{-1}$，求逆顺序要倒过来。"
+      },
+      "origin": "终极卷 / Q13（2020 数一，复用 core_bank #827）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-13_0.png"
+      ]
+     },
+     {
+      "no": 14,
+      "kind": "choice",
+      "stem": "设 $A,B,C$ 为 $n$ 阶矩阵，满足 $ABC=O$，$E$ 为 $n$ 阶单位矩阵。记\n\n$$\nM_1=\\begin{pmatrix}O&A\\\\BC&E\\end{pmatrix},\n$$\n\n$$\nM_2=\\begin{pmatrix}AB&C\\\\O&E\\end{pmatrix},\n$$\n\n$$\nM_3=\\begin{pmatrix}E&AB\\\\AB&O\\end{pmatrix}\n$$\n\n的秩分别为 $r_1,r_2,r_3$，则（　）。",
+      "options": [
+       "$r_1\\le r_2\\le r_3$",
+       "$r_1\\le r_3\\le r_2$",
+       "$r_3\\le r_1\\le r_2$",
+       "$r_2\\le r_1\\le r_3$"
+      ],
+      "answer": "（B）\n\n分别利用单位矩阵所在的分块消元，把三个矩阵化为分块对角形。\n\n下面所说的第一、第二块行，分别指上、下各 $n$ 行；第一、第二块列，分别指左、右各 $n$ 列。把一组行（列）的线性组合加到另一组行（列）上，不改变矩阵的秩。\n\n（1）计算 $r_1$。\n\n从\n\n$$\nM_1=\\begin{pmatrix}O&A\\\\BC&E\\end{pmatrix}\n$$\n\n出发，第一块行减去 $A$ 左乘第二块行，得到\n\n$$\nM_1\\sim\n\\begin{pmatrix}\n-ABC&O\\\\\nBC&E\n\\end{pmatrix}.\n$$\n\n这里左上块为 $O-A(BC)=-ABC$，右上块为 $A-AE=O$。\n\n再将第一块列减去第二块列右乘 $BC$，得到\n\n$$\nM_1\\sim\n\\begin{pmatrix}\n-ABC&O\\\\\nO&E\n\\end{pmatrix}.\n$$\n\n因为 $ABC=O$，所以上式就是\n\n$$\n\\begin{pmatrix}O&O\\\\O&E\\end{pmatrix}.\n$$\n\n故\n\n$$\n\\boxed{r_1=n}.\n$$\n\n（2）计算 $r_2$。\n\n对\n\n$$\nM_2=\\begin{pmatrix}AB&C\\\\O&E\\end{pmatrix},\n$$\n\n将第一块行减去 $C$ 左乘第二块行，得到\n\n$$\nM_2\\sim\n\\begin{pmatrix}\nAB&O\\\\\nO&E\n\\end{pmatrix}.\n$$\n\n因为分块对角矩阵的秩等于各对角块的秩之和，所以\n\n$$\n\\boxed{r_2=r(AB)+n}.\n$$\n\n（3）计算 $r_3$。\n\n对\n\n$$\nM_3=\\begin{pmatrix}E&AB\\\\AB&O\\end{pmatrix},\n$$\n\n将第二块行减去 $AB$ 左乘第一块行，得到\n\n$$\nM_3\\sim\n\\begin{pmatrix}\nE&AB\\\\\nO&-(AB)^2\n\\end{pmatrix}.\n$$\n\n注意右下块为\n\n$$\nO-(AB)(AB)=-(AB)^2,\n$$\n\n即 $-ABAB$。\n\n再将第二块列减去第一块列右乘 $AB$，得到\n\n$$\nM_3\\sim\n\\begin{pmatrix}\nE&O\\\\\nO&-(AB)^2\n\\end{pmatrix}.\n$$\n\n矩阵乘以 $-1$ 不改变秩，因此\n\n$$\n\\boxed{r_3=n+r\\bigl((AB)^2\\bigr)}.\n$$\n\n（4）比较三个秩。\n\n矩阵的秩非负，且矩阵乘积的秩不超过任一因子矩阵的秩，所以\n\n$$\n0\\leqslant r\\bigl((AB)^2\\bigr)\\leqslant r(AB).\n$$\n\n两边同时加上 $n$，得\n\n$$\nn\\leqslant n+r\\bigl((AB)^2\\bigr)\\leqslant n+r(AB).\n$$\n\n代入 $r_1,r_2,r_3$，即\n\n$$\n\\boxed{r_1\\leqslant r_3\\leqslant r_2}.\n$$\n\n故选 B。",
+      "idea": "① 各分块矩阵用单位块作分块初等变换化成分块三角，化为 $n$ 与某个秩的和；\n② 得到 $r_1=n+r(-ABC)=n$、$r_2=n+r(AB)$、$r_3=n+r((AB)^2)$；\n③ 由 $r((AB)^2)\\le r(AB)$ 得三者的大小关系。",
+      "categoryIds": [
+       30
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1shzdYqEXq/?p=1&t=10668",
+        "label": "帕拉迪宇 · 2023数一：分块矩阵秩比较",
+        "status": "confirmed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1shzdYqEXq/?p=1&t=10670",
+        "label": "帕拉迪宇 · 2023数一",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 272,
+      "tips": {
+       "gs": "分块初等变换不改变秩；$\\begin{pmatrix}A&O\\\\O&B\\end{pmatrix}$ 的秩 $=r(A)+r(B)$。",
+       "zy": "分块变换必须用**可逆**的分块矩阵去乘，不可逆的块不能当变换。"
+      },
+      "origin": "终极卷 / Q14（2023 数一，复用 core_bank #835）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-14_0.png"
+      ]
+     },
+     {
+      "no": 15,
+      "kind": "choice",
+      "stem": "设 $A$ 是秩为 $2$ 的 $3$ 阶矩阵，$\\boldsymbol\\alpha$ 是满足 $A\\boldsymbol\\alpha=0$ 的非零向量。若对满足 $\\boldsymbol\\beta^T\\boldsymbol\\alpha=0$ 的 $3$ 维列向量 $\\boldsymbol\\beta$，均有 $A\\boldsymbol\\beta=\\boldsymbol\\beta$，则（ ）。",
+      "options": [
+       "$A^3$ 的迹为 $2$",
+       "$A^3$ 的迹为 $5$",
+       "$A^2$ 的迹为 $8$",
+       "$A^2$ 的迹为 $9$"
+      ],
+      "answer": "（A）\n\n$\\alpha$ 是属于特征值 $0$ 的特征向量，而平面 $\\{\\beta:\\beta^T\\alpha=0\\}$ 上的每个向量都是属于特征值 $1$ 的特征向量。故 $A$ 的特征值为 $0,1,1$，$\\operatorname{tr}(A^3)=2$。",
+      "idea": "**思想：$A\\alpha=0$ ⇒ $\\alpha$ 对应特征值 $0$；秩为 $2$ 说明零特征值只占一个**。\n① $A\\boldsymbol\\alpha=0$（$\\boldsymbol\\alpha\\ne0$）⇒ $0$ 是特征值；\n② 对一切与 $\\boldsymbol\\alpha$ 垂直的 $\\boldsymbol\\beta$ 有 $A\\boldsymbol\\beta=\\boldsymbol\\beta$，这类向量构成 $2$ 维空间 ⇒ 特征值 $1$ 为二重；\n③ 写出 $A$ 的全部特征值，进而得 $A^3$、$A^2$ 的特征值，算出对应的迹进行判断。",
+      "categoryIds": [
+       177
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1shzdYqEXq/?p=1&t=23470",
+        "label": "帕拉迪宇 · 帕拉迪宇 2024年数学一 · 抽象矩阵",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 640,
+      "tips": {
+       "gs": "$\\sum\\lambda_i=\\operatorname{tr}A$、$\\prod\\lambda_i=|A|$；$f(A)$ 的特征值是 $f(\\lambda)$。",
+       "zy": "迹和行列式只给出「和」与「积」，定不出每个特征值，还要别的条件。"
+      },
+      "origin": "终极卷 / Q15（2024 数一，复用 core_bank #980）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-15_0.png"
+      ]
+     },
+     {
+      "no": 16,
+      "kind": "choice",
+      "stem": "下列 $4$ 个条件中，$3$ 阶矩阵 $A$ 可以相似对角化的一个充分但非必要条件为（ ）",
+      "options": [
+       "$A$ 有 $3$ 个不相等的特征值",
+       "$A$ 有 $3$ 个线性无关的特征向量",
+       "$A$ 有 $3$ 个两两线性无关的特征向量",
+       "$A$ 的属于不同特征值的特征向量相互正交"
+      ],
+      "answer": "（A）\n\n有 $3$ 个互不相等的特征值一定可相似对角化，但可对角化矩阵也可能有重特征值，故 A 是充分但非必要条件。B 是充要条件；C 不充分，因为三维空间中三个两两线性无关的特征向量仍可能共面，不能保证形成一组基；D 一般不成立，非实对称矩阵即使可对角化，也不要求属于不同特征值的特征向量相互正交。选 A。例子验证：单位矩阵 $E$ 可对角化，但没有 $3$ 个互不相等的特征值，说明 A 非必要；有互异特征值的对角矩阵说明 A 充分。",
+      "idea": "**思想：可对角化 $\\iff$ 有 $n$ 个无关特征向量；充分不必要 = 比它更强的条件（如特征值互异）**。\n① 可对角化的充要条件是「有 $n$ 个线性无关的特征向量」，据此识别充要条件选项（不是「充分非必要」）；\n② 找充分条件（能保证 $n$ 个无关特征向量，如 $n$ 个互异特征值，或实对称）；\n③ 用具体例子排除条件过弱（看似有关实则推不出）的选项。",
+      "categoryIds": [
+       179
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=72&t=2372",
+        "label": "2022 数一 第5题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=72&t=2399",
+        "label": "李艳芳 · 李艳芳 2022年数学一（5） · 相似对角化充要条件",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=67&t=831",
+        "label": "汤家凤 · 汤家凤 2022年数学一（5） · 相似对角化充要条件",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 7962,
+      "tips": {
+       "gs": "$k$ 重特征值 $\\lambda$ 满足 $r(\\lambda E-A)=n-k$。",
+       "zy": "条件是**每个**重根都要满足，有一个不满足就不可对角化。"
+      },
+      "origin": "终极卷 / Q16（2022 数一，复用 core_bank #1001）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-16_0.png",
+       "data/img/zx_site/mn27cuifinal-16_1.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "二、解答题（17—22）",
+    "questions": [
+     {
+      "no": 17,
+      "kind": "calc",
+      "stem": "求函数 $ f(x,y)=\\left(y-x^{2}\\right)\\left(y-x^{3}\\right) $ 的极值.",
+      "options": [],
+      "answer": "在 $\\left(\\frac{2}{3},\\frac{10}{27}\\right)$ 处取得极小值 $-\\frac{4}{729}$。\n\n$ f(x,y)=y^{2}-x^{2}y-x^{3}y+x^{5} $。令 $ \\left\\{\\begin{array}{l} f_{x}^{\\prime}=-3x^{2}y-2xy+5x^{4}=0 \\\\ f_{y}^{\\prime}=2y-x^{3}-x^{2}=0 \\end{array}\\right. $ 得驻点 $ (0,0) $， $ (1,1) $， $ \\left(\\frac{2}{3},\\frac{10}{27}\\right) $。 $ \\begin{array}{l} A=f^{\\prime \\prime}_{xx}=-6xy-2y+20x^{3}\\\\ B=f^{\\prime \\prime}_{xy}=-3x^{2}-2x\\\\ C=f^{\\prime \\prime}_{yy}=2 \\end{array} $。在 $ (1,1) $ 处， $ A=12 $， $ B=-5 $， $ C=2 $， $ AC-B^{2}<0 $，故 $ (1,1) $ 不是极值点。在 $ \\left(\\frac{2}{3},\\frac{10}{27}\\right) $ 处， $ AC-B^{2}>0 $， $ A>0 $， $ f\\left(\\frac{2}{3},\\frac{10}{27}\\right)=-\\frac{4}{729} $ 为极小值。在 $ (0,0) $ 处， $ A=0 $， $ B=0 $， $ C=2 $， $ AC-B^{2}=0 $。取 $ y=0 $， $ f(x,0)=x^{5} $，当 $ x>0 $ 时 $ f>0=f(0,0) $，当 $ x<0 $ 时 $ f<0=f(0,0) $，故 $ f(0,0)=0 $ 不是极值。",
+      "idea": "① 先求两个一阶偏导并联立解驻点（因式分解后得三个）；② 用二阶判别式 $AC-B^2$：$(1,1)$ 处为负，排除；③ $(0,0)$ 处判别式为 0（失效），改用定义法取路径 $y=0$ 看两侧符号；④ $(\\frac23,\\frac{10}{27})$ 处判别式为正且 $A>0$，为极小值。",
+      "categoryIds": [
+       486
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=80&t=676",
+        "label": "2023 数一 第18题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1FShNzVErn/?p=1&t=16768",
+        "label": "帕拉迪宇 · 帕拉迪宇 2023年数学一（18） · 直接给出函数",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=80&t=677",
+        "label": "李艳芳 · 李艳芳 2023年数学一（18） · 直接给出函数",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV14g4y1Q7WQ/?p=1&t=4601",
+        "label": "汤家凤 · 汤家凤 2023年数学一（18） · 直接给出函数",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 2696,
+      "tips": {},
+      "origin": "终极卷 / Q17（2023 数一，复用 core_bank #442）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-17_0.png",
+       "data/img/zx_site/mn27cuifinal-17_1.png"
+      ]
+     },
+     {
+      "no": 18,
+      "kind": "calc",
+      "stem": "已知平面区域 $ D=\\left\\{(x,y)\\mid(x-1)^{2}+y^{2}\\leqslant1\\right\\} $，计算二重积分 $ \\iint_{D}\\left|\\sqrt{x^{2}+y^{2}}-1\\right|dxdy $。",
+      "options": [],
+      "answer": "$3\\sqrt3-\\dfrac{\\pi+32}{9}$\n\n改用极坐标，区域 $D$ 为\n$$\n-\\frac{\\pi}{2}\\le\\theta\\le\\frac{\\pi}{2},\\quad 0\\le r\\le2\\cos\\theta.\n$$\n被积函数为 $|r-1|$，面积元为 $r\\,dr\\,d\\theta$。当 $|\\theta|\\le\\pi/3$ 时需在 $r=1$ 处分段；当 $\\pi/3\\le|\\theta|\\le\\pi/2$ 时有 $2\\cos\\theta\\le1$。\n\n因此\n$$\n\\begin{aligned}I&=2\\int_0^{\\pi/3}\\left[\\int_0^1(1-r)r\\,dr+\\int_1^{2\\cos\\theta}(r-1)r\\,dr\\right]d\\theta\\\\&\\quad+2\\int_{\\pi/3}^{\\pi/2}\\int_0^{2\\cos\\theta}(1-r)r\\,dr\\,d\\theta\\\\&=3\\sqrt3-\\frac{\\pi+32}{9}.\\end{aligned}\n$$",
+      "idea": "① 圆 $(x-1)^2+y^2\\le1$ 化极坐标为 $-\\frac\\pi2\\le\\theta\\le\\frac\\pi2,\\ 0\\le r\\le2\\cos\\theta$，被积式 $|r-1|$ 要在 $r=1$ 处分段；② $|\\theta|\\le\\frac\\pi3$ 时 $2\\cos\\theta\\ge1$，积分为 $\\int_0^1(1-r)rdr+\\int_1^{2\\cos\\theta}(r-1)rdr$；$\\frac\\pi3\\le|\\theta|\\le\\frac\\pi2$ 时整体是 $\\int_0^{2\\cos\\theta}(1-r)rdr$；③ 用 $x$ 轴对称性乘 2 分段积出，得 $3\\sqrt3-\\frac{\\pi+32}{9}$。",
+      "categoryIds": [
+       562
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV13b411H74Q/?p=80&t=1050",
+        "label": "李艳芳 · 李艳芳 2023年数学三（19） · 绝对值",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": null,
+      "tips": {},
+      "origin": "终极卷 / Q18（2023 数三，复用 core_bank #499）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-18_0.png",
+       "data/img/zx_site/mn27cuifinal-18_1.png"
+      ]
+     },
+     {
+      "no": 19,
+      "kind": "calc",
+      "stem": "已知微分方程 $y' + y = f(x)$，其中 $f(x)$ 是 $\\mathbb{R}$ 上的连续函数。\n(Ⅰ) 若 $f(x)=x$，求方程的通解；\n(Ⅱ) 若 $f(x)$ 是周期为 $T$ 的函数，证明：方程存在唯一的以 $T$ 为周期的解。",
+      "options": [],
+      "answer": "（Ⅰ）$y=x-1+Ce^{-x}$；（Ⅱ）唯一的 $T$ 周期解为 $y=e^{-x}\\left[\\int_0^xe^tf(t)\\,dt+C_T\\right]$，其中 $C_T=\\dfrac{1}{e^T-1}\\int_0^Te^tf(t)\\,dt$\n\n 周期性解的证明题。思路：先求通解，再令 $y(x+T)=y(x)$ 解出 $C_T$；唯一性由通解中 $Ce^{-x}$ 项必须为零（或由 $f$ 的连续性）得到。\n\n(Ⅰ) 解微分方程 $y' + y = x$，得通解为 $y = Ce^{-x} + x - 1$。\n(Ⅱ) 方程的通解为 $y = e^{-x}\\left[\\int_{0}^{x} e^{t} f(t) dt + C\\right]$。令 $y(x+T) - y(x) = 0$，可解得 $C = \\frac{1}{e^{T} - 1} \\int_{0}^{T} e^{x} f(x) dx$，从而存在唯一的以 $T$ 为周期的解。",
+      "idea": "① (I) 一阶线性方程用通解公式得 $y=Ce^{-x}+x-1$；\n② (II) 通解为 $y=e^{-x}\\left[\\int_0^xe^tf(t)dt+C\\right]$，周期性要求 $y(x+T)=y(x)$；\n③ 代入化简解出 $C=\\frac1{e^T-1}\\int_0^Te^tf(t)dt$，$C$ 被唯一确定，故存在唯一的 $T$ 周期解。",
+      "categoryIds": [
+       759
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=53&t=86",
+        "label": "李艳芳 · 李艳芳 2018年数学一（18） · 微分方程解的有界性、奇偶性、周期性",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1CpM8ztEaX/?p=1&t=12860",
+        "label": "帕拉迪宇 · 帕拉迪宇 2018年数学一（18） · 微分方程解的有界性、奇偶性、周期性",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=55&t=4541",
+        "label": "汤家凤 · 汤家凤 2018年数学一（18） · 微分方程解的有界性、奇偶性、周期性",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 4569,
+      "tips": {},
+      "origin": "终极卷 / Q19（2018 数一，复用 core_bank #575）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-19_0.png",
+       "data/img/zx_site/mn27cuifinal-19_1.png"
+      ]
+     },
+     {
+      "no": 20,
+      "kind": "calc",
+      "stem": "设 $a_n=\\int_0^1 x^n\\sqrt{1-x^2}\\,dx\\ (n=0,1,2,\\cdots)$.\n(I) 证明数列 $\\{a_n\\}$ 单调递减，且 $a_n=\\frac{n-1}{n+2}a_{n-2}\\ (n=2,3,\\cdots)$；\n(II) 求 $\\lim_{n\\to\\infty}\\frac{a_n}{a_{n-1}}$.",
+      "options": [],
+      "answer": "（I）$\\{a_n\\}$ 严格单调递减，且 $a_n=\\dfrac{n-1}{n+2}a_{n-2}$；（II）$1$\n\n（I）证明\n\n单调性：对 $x\\in(0,1)$ 有 $0<x^{n+1}<x^{n}$，且 $\\sqrt{1-x^{2}}>0$，故\n$$\nx^{n+1}\\sqrt{1-x^{2}}<x^{n}\\sqrt{1-x^{2}}.\n$$\n由定积分的保号性，两边在 $[0,1]$ 上积分得 $a_{n+1}<a_{n}$，即 $\\{a_n\\}$ 严格单调递减。\n\n递推关系：当 $n\\ge2$ 时，\n$$\na_{n}=\\int_{0}^{1}x^{n-1}\\cdot x\\sqrt{1-x^{2}}\\,\\mathrm{d}x.\n$$\n取 $u=x^{n-1}$，$\\mathrm{d}v=x\\sqrt{1-x^{2}}\\,\\mathrm{d}x$，则 $\\mathrm{d}u=(n-1)x^{n-2}\\mathrm{d}x$，$v=-\\dfrac13(1-x^{2})^{3/2}$。分部积分：\n$$\na_{n}=\\Bigl[-\\frac13x^{n-1}(1-x^{2})^{3/2}\\Bigr]_{0}^{1}+\\frac{n-1}{3}\\int_{0}^{1}x^{n-2}(1-x^{2})^{3/2}\\,\\mathrm{d}x.\n$$\n边界项为 $0$。再把 $(1-x^{2})^{3/2}=(1-x^{2})\\sqrt{1-x^{2}}$ 拆开：\n$$\na_{n}=\\frac{n-1}{3}\\int_{0}^{1}x^{n-2}\\sqrt{1-x^{2}}\\,\\mathrm{d}x-\\frac{n-1}{3}\\int_{0}^{1}x^{n}\\sqrt{1-x^{2}}\\,\\mathrm{d}x=\\frac{n-1}{3}\\bigl(a_{n-2}-a_{n}\\bigr).\n$$\n于是 $3a_{n}=(n-1)(a_{n-2}-a_{n})$，即 $(n+2)a_{n}=(n-1)a_{n-2}$，故\n$$\na_{n}=\\frac{n-1}{n+2}a_{n-2}.\n$$\n\n（II）求极限\n\n由 (I) 知 $\\{a_n\\}$ 递减且各项为正，故 $0<a_{n}<a_{n-1}$，即 $\\dfrac{a_n}{a_{n-1}}<1$。又由递推式\n$$\na_{n+1}=\\frac{n}{n+3}a_{n-1},\n$$\n结合 $a_{n}>a_{n+1}$ 得 $\\dfrac{a_n}{a_{n-1}}>\\dfrac{n}{n+3}$。于是\n$$\n\\frac{n}{n+3}<\\frac{a_n}{a_{n-1}}<1.\n$$\n当 $n\\to\\infty$ 时 $\\dfrac{n}{n+3}\\to1$，由夹逼定理得\n$$\n\\lim_{n\\to\\infty}\\frac{a_n}{a_{n-1}}=1.\n$$",
+      "idea": "① 单调性：$0<x<1$ 时 $x^{n+1}<x^n$，乘正函数积分得 $a_{n+1}<a_n$。② 递推：分部积分 $a_n=\\int_0^1x^{n-1}\\cdot x\\sqrt{1-x^2}dx$，取 $u=x^{n-1}$，$dv=x\\sqrt{1-x^2}dx$，得 $a_n=\\frac{n-1}{3}(a_{n-2}-a_n)$，整理 $a_n=\\frac{n-1}{n+2}a_{n-2}$。③ 由(I)有 $a_{n+1}=\\frac n{n+3}a_{n-1}<a_n<a_{n-1}$，即 $\\frac n{n+3}<\\frac{a_n}{a_{n-1}}<1$，夹逼得极限为 $1$。",
+      "categoryIds": [
+       2321
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=59&t=20",
+        "label": "2019 数一 第18题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV13b411H74Q/?p=59&t=1058",
+        "label": "2019 数三 第19题 · 导入视频",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV13b411H74Q/?p=59&t=1100",
+        "label": "李艳芳 · 李艳芳 2019年数学一/三（一18、三19） · 不可积",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1Ut411p7k3/?p=59&t=87",
+        "label": "李艳芳 · 李艳芳 2019年数学一/三（一18、三19） · 不可积",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1gmReBDEUz/?p=1&t=10062",
+        "label": "帕拉迪宇 · 2019数一18／数三19：积分递推与比值极限",
+        "status": "confirmed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=58&t=3250",
+        "label": "汤家凤 · 汤家凤 2019年数学一/三（一18、三19） · 不可积",
+        "status": "unreviewed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV12L411G7kh/?p=60&t=3180",
+        "label": "汤家凤 · 汤家凤 2019年数学一/三（一18、三19） · 不可积",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": null,
+      "tips": {},
+      "origin": "终极卷 / Q20（2019 数一/三，复用 core_bank #282）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-20_0.png",
+       "data/img/zx_site/mn27cuifinal-20_1.png"
+      ]
+     },
+     {
+      "no": 21,
+      "kind": "calc",
+      "stem": "设函数 $f(x)$ 在区间 $[0,2]$ 上具有连续导数，$f(0)=f(2)=0$，$M=\\max\\limits_{x\\in[0,2]}\\{|f(x)|\\}$。证明：\n\n(1) 存在 $\\xi\\in(0,2)$，使得 $|f'(\\xi)|\\ge M$；\n\n(2) 若对任意的 $x\\in(0,2)$，$|f'(x)|\\le M$，则 $M=0$。",
+      "options": [],
+      "answer": "**(1)** 由 $f$ 在 $[0,2]$ 上连续，$|f(x)|$ 取到最大值。设 $M=\\max\\limits_{x\\in[0,2]}|f(x)|=|f(a)|$，$a\\in[0,2]$。若 $M=0$，结论显然成立；下设 $M>0$，由 $f(0)=f(2)=0$ 知 $a\\in(0,2)$。\n\n当 $0<a\\le1$ 时，在 $[0,a]$ 上用拉格朗日中值定理，存在 $\\xi\\in(0,a)$ 使 $f'(\\xi)=\\dfrac{f(a)-f(0)}{a}$，故 $|f'(\\xi)|=\\dfrac{M}{a}\\ge M$。\n\n当 $1\\le a<2$ 时，在 $[a,2]$ 上用拉格朗日中值定理，存在 $\\xi\\in(a,2)$ 使 $f'(\\xi)=\\dfrac{f(2)-f(a)}{2-a}$，故 $|f'(\\xi)|=\\dfrac{M}{2-a}\\ge M$。\n\n两种情形都有 $\\xi\\in(0,2)$ 且 $|f'(\\xi)|\\ge M$。\n\n**(2)** 已知对任意 $x\\in(0,2)$ 有 $|f'(x)|\\le M$。仍设 $M=|f(a)|$，$a\\in(0,2)$。若 $M=0$ 已证；下设 $M>0$，$a\\ne1$。\n\n若 $0<a<1$，由 (1) 的证明有 $|f'(\\xi)|=\\dfrac{M}{a}>M$，与 $|f'|\\le M$ 矛盾；若 $1<a<2$，同理 $\\dfrac{M}{2-a}>M$，也矛盾。故只能 $a=1$，即 $|f(1)|=M$。\n\n若 $f(1)=M$，令 $G(x)=f(x)-Mx$，则 $G(0)=0$，$G(1)=f(1)-M=0$，且 $G'(x)=f'(x)-M\\le0$，故 $G$ 在 $[0,1]$ 单调不增。由 $G(0)=G(1)=0$ 得 $G\\equiv0$，即 $f(x)=Mx$（$0\\le x\\le1$），于是 $f'(1)=M$。但 $f(1)=M$ 是 $f$ 的最大值，由费马定理 $f'(1)=0$，故 $M=0$。\n\n若 $f(1)=-M$，令 $H(x)=f(x)+Mx$，则 $H(0)=H(1)=f(1)+M=0$，$H'(x)=f'(x)+M\\ge0$，$H$ 在 $[0,1]$ 单调不减，由 $H(0)=H(1)=0$ 得 $H\\equiv0$，即 $f(x)=-Mx$，故 $f'(1)=-M$。但 $f(1)=-M$ 是最小值，由费马定理 $f'(1)=0$，故 $M=0$。\n\n综上 $M=0$。",
+      "idea": "**第(1)问**：最大值点 $a$ 若靠左（$a\\le1$）就在 $[0,a]$ 用中值定理，若靠右（$a\\ge1$）就在 $[a,2]$ 用；$\\dfrac{M}{a}$ 或 $\\dfrac{M}{2-a}$ 自然 $\\ge M$。端点 $a=0,2$ 时 $M=0$ 平凡。\n\n**第(2)问**：先反证逼出 $a=1$（否则 (1) 给出的 $\\dfrac{M}{a}$ 或 $\\dfrac{M}{2-a}$ 严格大于 $M$，与条件矛盾）；再在 $[0,1]$ 上作 $G=f-Mx$ 或 $H=f+Mx$，利用单调性 + 两端相等推出 $G\\equiv0$，得 $f'(1)=\\pm M$；最后用费马定理（最大值/最小值点导数为 $0$）逼出 $M=0$。",
+      "tips": {
+       "gs": "构造 $G=f-Mx$ 时单调性方向别弄反：$G'=f'-M\\le0$ 是单调**不增**，配合 $G(0)=G(1)=0$ 才是恒为 0。费马定理要求 $x=1$ 是区间 $[0,2]$ 的**内部**极值点，这里 $1\\in(0,2)$，成立。"
+      },
+      "categoryIds": [
+       759
+      ],
+      "origin": "终极卷 / Q21（2020 数一第19题/数三第19题，题库无）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-21_0.png",
+       "data/img/zx_site/mn27cuifinal-21_1.png"
+      ]
+     },
+     {
+      "no": 22,
+      "kind": "calc",
+      "stem": "已知数列 $\\{x_n\\},\\{y_n\\},\\{z_n\\}$ 满足 $x_0=-1,y_0=0,z_0=2$，且\n\n$$\n\\begin{cases}\nx_n=-2x_{n-1}+2z_{n-1},\\\\\ny_n=-2y_{n-1}-2z_{n-1},\\\\\nz_n=-6x_{n-1}-3y_{n-1}+3z_{n-1}.\n\\end{cases}\n$$\n\n记\n\n$$\n\\mathbf a_n=\\begin{pmatrix}x_n\\\\y_n\\\\z_n\\end{pmatrix}.\n$$\n\n写出满足 $\\mathbf a_n=A\\mathbf a_{n-1}$ 的矩阵 $A$，并求 $A^n$ 及 $x_n,y_n,z_n$（$n=1,2,\\ldots$）。",
+      "options": [],
+      "answer": "$$\nA=\\begin{pmatrix}-2&0&2\\\\0&-2&-2\\\\-6&-3&3\\end{pmatrix}.\n$$\n记 $q=(-2)^n$，当 $n\\ge1$ 时，\n$$\nA^n=\\begin{pmatrix}\n-q-4&-q-2&2\\\\\n2q+4&2q+2&-2\\\\\n-6&-3&3\n\\end{pmatrix}.\n$$\n$$\nx_n=8+(-2)^n,\\qquad y_n=-8-2(-2)^n,\\qquad z_n=12.\n$$\n\n由三条递推关系，直接写出\n$$\n\\mathbf a_n=A\\mathbf a_{n-1},\\qquad\nA=\\begin{pmatrix}\n-2&0&2\\\\\n0&-2&-2\\\\\n-6&-3&3\n\\end{pmatrix}.\n$$\n逐次代入便得 $\\mathbf a_n=A^n\\mathbf a_0$，所以关键是计算 $A^n$。\n\n先求特征值。特征多项式为\n$$\n\\begin{aligned}\n|\\lambda E-A|\n&=\\begin{vmatrix}\n\\lambda+2&0&-2\\\\\n0&\\lambda+2&2\\\\\n6&3&\\lambda-3\n\\end{vmatrix}\\\\\n&=(\\lambda+2)\\bigl[(\\lambda+2)(\\lambda-3)+6\\bigr]\\\\\n&=\\lambda(\\lambda-1)(\\lambda+2).\n\\end{aligned}\n$$\n故特征值为 $0,1,-2$。\n\n分别求解 $(A-\\lambda E)\\boldsymbol x=\\boldsymbol0$。当 $\\lambda=0$ 时，有 $x_3=x_1$、$x_2=-x_1$；当 $\\lambda=1$ 时，有 $x_3=3x_1/2$、$x_2=-x_1$；当 $\\lambda=-2$ 时，有 $x_3=0$、$x_2=-2x_1$。对应特征向量可取\n$$\n\\boldsymbol v_1=\\begin{pmatrix}1\\\\-1\\\\1\\end{pmatrix},\\qquad\n\\boldsymbol v_2=\\begin{pmatrix}2\\\\-2\\\\3\\end{pmatrix},\\qquad\n\\boldsymbol v_3=\\begin{pmatrix}1\\\\-2\\\\0\\end{pmatrix}.\n$$\n令\n$$\nP=(\\boldsymbol v_1,\\boldsymbol v_2,\\boldsymbol v_3)\n=\\begin{pmatrix}1&2&1\\\\-1&-2&-2\\\\1&3&0\\end{pmatrix}.\n$$\n用初等行变换求逆，得到\n$$\nP^{-1}=\\begin{pmatrix}6&3&-2\\\\-2&-1&1\\\\-1&-1&0\\end{pmatrix},\n\\qquad\nP^{-1}AP=\\operatorname{diag}(0,1,-2).\n$$\n因此当 $n\\ge1$ 时，\n$$\nA^n=P\\operatorname{diag}\\bigl(0,1,(-2)^n\\bigr)P^{-1}.\n$$\n记 $q=(-2)^n$，按矩阵乘法展开，得\n$$\n\\boxed{\nA^n=\\begin{pmatrix}\n-q-4&-q-2&2\\\\\n2q+4&2q+2&-2\\\\\n-6&-3&3\n\\end{pmatrix}}.\n$$\n最后乘以初始向量：\n$$\n\\begin{aligned}\n\\mathbf a_n\n&=A^n\\begin{pmatrix}-1\\\\0\\\\2\\end{pmatrix}\\\\\n&=\\begin{pmatrix}8+q\\\\-8-2q\\\\12\\end{pmatrix}.\n\\end{aligned}\n$$\n所以\n$$\n\\boxed{\nx_n=8+(-2)^n,\\quad\ny_n=-8-2(-2)^n,\\quad\nz_n=12,\\qquad n\\ge1}.\n$$\n上述公式适用于题目要求的 $n=1,2,\\ldots$；初始项 $n=0$ 直接使用题设给定的数值。",
+      "idea": "① 按递推系数直接写出 $A$；\n② $|\\lambda E-A|=\\lambda(\\lambda+2)(\\lambda-1)$，特征值 $-2,0,1$，故 $A^n$ 只含常值项与 $(-2)^n$；\n③ $\\mathbf a_n=A^n\\mathbf a_0$ 代入初值即得 $x_n,y_n,z_n$。",
+      "categoryIds": [
+       28
+      ],
+      "videos": [
+       {
+        "url": "https://www.bilibili.com/video/BV1shzdYqEXq/?p=1&t=7094",
+        "label": "帕拉迪宇 · 2024数一第21题 · 矩阵高次幂与数列递推",
+        "status": "confirmed"
+       },
+       {
+        "url": "https://www.bilibili.com/video/BV1shzdYqEXq/?p=1&t=7070",
+        "label": "帕拉迪宇 · 2024数一",
+        "status": "unreviewed"
+       }
+      ],
+      "siteId": 7934,
+      "tips": {
+       "gs": "$A^n=P\\Lambda^nP^{-1}$；秩 $1$ 矩阵用 $A^n=(\\operatorname{tr}A)^{n-1}A$；幂等/对合用 $A^2=A$、$A^2=E$ 降次。",
+       "zy": "先算 $A^2$、$A^3$ 找规律，不要硬乘；把 $100$ 这类大指数拆成 $2$ 的幂或周期。"
+      },
+      "origin": "终极卷 / Q22（2024 数一，复用 core_bank #2060）",
+      "ansImg": [
+       "data/img/zx_site/mn27cuifinal-22_0.png"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
