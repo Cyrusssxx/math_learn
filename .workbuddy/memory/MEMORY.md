@@ -14,7 +14,7 @@
 
 ## 2 数据资产（pwa/data/）
 - `exam.json` 数二真题 27 卷 607 题；`core_bank.json` 1114；`dgy_items.json` 1479；`bank_questions.json` 827；`ys27_items.json` 37（qid `ys27-N`，L0=50000，后 18 题超纲待决策）；`notes.json` 32 篇；`exam_categories.json` 129 节点；`fav_focus.json` 55 知识点·88 章锚点·3042 qid；`practice.json` 死数据。
-- 模拟卷：`mn27_papers.json` 10 套 220 题、`mn26_papers.json` 88、`mn27_zs4_papers.json` 88、`mn27_yt4_papers.json` 22、`mn27_cui6_papers.json` 5 套 110、`mn27_cui_final_papers.json` 22（16 选择+6 解答，20 题复用 core_bank，Q10/Q21 手工转写，`mn27-cui-final` 位于崔5后）。
+- 模拟卷：`mn27_papers.json` 10 套 220 题、`mn26_papers.json` 88、`mn27_zs4_papers.json` 88、`mn27_yt4_papers.json` 22、`mn27_cui6_papers.json` 5 套 110、`mn27_cui_final_papers.json` 22（16 选择+6 解答，20 题复用 core_bank，Q10/Q21 手工转写，`mn27-cui-final` 位于崔5后）。复用 core 的模拟卷题必须带 `linkedQid`（终极卷 20 + 26押题王第二套 Q22→`core-1171`，共 21 个），否则 exam.js 笔记/收藏/标记不同步；详见 §8。
 - 写回格式：`exam.json` 单行紧凑+`newline=''`；`core_bank.json` indent=1 无尾换行；`notes.json` indent=2 无尾换行。**禁止 inline `python -c` 改 JSON/反斜杠**，必须 .py 脚本+独立 .py 全量验证；单反斜杠会被吃掉（`\frac`→U+000C，`_audit_syllabus.py` 扫 C0）。
 - qid=`<卷id>-<题号>`；`qidOf()` 经 `linkedQid` 重定向（category.js 已实现；exam.js 原本未实现，终极卷复用题因此笔记不同步）。双份数据不保证一致，改一处互核。四态：不会>不熟>已掌握>未刷。localStorage：`examFav`、`examStatus`、`examNote-<qid>`、`catSrcMode`、`qDraw`、`qDrawBF`、`paperList`、`dailyMarks`、`ppHeart`、`examGroupOpen`、`examLastPos`、`mistakeNotes`。
 - `bank_questions.categoryIds` 全字符串，其余题库数字（渲染器 `String()` 兜）。
@@ -57,7 +57,7 @@
 - `applyCloze` 按 `clozeScore` 取前 N（`DEF_CLOZE=3`/`MAX_CLOZE=6`），必须在 `renderMath` **之前**。读用 `peekOf(id)` 不写 ST.cards，写才 `stOf(id)`；卡片 id 绝不拼进内联 onclick。测试只用 `_test_cards_v4.js`(49)。
 
 ## 8 真题页（exam.html / exam.js）
-- 左栏 `#paperList`：`curPaper`+`qidOf(p.id,q.no)` 驱动收藏/标记/笔记/试卷点评（`examReview-<卷id>`）/做题模式/悬浮题号导航，下钻 `?paper=<id>&no=<题号>`；题干容器 `.q-body`。
+- 左栏 `#paperList`：`curPaper`+`qidOf(p.id,q.no)` 驱动收藏/标记/笔记/试卷点评（`examReview-<卷id>`）/做题模式/悬浮题号导航，下钻 `?paper=<id>&no=<题号>`；题干容器 `.q-body`。2026-12-09 修：exam.js 新增 `examLink`，`qidOf` 按 `linkedQid` 重定向（与 category.js 同源），映射必须在模拟卷并入 `papers` 后建；`migrateMockLinkedKeys()` 只把新 qid 上的存量笔记/收藏/标记搬到统一主键，目标非空不覆盖、旧键保留；题卡 DOM id 也随之变为 `q-<统一主键>`。校验 `_verify_mock_linked.py`/`_verify_cui_final_linked.py`，真机 `_pw_cui_final_note_sync.py`/`_pw_mn26_note_sync.py`。
 - `init()` 并行 fetch 真题+各模拟卷（失败静默降级），顺序：崔6→终极卷→26押题王→27押题王→张宇四套→27精选；`paperGroups()` 按 `p.group==='mock'` 两级分组，折叠态 `examGroupOpen`，显隐用 `.collapsed` 不用 hidden；模拟卷不显示 `p.year`；顶栏「🎲 拼卷」入口。
 - `mn27_papers.json` 构建：草稿 `tools/mn27_ans/qXX_{stem,ans}.md`→`_build_mn27.py`→`_mn27_check.py`（草稿）+`_audit_mn27.py`（产物）。题本文字层破损须看 PNG；01/02 答案公式以图为准（01-Q1 分子 `$2x^{2n}-1$`），03–10 共 86 页零文字层，可多套并行 subagent。⚠️ `_build_mn27.py` 的 `field()` 靠 `【tag】` 定位：草稿正文不得出现 `【答案】/【解】/【思路】/【易错】` 字面。护栏 `_audit_mn27_consistency.py`（解析≥60 字）；审校 `_katex_mn27.js`(7336)`_katex_exam.js`(24312) 0 失败。
 - 数二大纲合规：不考概率统计、无穷级数/傅里叶、三重积分与线面积分、空间解析几何、方向导数梯度、差分方程、伯努利/全微分/欧拉方程（考点名称）、「数一/数三/考纲/超纲」元话语。替换为倒数换元、凑全微分、有限阶麦克劳林、弧长微元定积分、等比有限和+数列极限；别把黎曼和误判级数。`_audit_syllabus.py`（`--selftest`）+`_fix_syllabus.py`+`_verify_syllabus.py`。⚠️ `ys27_items.json` 后 18 题、`core_bank.json` 约 6 题、`dgy_items.json` 3 题为整题超纲，**待用户确认后再删**。
