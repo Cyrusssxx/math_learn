@@ -67,6 +67,9 @@ def main():
             'categoryIds': src.get('categoryIds') or [],
             'videos': src.get('videos') or [],
             'siteId': src.get('siteId'),
+            # 复用题必须带 linkedQid：真题页 exam.js 的 qidOf 靠它把笔记/收藏/标记
+            # 重定向到 core_bank / 真题原主键，否则用户旧笔记搜不到（2026-12-09 修复）。
+            'linkedQid': src.get('linkedQid') or ('core-%d' % MAP[no]),
             'tips': src.get('tips') or {},
             'origin': '终极卷 / Q%d（%s，复用 core_bank #%d）' % (no, SOURCE_TAGS[no], MAP[no]),
             'ansImg': [],

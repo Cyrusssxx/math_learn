@@ -7,6 +7,9 @@ const EXAM_POS_KEY = 'examLastPos';  // 刷新恢复上次位置：{paperId, no}
 const REVIEW_KEY = 'examReview-';    // 试卷点评（按套卷 id 存）：examReview-{paperId}
 
 let papers = [];
+// 模拟卷复用 core_bank 的题时，linkedQid 指向题库原题主键；收藏/标记/笔记全部按该主键读写，
+// 与分类页/核心题库真正同步。key = 本页 qid（卷id-题号），value = 统一主键。
+let examLink = {};
 let curPaper = null;
 let favOnly = localStorage.getItem(FAV_ONLY_KEY) === '1';
 let sideClosed = localStorage.getItem('examSideClosed') === '1';
@@ -55,7 +58,27 @@ function toggleStatus(qid, v) {
     if (typeof markDaily === 'function') markDaily(qid, s[qid] || 'cleared');   // 每日做题
     return s[qid] || null;
 }
-function qidOf(paperId, no) { return paperId + '-' + no; }
+function qidOf(paperId, no) {
+    const k = paperId + '-' + no;
+    return examLink[k] || k;
+}
+/** 一次性迁移：终极卷等模拟卷上线前用户可能已在新 qid 下写过笔记/收藏/标记；
+ *  这里只搬到统一主键（目标为空才搬），旧键原样保留做备份，绝不覆盖已有内容。 */
+function migrateMockLinkedKeys() {
+    try {
+        for (const oldKey in examLink) {
+            const target = examLink[oldKey];
+            if (!target || oldKey === target) continue;
+            const nk = 'examNote-' + target, ok = 'examNote-' + oldKey;
+            const nv = localStorage.getItem(nk), ov = localStorage.getItem(ok);
+            if (ov && !nv) localStorage.setItem(nk, ov);
+            const fav = favGet();
+            if (fav[oldKey] && !fav[target]) { fav[target] = fav[oldKey]; favSave(fav); }
+            const st = statusGet();
+            if (st[oldKey] && !st[target]) { st[target] = st[oldKey]; statusSave(st); }
+        }
+    } catch (e) { console.error('模拟卷同题主键迁移失败', e); }
+}
 function isFav(qid) { return !!favGet()[qid]; }
 function favTime(qid) {
     const v = favGet()[qid];
@@ -1753,6 +1776,17 @@ async function init() {
             if (Array.isArray(mocks) && mocks.length) papers = papers.concat(mocks);
         } catch (e) { console.warn('模拟卷数据解析失败', e); }
     }
+    // 必须在模拟卷并入 papers 之后建映射：终极卷 20 道复用题沿用 core_bank/真题主键，
+    // 笔记/收藏/掌握度与分类页、核心题库、真题页同源（新 qid 上的旧数据一次性搬迁）。
+    examLink = {};
+    for (const p of papers) {
+        for (const s of (p.sections || [])) {
+            for (const q of (s.questions || [])) {
+                if (q.linkedQid) examLink[p.id + '-' + q.no] = String(q.linkedQid);
+            }
+        }
+    }
+    migrateMockLinkedKeys();
     const favBtn = document.getElementById('favOnly');
     if (favBtn) favBtn.classList.toggle('on', favOnly);
     // 悬浮导航初始状态

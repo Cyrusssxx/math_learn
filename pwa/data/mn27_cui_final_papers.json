@@ -52,7 +52,8 @@
       "origin": "终极卷 / Q1（2011 数一，复用 core_bank #225）",
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-1_0.png"
-      ]
+      ],
+      "linkedQid": "core-225"
      },
      {
       "no": 2,
@@ -91,7 +92,8 @@
       "origin": "终极卷 / Q2（2022 数三，复用 core_bank #70）",
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-2_0.png"
-      ]
+      ],
+      "linkedQid": "core-70"
      },
      {
       "no": 3,
@@ -131,7 +133,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-3_0.png",
        "data/img/zx_site/mn27cuifinal-3_1.png"
-      ]
+      ],
+      "linkedQid": "core-144"
      },
      {
       "no": 4,
@@ -171,7 +174,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-4_0.png",
        "data/img/zx_site/mn27cuifinal-4_1.png"
-      ]
+      ],
+      "linkedQid": "2022数二真题-6"
      },
      {
       "no": 5,
@@ -195,7 +199,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-5_0.png",
        "data/img/zx_site/mn27cuifinal-5_1.png"
-      ]
+      ],
+      "linkedQid": "2022数二真题-3"
      },
      {
       "no": 6,
@@ -230,7 +235,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-6_0.png",
        "data/img/zx_site/mn27cuifinal-6_1.png"
-      ]
+      ],
+      "linkedQid": "2022数二真题-7"
      },
      {
       "no": 7,
@@ -265,7 +271,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-7_0.png",
        "data/img/zx_site/mn27cuifinal-7_1.png"
-      ]
+      ],
+      "linkedQid": "2021数二真题-7"
      },
      {
       "no": 8,
@@ -310,7 +317,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-8_0.png",
        "data/img/zx_site/mn27cuifinal-8_1.png"
-      ]
+      ],
+      "linkedQid": "2022数二真题-5"
      },
      {
       "no": 9,
@@ -370,7 +378,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-9_0.png",
        "data/img/zx_site/mn27cuifinal-9_1.png"
-      ]
+      ],
+      "linkedQid": "2010数二真题-4"
      },
      {
       "no": 10,
@@ -437,7 +446,8 @@
       "origin": "终极卷 / Q11（2014 数二，复用 core_bank #460）",
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-11_0.png"
-      ]
+      ],
+      "linkedQid": "2014数二真题-6"
      },
      {
       "no": 12,
@@ -481,7 +491,8 @@
       "origin": "终极卷 / Q12（2020 数二，复用 core_bank #402）",
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-12_0.png"
-      ]
+      ],
+      "linkedQid": "2020数二真题-5"
      },
      {
       "no": 13,
@@ -533,7 +544,8 @@
       "origin": "终极卷 / Q13（2020 数一，复用 core_bank #827）",
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-13_0.png"
-      ]
+      ],
+      "linkedQid": "core-827"
      },
      {
       "no": 14,
@@ -570,7 +582,8 @@
       "origin": "终极卷 / Q14（2023 数一，复用 core_bank #835）",
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-14_0.png"
-      ]
+      ],
+      "linkedQid": "core-835"
      },
      {
       "no": 15,
@@ -602,7 +615,8 @@
       "origin": "终极卷 / Q15（2024 数一，复用 core_bank #980）",
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-15_0.png"
-      ]
+      ],
+      "linkedQid": "core-980"
      },
      {
       "no": 16,
@@ -645,7 +659,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-16_0.png",
        "data/img/zx_site/mn27cuifinal-16_1.png"
-      ]
+      ],
+      "linkedQid": "core-1001"
      }
     ]
    },
@@ -690,7 +705,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-17_0.png",
        "data/img/zx_site/mn27cuifinal-17_1.png"
-      ]
+      ],
+      "linkedQid": "core-442"
      },
      {
       "no": 18,
@@ -715,7 +731,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-18_0.png",
        "data/img/zx_site/mn27cuifinal-18_1.png"
-      ]
+      ],
+      "linkedQid": "core-499"
      },
      {
       "no": 19,
@@ -750,7 +767,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-19_0.png",
        "data/img/zx_site/mn27cuifinal-19_1.png"
-      ]
+      ],
+      "linkedQid": "core-575"
      },
      {
       "no": 20,
@@ -805,7 +823,8 @@
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-20_0.png",
        "data/img/zx_site/mn27cuifinal-20_1.png"
-      ]
+      ],
+      "linkedQid": "core-282"
      },
      {
       "no": 21,
@@ -856,7 +875,8 @@
       "origin": "终极卷 / Q22（2024 数一，复用 core_bank #2060）",
       "ansImg": [
        "data/img/zx_site/mn27cuifinal-22_0.png"
-      ]
+      ],
+      "linkedQid": "core-2060"
      }
     ]
    }
