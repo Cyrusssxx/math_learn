@@ -222,14 +222,24 @@ const mkEntries = () => ([
     { paper: { id: 'exam' }, secTitle: '一', q: { no: 9, categoryIds: [999] } },    // 未 ♥
     { paper: { id: 'ys27' }, secTitle: '一', q: { no: 3, categoryIds: [] } },       // ♥ 但无分类
 ]);
-const buildHTE = (heart) => new Function('heartGet', 'allEntriesAllSources', 'qidOf',
+const buildHTE = (heart, st = {}, fav = {}, hf = 'all') => new Function(
+    'heartGet', 'statusGet', 'favGet', 'heartFilter', 'allEntriesAllSources', 'qidOf',
     extractFn(JS, 'heartTreeEntries') + '\nreturn heartTreeEntries;'
-)(() => heart, mkEntries, (pid, no) => pid + '-' + no);
-const gotCats = buildHTE({ 'exam-1': { t: 1 }, 'core-2076': { t: 2 }, 'ys27-3': { t: 3 } })().map(e => e.catId);
+)(() => heart, () => st, () => fav, hf, mkEntries, (pid, no) => pid + '-' + no);
+const allHeart = { 'exam-1': { t: 1 }, 'core-2076': { t: 2 }, 'ys27-3': { t: 3 } };
+const gotCats = buildHTE(allHeart)().map(e => e.catId);
 eq('只保留 ♥ 题并按分类展开（含无分类 → null）', gotCats, [562, 326, 562, null]);
 ok('未 ♥ 的题不进树（反向）', !gotCats.includes(999));
 ok('同题多处出现只计一次（去重，888 不入）', !gotCats.includes(888));
 eq('没有 ♥ 时返回空（反向）', buildHTE({})().length, 0);
+// 2026-12-10：左栏计数跟状态筛选走（用户报「选不会后左边数量也要变」）
+ok('heartFilter 在 heartTreeEntries 之前声明（无 TDZ）', JS.indexOf('let heartFilter') < JS.indexOf('function heartTreeEntries'));
+ok('setHeartFilter 重画左栏树', /function setHeartFilter\(f\)[\s\S]{0,220}renderTree\(\)/.test(JS));
+ok('筛选空态提示区分于「还没 ♥ 过」', /当前状态筛选下没有 ♥ 过的题/.test(JS));
+eq('不会筛选只留 ♥ 且不会的题', buildHTE(allHeart, { 'exam-1': 'unknown' }, {}, 'unknown')().map(e => e.catId), [562, 326]);
+eq('不熟筛选只留 ♥ 且不熟的题', buildHTE(allHeart, { 'core-2076': 'unfamiliar' }, {}, 'unfamiliar')().map(e => e.catId), [562]);
+eq('收藏筛选按 examFav，不是 ♥ 本身', buildHTE(allHeart, {}, { 'core-2076': 1 }, 'fav')().map(e => e.catId), [562]);
+eq('筛选无命中时左栏为空（反向）', buildHTE(allHeart, { 'exam-1': 'mastered' }, {}, 'unknown')().length, 0);
 
 console.log(`\n结果：${pass} 通过 / ${fail} 失败`);
 process.exit(fail ? 1 : 0);

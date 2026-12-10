@@ -6,6 +6,9 @@ const FAV_KEY = 'examFav';            // { qid: 1 }，qid = 套卷id-题no
 const FAV_ONLY_KEY = 'examFavOnly';   // 是否只看收藏（常量保留，界面已由三选筛选替代）
 const EXAM_STATUS_KEY = 'examStatus';   // { qid: 'unfamiliar' | 'unknown' }：不熟/不会掌握度标记（互斥）
 const HEART_KEY = 'ppHeart';          // { qid: 1 }：拼卷/核心题库 ♥ 喜欢标记（独立于收藏/掌握，只服务 ♥ 页筛选，不进抽题池）
+// ♥ 页当前状态筛选（all/unknown/unfamiliar/mastered/fav）：左栏分类树计数与右侧题表同源。
+// ⚠️ 必须在 heartTreeEntries() 之前声明——后者在 init() 里会被调用，不能在 TDZ 里读。
+let heartFilter = 'all';
 
 // ============ 每日做题数据 ============
 // markDaily / dailyRecent / dailyStreak 定义在 js/common.js（所有页面都加载，
@@ -1752,11 +1755,19 @@ function activeEntries() {
  *  而顶部「♥ 全部」按 qid 去重，才是真实题数。qidOf 走 linkedQid 重定向，和 ♥ 存储键同源。 */
 function heartTreeEntries() {
     const h = heartGet();
+    const st = statusGet() || {}, fav = favGet() || {};
+    // 左栏计数必须跟右侧状态筛选走：选「不会」后，每个知识点下只数 ♥ 且「不会」的题。
+    // 与 renderHeart() 的 list 口径一致（fav 筛的是收藏标记，不是 ♥ 本身）。
+    const match = qid => {
+        if (heartFilter === 'all') return true;
+        if (heartFilter === 'fav') return !!fav[qid];
+        return (st[qid] || null) === heartFilter;
+    };
     const out = [];
     const seen = new Set();
     for (const e of allEntriesAllSources()) {
         const qid = qidOf(e.paper.id, e.q.no);
-        if (!h[qid] || seen.has(qid)) continue;
+        if (!h[qid] || seen.has(qid) || !match(qid)) continue;
         seen.add(qid);
         const cids = e.q.categoryIds || [];
         if (!cids.length) { out.push({ paper: e.paper, secTitle: e.secTitle, q: e.q, catId: null }); continue; }
@@ -1852,7 +1863,9 @@ function renderTree() {
     })();
     if (!entries.length) {
         el.innerHTML = HEART_MODE
-            ? '<div class="empty-tip">还没有 ♥ 过的题。在真题页、拼卷页或核心题库题卡右侧点一下 ♡ 即可。</div>'
+            ? (heartFilter === 'all'
+                ? '<div class="empty-tip">还没有 ♥ 过的题。在真题页、拼卷页或核心题库题卡右侧点一下 ♡ 即可。</div>'
+                : '<div class="empty-tip">当前状态筛选下没有 ♥ 过的题。点右侧「全部」可回到全部 ♥ 题。</div>')
             : '<div class="empty-tip">当前筛选条件下没有题目。到真题页点 ☆ 收藏，或点题右侧「不熟/不会」打标记后，这里会按章节汇总。</div>';
         return;
     }
@@ -2740,11 +2753,12 @@ function applyHeartMode() {
 }
 
 const HEART_PAGE = 40;
-let heartShown = HEART_PAGE, heartList = [], heartFilter = 'all';
+let heartShown = HEART_PAGE, heartList = [];
 
 function setHeartFilter(f) {
     heartFilter = f;
     document.querySelectorAll('.hf-filter .cat-mark').forEach(b => b.classList.toggle('on', b.dataset.hf === f));
+    renderTree();      // 左栏每个知识点/「♥ 全部」的计数按新筛选重算
     renderHeart();
     renderNav();
 }
