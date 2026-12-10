@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
-"""把奇偶/极限存在性等速查规则追加到「高数1-极限」末尾，合成一节。
-⚠️ 批注 sid=笔记id#块序号，只能追加到 md 末尾，不能插进原文中间。"""
+"""【已废弃 2026-12-10】初版把速查节追加到笔记末尾，新增 ## 破坏 chapters 镜像、
+新增 ### 与 - 行会挪动 h3-N 与批注 sid。现改用 tools/_move_outline_quickref.py：
+只插引用块+表格，紧跟「考试大纲要点」三行后，块结构零偏移。保留本文件仅作历史记录，勿再执行。"""
 import json, io
 
 PATH = r'D:/ai code/math-note/pwa/data/notes.json'
@@ -49,6 +50,7 @@ ADD = r'''
 
 
 def main():
+    raise SystemExit('已废弃：改用 tools/_move_outline_quickref.py')
     data = json.load(io.open(PATH, encoding='utf-8'))
     items = [n for n in data if n.get('id') == TARGET]
     assert len(items) == 1, '笔记定位失败'
