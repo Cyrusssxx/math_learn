@@ -393,7 +393,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 10787
+      "siteId": 10787,
+      "ansImg": [
+       "data/img/zx_site/limit-10_0.webp"
+      ]
      },
      {
       "no": 11,
@@ -474,6 +477,10 @@
         "label": "汤家凤 · 汤家凤 2011年数学三（15） · frac00 型",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-12_0.webp",
+       "data/img/zx_site/limit-12_1.webp"
       ]
      },
      {
@@ -598,6 +605,9 @@
         "label": "汤家凤 · 汤家凤 2014年数学二（5） · frac00 型",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-15_0.webp"
       ]
      },
      {
@@ -640,7 +650,10 @@
       "srcPage": 13,
       "srcOrder": 6,
       "status": "transcribed",
-      "linkedQidDead": "2002数二真题-4"
+      "linkedQidDead": "2002数二真题-4",
+      "ansImg": [
+       "data/img/zx_site/limit-17_0.webp"
+      ]
      },
      {
       "no": 18,
@@ -661,7 +674,10 @@
       "srcPage": 13,
       "srcOrder": 7,
       "status": "transcribed",
-      "linkedQidDead": "2002数二真题-4"
+      "linkedQidDead": "2002数二真题-4",
+      "ansImg": [
+       "data/img/zx_site/limit-18_0.webp"
+      ]
      },
      {
       "no": 19,
@@ -710,7 +726,10 @@
       "srcPage": 14,
       "srcOrder": 2,
       "status": "transcribed",
-      "linkedQidDead": "2002数二真题-4"
+      "linkedQidDead": "2002数二真题-4",
+      "ansImg": [
+       "data/img/zx_site/limit-20_0.webp"
+      ]
      },
      {
       "no": 21,
@@ -794,6 +813,11 @@
         "label": "李艳芳 · 李艳芳 2023年数学三（11）",
         "status": "candidate"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-23_0.webp",
+       "data/img/zx_site/limit-23_1.webp",
+       "data/img/zx_site/limit-23_2.webp"
       ]
      },
      {
@@ -965,6 +989,9 @@
         "label": "汤家凤 · 汤家凤 2002年数学三（1） · 1^infty 型",
         "status": "candidate"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-30_0.webp"
       ]
      },
      {
@@ -1008,6 +1035,9 @@
         "label": "汤家凤 · 汤家凤 2010年数学一（1） · 1^infty 型",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-31_0.webp"
       ]
      },
      {
@@ -1046,6 +1076,9 @@
         "label": "汤家凤 · 汤家凤 2011年数学一（15） · 1^infty 型",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-32_0.webp"
       ]
      },
      {
@@ -1067,7 +1100,10 @@
       "srcPage": 16,
       "srcOrder": 1,
       "status": "transcribed",
-      "linkedQidDead": "2004数二真题-15"
+      "linkedQidDead": "2004数二真题-15",
+      "ansImg": [
+       "data/img/zx_site/limit-33_0.webp"
+      ]
      },
      {
       "no": 34,
@@ -1122,6 +1158,10 @@
         "label": "汤家凤 · 汤家凤 2016年数学二/三（二15、三15） · 1^infty 型",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-34_0.webp",
+       "data/img/zx_site/limit-34_1.webp"
       ]
      },
      {
@@ -1214,6 +1254,10 @@
         "label": "汤家凤 · 汤家凤 2000年数学一（11） · 含 e 或绝对值的极限",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-38_0.webp",
+       "data/img/zx_site/limit-38_1.webp"
       ]
      },
      {
@@ -1235,7 +1279,11 @@
       "srcPage": 16,
       "srcOrder": 7,
       "status": "transcribed",
-      "linkedQidDead": "2009数二真题-10"
+      "linkedQidDead": "2009数二真题-10",
+      "ansImg": [
+       "data/img/zx_site/limit-39_0.webp",
+       "data/img/zx_site/limit-39_1.webp"
+      ]
      },
      {
       "no": 40,
@@ -1306,6 +1354,9 @@
         "label": "汤家凤 · 2013数一 #3680",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-41_0.webp"
       ]
      },
      {
@@ -1344,6 +1395,9 @@
         "label": "汤家凤 · 汤家凤 2013年数学三（9） · 利用导数定义求极限",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-42_0.webp"
       ]
      },
      {
@@ -1420,6 +1474,10 @@
         "label": "汤家凤 · 汤家凤 2002年数学三（11） · x to 0",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-44_0.webp",
+       "data/img/zx_site/limit-44_1.webp"
       ]
      },
      {
@@ -1453,6 +1511,9 @@
         "label": "汤家凤 · 2017数二三 #3726",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-45_0.webp"
       ]
      },
      {
@@ -1486,6 +1547,9 @@
         "label": "汤家凤 · 2016数一 #3728",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-46_0.webp"
       ]
      },
      {
@@ -1535,6 +1599,9 @@
         "label": "汤家凤 · 汤家凤 2021年数学一/二（一17、二17） · x to 0",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-47_0.webp"
       ]
      },
      {
@@ -1563,6 +1630,11 @@
         "label": "汤家凤 · 2000数二第14题 · 周期积分与极限 · P2 50:00",
         "status": "confirmed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-48_0.webp",
+       "data/img/zx_site/limit-48_1.webp",
+       "data/img/zx_site/limit-48_2.webp"
       ]
      },
      {
@@ -1634,6 +1706,9 @@
         "label": "汤家凤 · 汤家凤 2014年数学一/二/三（一15、二15、三15） · infty",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-49_0.webp"
       ]
      },
      {
@@ -1663,7 +1738,10 @@
       "status": "transcribed",
       "tips": {
        "gs": "⚠️ 原图 A、B 选项的极限下标可能是 $x\\to0^+$（书上加号较小），此题按 $x\\to0$ 理解需谨慎核对。"
-      }
+      },
+      "ansImg": [
+       "data/img/zx_site/limit-50_0.webp"
+      ]
      },
      {
       "no": 51,
@@ -1749,6 +1827,10 @@
         "label": "没咋了 · 没咋了 2003年数学二 · 可积或可化简",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-53_0.webp",
+       "data/img/zx_site/limit-53_1.webp"
       ]
      },
      {
@@ -1817,6 +1899,9 @@
         "label": "汤家凤 · 1998年数学一 · 数列极限：定积分定义与夹逼（59:40）",
         "status": "confirmed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-55_0.webp"
       ]
      },
      {
@@ -1899,7 +1984,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 3838
+      "siteId": 3838,
+      "ansImg": [
+       "data/img/zx_site/limit-57_0.webp"
+      ]
      },
      {
       "no": 58,
@@ -1961,7 +2049,10 @@
       "status": "transcribed",
       "linkedQid": "2025数二真题-13",
       "linkScan": 0.909,
-      "linkedQidDead": "2002数二真题-4"
+      "linkedQidDead": "2002数二真题-4",
+      "ansImg": [
+       "data/img/zx_site/limit-59_0.webp"
+      ]
      },
      {
       "no": 60,
@@ -2059,6 +2150,10 @@
         "label": "汤家凤 · 汤家凤 2012年数学二（3） · 概念题",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-62_0.webp",
+       "data/img/zx_site/limit-62_1.webp"
       ]
      },
      {
@@ -2107,6 +2202,9 @@
         "label": "汤家凤 · 汤家凤 2014年数学三（1） · 概念题",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-63_0.webp"
       ]
      },
      {
@@ -2196,7 +2294,11 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 3958
+      "siteId": 3958,
+      "ansImg": [
+       "data/img/zx_site/limit-65_0.webp",
+       "data/img/zx_site/limit-65_1.webp"
+      ]
      },
      {
       "no": 66,
@@ -2236,7 +2338,10 @@
         "status": "confirmed"
        }
       ],
-      "siteId": 3959
+      "siteId": 3959,
+      "ansImg": [
+       "data/img/zx_site/limit-66_0.webp"
+      ]
      },
      {
       "no": 67,
@@ -2262,7 +2367,10 @@
       "source": "2017数二",
       "srcPage": 21,
       "srcOrder": 5,
-      "status": "transcribed"
+      "status": "transcribed",
+      "ansImg": [
+       "data/img/zx_site/limit-67_0.webp"
+      ]
      },
      {
       "no": 68,
@@ -2309,6 +2417,9 @@
         "label": "汤家凤 · 汤家凤 2022年数学一/二 · 数列收敛发散问题",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-68_0.webp"
       ]
      },
      {
@@ -2349,7 +2460,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 3964
+      "siteId": 3964,
+      "ansImg": [
+       "data/img/zx_site/limit-69_0.webp"
+      ]
      },
      {
       "no": 70,
@@ -2392,6 +2506,9 @@
         "label": "汤家凤 · 汤家凤 2022年数学三（2） · 数列极限最值",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-70_0.webp"
       ]
      },
      {
@@ -2431,6 +2548,9 @@
         "label": "帕拉迪宇 · 帕拉迪宇 极限大观 · 数列无穷小比阶",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-71_0.webp"
       ]
      },
      {
@@ -2480,6 +2600,10 @@
         "label": "汤家凤 · 汤家凤 1999年数学二 · 证明题",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-73_0.webp",
+       "data/img/zx_site/limit-73_1.webp"
       ]
      },
      {
@@ -2509,6 +2633,12 @@
         "label": "汤家凤 · 2002数一二；4 #3918",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-74_0.webp",
+       "data/img/zx_site/limit-74_1.webp",
+       "data/img/zx_site/limit-74_2.webp",
+       "data/img/zx_site/limit-74_3.webp"
       ]
      },
      {
@@ -2539,7 +2669,11 @@
         "status": "confirmed"
        }
       ],
-      "siteId": 3919
+      "siteId": 3919,
+      "ansImg": [
+       "data/img/zx_site/limit-75_0.webp",
+       "data/img/zx_site/limit-75_1.webp"
+      ]
      },
      {
       "no": 76,
@@ -2625,7 +2759,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 3924
+      "siteId": 3924,
+      "ansImg": [
+       "data/img/zx_site/limit-77_0.webp"
+      ]
      },
      {
       "no": 78,
@@ -2694,6 +2831,10 @@
         "label": "汤家凤 · 汤家凤 2018年数学一/二/三（一19、二21、三19） · 一阶递推数列求极",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-78_0.webp",
+       "data/img/zx_site/limit-78_1.webp"
       ]
      },
      {
@@ -2723,7 +2864,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 3993
+      "siteId": 3993,
+      "ansImg": [
+       "data/img/zx_site/limit-79_0.webp"
+      ]
      },
      {
       "no": 80,
@@ -2756,6 +2900,9 @@
         "label": "汤家凤 · 汤家凤 2001年数学三（12） · 已知极限（存在）确定参数",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-80_0.webp"
       ]
      },
      {
@@ -2800,7 +2947,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 3999
+      "siteId": 3999,
+      "ansImg": [
+       "data/img/zx_site/limit-81_0.webp"
+      ]
      },
      {
       "no": 82,
@@ -2839,6 +2989,10 @@
         "label": "汤家凤 · 汤家凤 2011年数学二（15） · 已知极限（存在）确定参数",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-82_0.webp",
+       "data/img/zx_site/limit-82_1.webp"
       ]
      },
      {
@@ -2883,7 +3037,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 4003
+      "siteId": 4003,
+      "ansImg": [
+       "data/img/zx_site/limit-83_0.webp"
+      ]
      },
      {
       "no": 84,
@@ -2922,7 +3079,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 4004
+      "siteId": 4004,
+      "ansImg": [
+       "data/img/zx_site/limit-84_0.webp"
+      ]
      },
      {
       "no": 85,
@@ -2956,7 +3116,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 4007
+      "siteId": 4007,
+      "ansImg": [
+       "data/img/zx_site/limit-85_0.webp"
+      ]
      },
      {
       "no": 86,
@@ -2984,6 +3147,9 @@
         "label": "帕拉迪宇 · 帕拉迪宇 2024年数学一 · 已知极限（存在）确定参数",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-86_0.webp"
       ]
      },
      {
@@ -3028,7 +3194,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 4033
+      "siteId": 4033,
+      "ansImg": [
+       "data/img/zx_site/limit-87_0.webp"
+      ]
      },
      {
       "no": 88,
@@ -3062,6 +3231,9 @@
         "label": "汤家凤 · 汤家凤 2000年数学二 · 已知一极限，求另一极限",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-88_0.webp"
       ]
      },
      {
@@ -3095,6 +3267,9 @@
         "label": "汤家凤 · 汤家凤 2016年数学三（9） · 已知一极限，求另一极限",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-89_0.webp"
       ]
      },
      {
@@ -3138,6 +3313,9 @@
         "label": "汤家凤 · 汤家凤 2020年数学三（1） · 已知一极限，求另一极限",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-90_0.webp"
       ]
      },
      {
@@ -3181,6 +3359,9 @@
         "label": "汤家凤 · 汤家凤 2022年数学一（1） · 已知极限，推导其他",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-91_0.webp"
       ]
      },
      {
@@ -3262,6 +3443,10 @@
         "label": "汤家凤 · 汤家凤 2024年数学三（1） · 以极限形式给出的函数",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-93_0.webp",
+       "data/img/zx_site/limit-93_1.webp"
       ]
      },
      {
@@ -3400,7 +3585,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 4170
+      "siteId": 4170,
+      "ansImg": [
+       "data/img/zx_site/limit-96_0.webp"
+      ]
      },
      {
       "no": 97,
@@ -3445,7 +3633,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 10520
+      "siteId": 10520,
+      "ansImg": [
+       "data/img/zx_site/limit-97_0.webp"
+      ]
      },
      {
       "no": 98,
@@ -3488,6 +3679,9 @@
         "label": "汤家凤 · 汤家凤 2016年数学二（1） · 三者排序",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-98_0.webp"
       ]
      },
      {
@@ -3547,7 +3741,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 4205
+      "siteId": 4205,
+      "ansImg": [
+       "data/img/zx_site/limit-99_0.webp"
+      ]
      },
      {
       "no": 100,
@@ -3620,6 +3817,9 @@
         "label": "汤家凤 · 汤家凤 2014年数学二（1） · 已知高阶",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-101_0.webp"
       ]
      },
      {
@@ -3653,6 +3853,10 @@
         "label": "汤家凤 · 汤家凤 1996年数学一 · 已知同阶",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-102_0.webp",
+       "data/img/zx_site/limit-102_1.webp"
       ]
      },
      {
@@ -3722,6 +3926,9 @@
         "label": "汤家凤 · 汤家凤 2019年数学一/二/三（一1、二1、三1） · 已知同阶",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-103_0.webp"
       ]
      },
      {
@@ -3750,6 +3957,9 @@
         "label": "汤家凤 · 2024数三 #4231",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-104_0.webp"
       ]
      },
      {
@@ -3804,6 +4014,9 @@
         "label": "汤家凤 · 汤家凤 2013年数学二/三（二15、三15） · 已知等价",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-105_0.webp"
       ]
      },
      {
@@ -3873,6 +4086,9 @@
         "label": "汤家凤 · 汤家凤 2015年数学一/二/三（一15、二15、三15） · 已知等价",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-106_0.webp"
       ]
      },
      {
@@ -3912,7 +4128,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 4186
+      "siteId": 4186,
+      "ansImg": [
+       "data/img/zx_site/limit-107_0.webp"
+      ]
      },
      {
       "no": 108,
@@ -3940,6 +4159,9 @@
         "label": "汤家凤 · 2023数一二 #4180",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-108_0.webp"
       ]
      },
      {
@@ -4023,7 +4245,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 4273
+      "siteId": 4273,
+      "ansImg": [
+       "data/img/zx_site/limit-110_0.webp"
+      ]
      },
      {
       "no": 111,
@@ -6280,6 +6505,9 @@
         "label": "汤家凤 · 汤家凤 2025年数学二/三（二18、三18） · 求一阶导",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-123_0.webp"
       ]
      },
      {
@@ -6543,6 +6771,11 @@
         "label": "汤家凤 · 汤家凤 2025年数学二 · 极限与导数互推",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-130_0.webp",
+       "data/img/zx_site/limit-130_1.webp",
+       "data/img/zx_site/limit-130_2.webp"
       ]
      },
      {
@@ -8850,7 +9083,10 @@
         "status": "unreviewed"
        }
       ],
-      "siteId": 4279
+      "siteId": 4279,
+      "ansImg": [
+       "data/img/zx_site/limit-192_0.webp"
+      ]
      },
      {
       "no": 193,
@@ -8970,6 +9206,10 @@
         "label": "汤家凤 · 汤家凤 1989年数学一/二 · 渐近线",
         "status": "unreviewed"
        }
+      ],
+      "ansImg": [
+       "data/img/zx_site/limit-196_0.webp",
+       "data/img/zx_site/limit-196_1.webp"
       ]
      },
      {

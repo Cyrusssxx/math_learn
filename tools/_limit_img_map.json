@@ -1,0 +1,2391 @@
+[
+ {
+  "coreNo": 7,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "1 当 $x\\to0$ 时，$e^x=1+x+\\frac{x^2}{2}+o(x^2)$，$\\sin x=x+o(x^2)$，所以分子 $e^x-\\sin x-1=\\frac{x^",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 8,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$-\\frac{1}{2}$ 分母满足 $$ x\\ln(1+x)-x^2\\sim-\\frac12x^3. $$ 分子有理化后为 $$ \\frac{\\tan x-\\sin x}{\\s",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 10,
+  "siteId": 10787,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2008",
+  "siteSrc": "2008年·数一二（一15、二15）；0.66k·26版·数一二三",
+  "ansCore": "方法一：$\\displaystyle\\lim_{x\\to 0}\\frac{\\sin x-\\sin(\\sin x)}{x^4}\\sin x=\\lim_{x\\to 0}\\frac{\\s",
+  "ansSite": "$\\dfrac16$",
+  "refs": [
+   "81e70b26eb1c24fc655131397586edd8bdcfdbc31f6796bb33bb6748c35851da"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-10_0.webp"
+  ],
+  "sizes": [
+   9666
+  ]
+ },
+ {
+  "coreNo": 11,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$-\\frac16$ $$ \\begin{aligned} I&=\\lim_{x\\to0}\\frac{\\ln\\sin x-\\ln x}{x^{2}}\\\\ &=\\lim_{x\\to0",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 12,
+  "siteId": 3504,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2011",
+  "siteSrc": "2011年·数三·第15题",
+  "ansCore": "$-\\frac12$ 方法一： $$ \\begin{aligned}\\lim_{x\\to0}\\frac{\\sqrt{1+2\\sin x}-x-1}{x^{2}}&=\\lim_{x\\",
+  "ansSite": "$-\\frac12$",
+  "refs": [
+   "9ab11a7d46c84882a7df12bb6ed493e5dd8b6ddbc8950210bc4498aa8c787268",
+   "4260eaf335a74d6ef862d0a1c5b780d6d0ae5450870ec39bf57fa6231efc2d51"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-12_0.webp",
+   "data/img/zx_site/limit-12_1.webp"
+  ],
+  "sizes": [
+   61006,
+   85376
+  ]
+ },
+ {
+  "coreNo": 13,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$\\frac{3e}{2}$ 当 $x\\to0$ 时， $$ \\cos x=1-\\frac{x^2}{2}+o(x^2). $$ 因此 $$ e^{\\cos x}=e^{1-\\fr",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 14,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$\\frac{1}{12}$ 方法一（泰勒展开）： $$ \\begin{aligned} & e^{x^{2}}-e^{2-2\\cos x}=e^{2-2\\cos x}(e^{x^",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 15,
+  "siteId": 3509,
+  "match": "fuzzy",
+  "ratio": 0.973,
+  "sitePath": "历年真题 / 数二 / 2014",
+  "siteSrc": "2014年·数二·第5题",
+  "ansCore": "(D) 由 $f(x)=xf'(\\xi)$： $$\\arctan x=x\\cdot\\frac{1}{1+\\xi^2}\\ \\Rightarrow\\ \\xi^2=\\frac{x}{\\a",
+  "ansSite": "D",
+  "refs": [
+   "d017e0a851cc2d80acb2135de7212f758213d5362b5e94eca7b1600736d39336"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-15_0.webp"
+  ],
+  "sizes": [
+   122816
+  ]
+ },
+ {
+  "coreNo": 16,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$-\\frac12$ 方法一（洛必达法则）： $$ I=\\lim_{x\\to0}\\frac{\\frac{-\\sin x}{\\cos x}}{2x}=-\\frac{1}{2}\\lim",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 17,
+  "siteId": 3513,
+  "match": "fuzzy",
+  "ratio": 0.9412,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 函数极限 / $\\frac{0}{0}$ 型",
+  "siteSrc": "2025年·数一",
+  "ansCore": "$-1$ 当 $x\\to0^{+}$ 时，$x^{x}=e^{x\\ln x}$，且 $x\\ln x \\to 0$，故 $e^{x\\ln x}-1 \\sim x\\ln x$。又 $\\",
+  "ansSite": "$-1$",
+  "refs": [
+   "4e668c05f1a33243b7d2367a3ab517fbfbcad68f90c212de7a67064f2be74c05"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-17_0.webp"
+  ],
+  "sizes": [
+   21254
+  ]
+ },
+ {
+  "coreNo": 18,
+  "siteId": 3543,
+  "match": "fuzzy",
+  "ratio": 0.9524,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 函数极限 / $\\frac{\\infty}{\\infty}$ 型",
+  "siteSrc": "1991年·数二",
+  "ansCore": "$-1$ 当 $x\\to0^+$ 时，$e^{1/x}\\to+\\infty$。原式分子分母同除以 $e^{1/x}$，得 $$ \\lim_{x\\to0^+}\\frac{e^{-1/",
+  "ansSite": "$-1$",
+  "refs": [
+   "8e27f8e94245db23c0825e442f144e52d0e61251cc7e7aceba45b5b9347d4176"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-18_0.webp"
+  ],
+  "sizes": [
+   476
+  ]
+ },
+ {
+  "coreNo": 19,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "C 当 $x\\to-\\infty$ 时，$\\sqrt{4x^2+x-1}=-2x-\\frac14+o(1)$，分子为 $-x+\\frac12+o(1)$；$\\sqrt{x^2+\\s",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 20,
+  "siteId": 3546,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2007",
+  "siteSrc": "2007年·数三·第11题",
+  "ansCore": "0 解 因为 $ \\lim_{x\\to+\\infty}\\frac{x^{3}+x^{2}+1}{e^{x}+x^{3}}=\\lim_{x\\to+\\infty}\\frac{3x^{2",
+  "ansSite": "0",
+  "refs": [
+   "1cb23c251c5370a7ea5a0ee96bb3a9b9db175c3c8b66de5eff0493f49691b1a0"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-20_0.webp"
+  ],
+  "sizes": [
+   3824
+  ]
+ },
+ {
+  "coreNo": 21,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$2$ 第一步：利用四则运算化简极限，$\\lim_{x\\to\\infty}x\\left[\\sin\\ln\\left(1+\\frac{3}{x}\\right)-\\sin\\ln\\left",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 22,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$1$ 由拉格朗日中值定理，存在 $\\xi\\in(x,x+1)$ 使 $$\\arctan(x+1)-\\arctan x=\\frac{1}{1+\\xi^2},$$ 且当 $x\\to+",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 23,
+  "siteId": 3571,
+  "match": "fuzzy",
+  "ratio": 0.9474,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 函数极限 / $0 \\times \\infty$ 型",
+  "siteSrc": "2023年·数三",
+  "ansCore": "$\\frac{2}{3}$ 令 $t=\\frac1x$，则 $x\\to\\infty$ 时 $t\\to0$，原式化为 $$ L=\\lim_{t\\to0}\\frac{1}{t^{2}}",
+  "ansSite": "$\\frac{2}{3}$",
+  "refs": [
+   "07a5be257d878e30877ebb0fcca48f2ddd9736b2cc9404400c257d9e86cd51a6",
+   "130912691a71aa5e9ac6976b8af3f405a4987e5b103e6e7772fc0053ed0affe5",
+   "24eb3367d687b3fb204144bd76d4c2245b77e4be8648bd1b6a12d2b4a9d45f09"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-23_0.webp",
+   "data/img/zx_site/limit-23_1.webp",
+   "data/img/zx_site/limit-23_2.webp"
+  ],
+  "sizes": [
+   91272,
+   52542,
+   57138
+  ]
+ },
+ {
+  "coreNo": 24,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$1$ 先通分： $$ \\frac1x\\left(\\frac{\\sqrt{1+x^2}}{\\sin x}-\\frac{\\cos x}{\\sin x}\\right)=\\frac{\\s",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 25,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$2$ 对根式作有理化（分子分母同乘共轭因子）： $$ \\sqrt{n+3\\sqrt n}-\\sqrt{n-\\sqrt n} =\\frac{(n+3\\sqrt n)-(n-\\sqr",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 26,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$-1$ $$ \\begin{aligned}I&=\\lim_{x\\to0}\\frac{\\ln(1+x)-(e^{x}-1)}{(e^{x}-1)\\ln(1+x)}\\\\&=\\lim",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 27,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$1$ 由 $ a^{x}=e^{x\\ln a} $ 可知 $ \\left(\\frac{1}{\\sqrt{x}}\\right)^{\\tan x}=e^{\\tan x\\ln\\frac",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 28,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$\\frac{1}{e}$ 设原极限为 $L$。取对数得 $$ \\ln L=\\lim_{x\\to+\\infty}\\frac{\\ln(x^{1/x}-1)}{\\ln x}. $$ 因",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 29,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$e^{\\frac{n+1}{2}}$ 这是 $1^{\\infty}$ 型未定式。取对数，记所求极限为 $L$，则 $$ \\ln L=\\lim_{x\\to0}\\frac{1}{x}",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 30,
+  "siteId": 3630,
+  "match": "fuzzy",
+  "ratio": 0.9,
+  "sitePath": "历年真题 / 数三 / 2002",
+  "siteSrc": "2002年·数三·第1题；0.88k·第一章·综合·填空第6题",
+  "ansCore": "$\\dfrac{1}{1-2a}$ 先化简幂指部分： $$\\ln\\left[\\frac{n(1-2a)+1}{n(1-2a)}\\right]^{n}=n\\ln\\left[1+\\fr",
+  "ansSite": "$$ \\frac1{1-2a}. $$",
+  "refs": [
+   "5b2397afe71b97da94a9fc3bcf5b4c547df1a39595b259a62e6054f9d87fdb07"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-30_0.webp"
+  ],
+  "sizes": [
+   100966
+  ]
+ },
+ {
+  "coreNo": 31,
+  "siteId": 3632,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2010",
+  "siteSrc": "2010年·数一·第1题",
+  "ansCore": "C $$ \\begin{array}{c} I=e^{\\lim\\limits_{x\\to\\infty}x\\cdot\\frac{x^{2}-(x-a)(x+b)}{(x-a)(x+b",
+  "ansSite": "C",
+  "refs": [
+   "ce4839a890ca3c68deaf5f5cd74bb2b2b02468af4a98e94d22099d97ddb22467"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-31_0.webp"
+  ],
+  "sizes": [
+   27142
+  ]
+ },
+ {
+  "coreNo": 32,
+  "siteId": 3633,
+  "match": "fuzzy",
+  "ratio": 0.96,
+  "sitePath": "历年真题 / 数一 / 2011",
+  "siteSrc": "2011年·数一·第15题",
+  "ansCore": "$e^{-\\frac12}$ $$ \\begin{aligned}I&=e^{\\lim\\limits_{x\\rightarrow0}\\frac{1}{e^{x}-1}\\cdot\\f",
+  "ansSite": "$e^{-\\frac12}$",
+  "refs": [
+   "198ea1d4b53d799b994e0aaac57954c3c50cee2925b39065a4584cb21fc3e407"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-32_0.webp"
+  ],
+  "sizes": [
+   13580
+  ]
+ },
+ {
+  "coreNo": 33,
+  "siteId": 3635,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2012",
+  "siteSrc": "2012年·数三·第9题",
+  "ansCore": "$e^{-\\sqrt2}$ $$ \\begin{aligned}I&=e^{\\lim\\limits_{x\\rightarrow\\frac{\\pi}{4}}\\frac{1}{\\cos",
+  "ansSite": "$e^{-\\sqrt2}$",
+  "refs": [
+   "94ce6f4551efd9b53dc41329e62c59617cb06423151907fb2bd827f413274284"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-33_0.webp"
+  ],
+  "sizes": [
+   25226
+  ]
+ },
+ {
+  "coreNo": 34,
+  "siteId": 3636,
+  "match": "fuzzy",
+  "ratio": 0.963,
+  "sitePath": "历年真题 / 数二 / 2016",
+  "siteSrc": "2016年·数二三（二15、三15）",
+  "ansCore": "$e^{\\frac13}$ 记 $I=\\lim\\limits_{x\\to0}(\\cos2x+2x\\sin x)^{\\frac{1}{x^4}}$，则 $$\\ln I=\\lim_{x",
+  "ansSite": "$e^{\\frac13}$",
+  "refs": [
+   "d437a78faeffde952e17b3477d05ced2518d4d4c267731d10598920e80ac0118",
+   "d3c2c6caae5846be661fda95b94a82f52ac3c2cf9460ac6a924800a5774f1ec0"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-34_0.webp",
+   "data/img/zx_site/limit-34_1.webp"
+  ],
+  "sizes": [
+   9984,
+   70568
+  ]
+ },
+ {
+  "coreNo": 35,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$4e^2$ $$ \\begin{aligned} I&=e^{\\lim\\limits_{x\\to0}\\frac{2}{x}(x+2^{x}-1)}\\\\&=e^{2\\lim\\lim",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 36,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$e^{-1}$ $$ \\begin{aligned}&\\lim_{n\\rightarrow\\infty}\\left(\\frac{1}{1\\cdot2}+\\frac{1}{2\\cd",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 37,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$\\sqrt e$ 取对数： $$\\cot x\\cdot\\ln\\frac{1+e^x}{2}.$$ 当 $x\\to0$ 时，$\\ln\\frac{1+e^x}{2}=\\frac x2",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 38,
+  "siteId": 3662,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2000",
+  "siteSrc": "2000年·数一·第11题",
+  "ansCore": "$1$ 第一步：求右极限 $ \\lim_{x\\to0^{+}}\\left(\\frac{2+\\mathrm{e}^{\\frac{1}{x}}}{1+\\mathrm{e}^{\\frac",
+  "ansSite": "$$ 1. $$",
+  "refs": [
+   "ef7532c76a88b01269336dcaa9d35e563b47644b9fc166ff97fd4bedffc8cf23",
+   "a555bb580e5ce5b8065f48d306534921e5831bcd50d27f8c5e915a34295cf136"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-38_0.webp",
+   "data/img/zx_site/limit-38_1.webp"
+  ],
+  "sizes": [
+   153844,
+   111266
+  ]
+ },
+ {
+  "coreNo": 39,
+  "siteId": 3674,
+  "match": "fuzzy",
+  "ratio": 0.9091,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 函数极限 / 利用导数定义求极限",
+  "siteSrc": "1994年·数三",
+  "ansCore": "1 先求 $ \\lim_{x\\to0}\\frac{f(x_0-2x)-f(x_0-x)}{x} = \\lim_{x\\to0}\\frac{f(x_0-2x)-f(x_0)}{x} +",
+  "ansSite": "1",
+  "refs": [
+   "8d2e8db2ad38236aa7845c9af336832ce7cab6aa661aaa60760b8a269c66d7a7",
+   "9a9e6c358338100790eb32dd59886163cae25a47796a948f1f298ea009393ac7"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-39_0.webp",
+   "data/img/zx_site/limit-39_1.webp"
+  ],
+  "sizes": [
+   113192,
+   25972
+  ]
+ },
+ {
+  "coreNo": 40,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "(B). 将分子拆成两个导数定义式： $$\\frac{x^2 f(x)-2f(x^3)}{x^3}=\\frac{f(x)}{x}-2\\cdot\\frac{f(x^3)}{x^3},",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 41,
+  "siteId": 3680,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 函数极限 / 利用导数定义求极限",
+  "siteSrc": "2013年·数一",
+  "ansCore": "1 将 $ x = 0 $ 代入原方程得 $ f(0) = 1 $。对方程 $ y - x = e^{x(1 - y)} $ 两端关于 $ x $ 求导，得 $ y' - 1 = ",
+  "ansSite": "1",
+  "refs": [
+   "e5742f7eee1eb8efa79b20a55415c5fb577a5e9ef91aa557147493e8153824b8"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-41_0.webp"
+  ],
+  "sizes": [
+   57538
+  ]
+ },
+ {
+  "coreNo": 42,
+  "siteId": 3684,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2013",
+  "siteSrc": "2013年·数三·第9题",
+  "ansCore": "-2 由已知条件知 $ f(1)=0 $ 且 $ f'(1)=\\frac{\\mathrm{d}(x^{2}-x)}{\\mathrm{d}x}\\big|_{x=1}=1 $。 因此，",
+  "ansSite": "-2",
+  "refs": [
+   "ba496f19405f21477209134852576afe4775f5d0bf719bb9e0d939cd84a32656"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-42_0.webp"
+  ],
+  "sizes": [
+   121280
+  ]
+ },
+ {
+  "coreNo": 44,
+  "siteId": 3716,
+  "match": "fuzzy",
+  "ratio": 0.9231,
+  "sitePath": "历年真题 / 数三 / 2002",
+  "siteSrc": "2002年·数三·第11题；0.88k·第三章·基础·填空第9题",
+  "ansCore": "$\\dfrac{\\pi}{6}$ 第一步 分母用等价无穷小：$x\\to0$ 时 $1-\\cos x\\sim\\dfrac12x^2$，故 $$\\lim_{x\\to0}\\frac{\\d",
+  "ansSite": "$$ \\frac{\\pi}{6}. $$",
+  "refs": [
+   "24d6303f3fd49ce01f58dc3410d283b678251c409acba8a80eaf8785eae63e98",
+   "dc6e4bfbd71e5e130125bffcec1df6278e54107dbba17959306199383515d8db"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-44_0.webp",
+   "data/img/zx_site/limit-44_1.webp"
+  ],
+  "sizes": [
+   195820,
+   26296
+  ]
+ },
+ {
+  "coreNo": 45,
+  "siteId": 3726,
+  "match": "fuzzy",
+  "ratio": 0.9697,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 函数极限 / 含变限积分的极限 / $x \\to 0$",
+  "siteSrc": "2017年·数二三",
+  "ansCore": "$\\frac23$ 由 $ \\int_{0}^{x}\\sqrt{x-t}\\cdot e^{t}dt \\overset{x-t=u}{=}-\\int_{x}^{0}\\sqrt{u}\\",
+  "ansSite": "$\\dfrac23$",
+  "refs": [
+   "1b983769bcc1a8c178ca6968fcac2ead81108034937da0b60747b577cf82025c"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-45_0.webp"
+  ],
+  "sizes": [
+   63042
+  ]
+ },
+ {
+  "coreNo": 46,
+  "siteId": 3728,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2016",
+  "siteSrc": "2016年·数一",
+  "ansCore": "$\\frac12$ 当 $t\\to0$ 时，$\\ln(1+t\\sin t)\\sim t\\sin t\\sim t^2$，故被积函数 $t\\ln(1+t\\sin t)\\sim t^3$",
+  "ansSite": "$\\frac12$",
+  "refs": [
+   "ba4bb2a4e6a72aa2175a2cc375eac7f9a0ccc7321cf0cb6d5525ca33dbfdfad1"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-46_0.webp"
+  ],
+  "sizes": [
+   17290
+  ]
+ },
+ {
+  "coreNo": 47,
+  "siteId": 8331,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数二 / 2021",
+  "siteSrc": "2021年·数一二（一17、二17）",
+  "ansCore": "$\\dfrac12$ 由洛必达法则， $$\\lim_{x\\to0}\\frac{\\int_0^xe^{t^2}dt}{e^x-1}=\\lim_{x\\to0}\\frac{e^{x^2}",
+  "ansSite": "$\\dfrac12$",
+  "refs": [
+   "988815cc7fde34970566c125b7034434aa6750808e0957255105352fd042245a"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-47_0.webp"
+  ],
+  "sizes": [
+   45868
+  ]
+ },
+ {
+  "coreNo": 48,
+  "siteId": 3752,
+  "match": "fuzzy",
+  "ratio": 0.9535,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 函数极限 / 含变限积分的极限 / $x \\to \\infty$ / 被积函数为周期函数",
+  "siteSrc": "2000年·数二",
+  "ansCore": "(1) $|\\cos t|$ 的周期为 $\\pi$，且 $\\displaystyle\\int_{0}^{\\pi}|\\cos t|\\,\\mathrm{d}t=2$。 当 $n\\pi\\",
+  "ansSite": "$\\frac{2}{\\pi}$",
+  "refs": [
+   "ecaf61b7f07207acbc27b60549a8fa06a11c4bbdb22302b926c14d95aace38a8",
+   "95ba38f42b77d70618797edbacc0fbcc69b0a103a00a3472a68f697348aebffc",
+   "a1460a538c77580ea015603b4a89f9f8e59a89230e9f46b3cc24ffe1d9992092"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-48_0.webp",
+   "data/img/zx_site/limit-48_1.webp",
+   "data/img/zx_site/limit-48_2.webp"
+  ],
+  "sizes": [
+   153326,
+   132914,
+   34810
+  ]
+ },
+ {
+  "coreNo": 49,
+  "siteId": 3756,
+  "match": "fuzzy",
+  "ratio": 0.9756,
+  "sitePath": "历年真题 / 数一 / 2014",
+  "siteSrc": "2014年·数一二三（一15、二15、三15）",
+  "ansCore": "$\\frac12$ 当 $t\\to+\\infty$ 时， $$ t^2\\left(\\mathrm{e}^{1/t}-1\\right)-t=t^2\\left(\\frac{1}{t}+",
+  "ansSite": "$\\dfrac12$",
+  "refs": [
+   "ef8664f941f84c9e3b3a78e79b2e115b6bd3e38a4d8c714f298746105a51f083"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-49_0.webp"
+  ],
+  "sizes": [
+   55478
+  ]
+ },
+ {
+  "coreNo": 50,
+  "siteId": 3781,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 函数极限 / 其他",
+  "siteSrc": "1991年·数三",
+  "ansCore": "A A 中令 $t=1/x$，则 $x\\to0^+$ 时 $t\\to+\\infty$，$(1+1/x)^x=(1+t)^{1/t}\\to1$，故 A 正确。B 与 A 左端相同但结",
+  "ansSite": "A",
+  "refs": [
+   "c2dce6779b01dff13701d793334087f7af628a2cde3904ae3fe23064ee8d8add"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-50_0.webp"
+  ],
+  "sizes": [
+   28816
+  ]
+ },
+ {
+  "coreNo": 51,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "D 由夹逼准则，若 $ \\lim_{x\\to\\infty}\\varphi(x) = \\lim_{x\\to\\infty}g(x) = A $，则 $ \\lim_{x\\to\\infty",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 52,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "1 当 n 为偶数时，$ (-1)^n = 1 $，$ \\lim_{n\\to\\infty} \\left(\\frac{n+1}{n}\\right)^{1} = \\lim_{n\\to\\",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 53,
+  "siteId": 3811,
+  "match": "fuzzy",
+  "ratio": 0.9545,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 数列极限 / 含 $n$ 的积分数列极限 / 可积或可化简",
+  "siteSrc": "2003年·数二；0.88k·综合·填空第5题",
+  "ansCore": "$\\left(1+e^{-1}\\right)^{3/2}-1$ 由 $$ a_n=\\frac32\\int_0^{\\frac n{n+1}}x^{n-1}\\sqrt{1+x^n}\\,",
+  "ansSite": "$\\left(1+e^{-1}\\right)^{3/2}-1$",
+  "refs": [
+   "110059c7bf5af66a7d4cca37f7e98f6c73e857bc8b8843cb400d2e28cc19a31e",
+   "36f1bd75fdc29b0555fccd5142345a999e99d108c84fab758b3647970d5bb25b"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-53_0.webp",
+   "data/img/zx_site/limit-53_1.webp"
+  ],
+  "sizes": [
+   93282,
+   48068
+  ]
+ },
+ {
+  "coreNo": 54,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$0$ 记 $I_n=\\displaystyle\\int_0^1 \\mathrm e^{-x}\\sin nx\\,\\mathrm dx$。先求不定积分（待定系数）： $$ \\int ",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 55,
+  "siteId": 3871,
+  "match": "fuzzy",
+  "ratio": 0.9091,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 数列极限 / $n$ 项数列极限 / $n$ 项和 / 定积分定义 ＋ 夹逼",
+  "siteSrc": "1998年·数一",
+  "ansCore": "$\\frac{2}{\\pi}$ 设 $S_n=\\sum_{k=1}^{n}\\frac{\\sin\\frac{k\\pi}{n}}{n+\\frac1k}$。 由于 $0\\leq\\sin\\",
+  "ansSite": "$\\frac{2}{\\pi}$",
+  "refs": [
+   "d4eba42918a6d52da6c1eb0e4d6912549d973a24bf84c65925c8eb1458935c90"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-55_0.webp"
+  ],
+  "sizes": [
+   40040
+  ]
+ },
+ {
+  "coreNo": 56,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$\\dfrac\\pi4$ $$n\\sum_{i=1}^n\\frac1{i^2+n^2}=\\frac1n\\sum_{i=1}^n\\frac1{1+\\left(\\frac in\\rig",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 57,
+  "siteId": 3838,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2017",
+  "siteSrc": "2017年·数一二三（一16、二17、三17）",
+  "ansCore": "$\\dfrac{1}{4}$ 原式 $= \\lim_{n \\to \\infty} \\frac{1}{n} \\sum_{k=1}^{n} \\frac{k}{n} \\ln \\left(",
+  "ansSite": "$\\dfrac14$。",
+  "refs": [
+   "447dc5285c5580a14e5ed0b221a3d54d3ca7ed1161a810b18ff5eee415c7cdf7"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-57_0.webp"
+  ],
+  "sizes": [
+   44560
+  ]
+ },
+ {
+  "coreNo": 58,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "(B) 将 $[0,1]$ 分成 $n$ 等份，第 $k$ 个小区间 $\\left[\\dfrac{k-1}{n},\\dfrac{k}{n}\\right]$ 的中点恰为 $\\dfra",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 59,
+  "siteId": 3854,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数二 / 2025",
+  "siteSrc": "2025年·数二·第13题",
+  "ansCore": "$-\\frac14$ $\\lim\\limits_{n\\to\\infty}\\frac1{n^2}\\sum_{k=1}^{n-1}k\\ln\\frac{k}{n}=\\lim\\limits",
+  "ansSite": "$-\\dfrac{1}{4}$",
+  "refs": [
+   "ca039e579f9068a46880a8ec38bf898120cc74d685bc0c9509901d0a500bdd5f"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-59_0.webp"
+  ],
+  "sizes": [
+   52010
+  ]
+ },
+ {
+  "coreNo": 62,
+  "siteId": 3952,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数二 / 2012",
+  "siteSrc": "2012年·数二·第3题",
+  "ansCore": "(B) 因 $a_n>0$，$\\{S_n\\}$ 单调递增。若 $\\{S_n\\}$ 有界，则由单调有界定理 $\\{S_n\\}$ 收敛，故 $a_n=S_n-S_{n-1}\\to0$，",
+  "ansSite": "B",
+  "refs": [
+   "8dc0e3f42cfc6e9eddc6aeb9e035e440ea2dea3ec1eb47ccf060cd026d183c4c",
+   "e6e636bfe7cd8545ae0ad64a5141a137ab7803ff9a2c74bdc3eb343175acd751"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-62_0.webp",
+   "data/img/zx_site/limit-62_1.webp"
+  ],
+  "sizes": [
+   90366,
+   174540
+  ]
+ },
+ {
+  "coreNo": 63,
+  "siteId": 3953,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2014",
+  "siteSrc": "2014年·数三·第1题",
+  "ansCore": "A 由 $\\lim_{n\\to\\infty}a_n = a \\neq 0$，根据极限定义，取 $\\varepsilon = \\frac{|a|}{2} > 0$，则存在正整数 N，",
+  "ansSite": "A",
+  "refs": [
+   "52ac0113c28122b1d6f9507420224cdab3e1b3f9ed97941b7c9909c52e78e062"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-63_0.webp"
+  ],
+  "sizes": [
+   58712
+  ]
+ },
+ {
+  "coreNo": 64,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "D 若数列 $\\{x_n\\}$ 收敛于 $a$，则其任意子列（包括 $\\{x_{2n}\\}$、$\\{x_{2n+1}\\}$、$\\{x_{3n}\\}$、$\\{x_{3n+1}\\}$）",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 65,
+  "siteId": 3958,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2007",
+  "siteSrc": "2007年·数一二（一5、二6）",
+  "ansCore": "选 D。 解析： $u_n=f(n)$，由拉格朗日中值定理理，有 $$u_{n+1}-u_n = f(n+1)-f(n) = f'(\\xi_n)(n+1-n)=f'(\\xi_n),",
+  "ansSite": "D",
+  "refs": [
+   "74c3ce5608b9a378a5584dfd88d17ca844a5c8c90ba3864b7be6de78f77c9571",
+   "e03891d59061b77f2e1c622131e42cc77d81eb56b84c16a84cd76c493cd46ccf"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-65_0.webp",
+   "data/img/zx_site/limit-65_1.webp"
+  ],
+  "sizes": [
+   124766,
+   27228
+  ]
+ },
+ {
+  "coreNo": 66,
+  "siteId": 3959,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2008",
+  "siteSrc": "2008年·数一二（一4、二5）",
+  "ansCore": "B 因 $f(x)$ 在 $(-\\infty, +\\infty)$ 内单调有界，即随着 $x$ 的单调增加或单调减小时，$f(x)$ 单调有界，故当 $\\{x_n\\}$ 单调时，$",
+  "ansSite": "B",
+  "refs": [
+   "1250a49cbf2dfac671b75ff16ca4f70fbac094349356c2c4e309c05a32103f75"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-66_0.webp"
+  ],
+  "sizes": [
+   172358
+  ]
+ },
+ {
+  "coreNo": 67,
+  "siteId": 3960,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数二 / 2017",
+  "siteSrc": "2017年·数二·第3题",
+  "ansCore": "(D) 设 $\\lim\\limits_{n\\to\\infty}x_n=a$。 (A) 取 $x_n=2\\pi$，则 $\\lim\\sin x_n=0$，但 $a=2\\pi\\ne0$，",
+  "ansSite": "D",
+  "refs": [
+   "86ee817158997ab028123517488306de6e680136cd561ba7d74d5aff6aa368be"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-67_0.webp"
+  ],
+  "sizes": [
+   572956
+  ]
+ },
+ {
+  "coreNo": 68,
+  "siteId": 3962,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2022",
+  "siteSrc": "2022年·数一·第3题；2022年·数二",
+  "ansCore": "D 令 $X_n = \\begin{cases} -\\frac{\\pi}{2}, & n \\text{\\text{为奇数}} \\\\ \\frac{\\pi}{2}, & n \\text",
+  "ansSite": "D",
+  "refs": [
+   "655e0da5f6ab070d57d03924d003171ee3b776c3ad0d266c1bfc64135200f7c4"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-68_0.webp"
+  ],
+  "sizes": [
+   45732
+  ]
+ },
+ {
+  "coreNo": 69,
+  "siteId": 3964,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数二 / 2024",
+  "siteSrc": "2024年·数二·第4题",
+  "ansCore": "(D) $e^{a_n}-\\frac1{e^{a_n}}=2\\sinh a_n$，而 $x\\mapsto\\sinh x$ 在 $\\mathbb R$ 上严格单调、单射。若 $\\{a",
+  "ansSite": "D",
+  "refs": [
+   "570234f5bc94298831dadaa5c937eadf39f8b7e006ce2a1b24d8a9d4bea5e28a"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-69_0.webp"
+  ],
+  "sizes": [
+   43956
+  ]
+ },
+ {
+  "coreNo": 70,
+  "siteId": 3983,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2022",
+  "siteSrc": "2022年·数三·第2题",
+  "ansCore": "A 记 $a_n=n^{1/n}-\\frac{(-1)^{n}}{n}$，即 $$ a_n=\\begin{cases}n^{1/n}+\\dfrac1n,& n\\ \\text{为奇数",
+  "ansSite": "A",
+  "refs": [
+   "2bdeda2b6d1743b8a73f9d8b0999424e621003f8b6313c8f59ab766e091e24a7"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-70_0.webp"
+  ],
+  "sizes": [
+   46608
+  ]
+ },
+ {
+  "coreNo": 71,
+  "siteId": 3986,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数二 / 2023",
+  "siteSrc": "2023年·数二·第3题；1k·26版·第二章·强化·第6题",
+  "ansCore": "(B) $x_{n+1}=\\sin x_n<x_n$ 单调递减趋于 $0$，由 $A=\\sin A$ 得 $\\lim x_n=0$；又 $x_{n+1}=\\sin x_n\\sim ",
+  "ansSite": "B",
+  "refs": [
+   "0fa62a58bb1f6724b76b1e6b25a7bcffa02d12a19a248e9fd2f94bf01abd28b2"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-71_0.webp"
+  ],
+  "sizes": [
+   79008
+  ]
+ },
+ {
+  "coreNo": 72,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$3$ 先证单调有界：由 $x_1 = 10 > 3$，归纳得 $x_n > 3$；又 $x_{n+1} < x_n$，故单调递减且有下界，收敛。 设极限为 $a$，则 $a = ",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 73,
+  "siteId": 3988,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 数列极限 / 证明题",
+  "siteSrc": "1999年·数二；0.88k·第三章·综合·解答第54题",
+  "ansCore": "$$ a_{n}=\\sum_{k=1}^{n}f(k)-\\sum_{k=1}^{n-1}\\int_{k}^{k+1}f(x)\\mathrm{d}x=\\sum_{k=1}^{n}\\l",
+  "ansSite": "见解析",
+  "refs": [
+   "1ffa2e9b16914acb1c2bf61086c226a28f45b506f2d84b5ba4bb1cf9773b7ef4",
+   "9f6960546064d192686e1c5bc0db731fa363d488ea4865ca10557f24774398ec"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-73_0.webp",
+   "data/img/zx_site/limit-73_1.webp"
+  ],
+  "sizes": [
+   77494,
+   50880
+  ]
+ },
+ {
+  "coreNo": 74,
+  "siteId": 3918,
+  "match": "fuzzy",
+  "ratio": 0.9412,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 数列极限 / 递推数列 / 一阶递推数列求极限（单调有界证明）",
+  "siteSrc": "2002年·数一二；4",
+  "ansCore": "先证有界性：由 $0<x_1<3$，假设 $0<x_n<3$，则 $$0<x_{n+1}=\\sqrt{x_n(3-x_n)}\\leqslant\\frac{x_n+(3-x_n)}{",
+  "ansSite": "$\\displaystyle\\lim_{n\\to\\infty}x_n=\\dfrac32$",
+  "refs": [
+   "23ac9f02dbcf270552c2cd081f5f7e7203e9c47a69eb9ad90aea387f066f309b",
+   "babf41450cd7fd8103919a6ce0800ac48da1865ad3c1b307d04130b19704e8ec",
+   "273b127d7e7189b126222fdd510bc643192df6491a7378a3200b130d46ce9935",
+   "e2515c1a0b792d1a6772ecacd4a93a1da66ad329f1fee506f4b9aba8e2b84117"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-74_0.webp",
+   "data/img/zx_site/limit-74_1.webp",
+   "data/img/zx_site/limit-74_2.webp",
+   "data/img/zx_site/limit-74_3.webp"
+  ],
+  "sizes": [
+   102090,
+   130686,
+   123562,
+   64798
+  ]
+ },
+ {
+  "coreNo": 75,
+  "siteId": 3919,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 极限计算 / 数列极限 / 递推数列 / 一阶递推数列求极限（单调有界证明）",
+  "siteSrc": "2006年·数一二；0.88k·综合·填空第14题",
+  "ansCore": "(I) $0$；(II) $e^{-\\frac{1}{6}}$ (I) $0 < x_{n+1} = \\sin x_n < x_n$，故单调递减有下界，收敛。极限 $a = \\si",
+  "ansSite": "(I) $0$；(II) $e^{-\\frac{1}{6}}$",
+  "refs": [
+   "17a66500e9cc05485ca58a3c43eb45828a74cf1fe19e79dd7fa136316c8b8e4b",
+   "0e5239e9797627e856a6c5d04daf0fd0b9765d0e22d1430020d612de88e41bd4"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-75_0.webp",
+   "data/img/zx_site/limit-75_1.webp"
+  ],
+  "sizes": [
+   104488,
+   6246
+  ]
+ },
+ {
+  "coreNo": 76,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "（Ⅰ） 考虑函数 $f(x)=\\ln(1+x)$ 在 $[0,x]$ 上用拉格朗日中值定理： $$\\ln(1+x)-\\ln 1=\\frac{x}{1+\\xi},\\quad 0<\\x",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 77,
+  "siteId": 3924,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数二 / 2013",
+  "siteSrc": "2013年·数二·第20题",
+  "ansCore": "（Ⅰ）最小值为 $f(1)=1$；（Ⅱ）$\\lim\\limits_{n\\to\\infty}x_n=1$ （Ⅰ）$f'(x)=\\dfrac1x-\\dfrac1{x^2}=\\dfrac",
+  "ansSite": "（I）最小值为 $1$；（II）$\\displaystyle\\lim_{n\\to\\infty}x_n=1$",
+  "refs": [
+   "2e9859b431e1f296c8575e47d1f960bc226a84e72e26f0b57823291cc23b1733"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-77_0.webp"
+  ],
+  "sizes": [
+   427746
+  ]
+ },
+ {
+  "coreNo": 78,
+  "siteId": 3925,
+  "match": "fuzzy",
+  "ratio": 0.9429,
+  "sitePath": "历年真题 / 数一 / 2018",
+  "siteSrc": "2018年·数一二三（一19、二21、三19）",
+  "ansCore": "$\\lim\\limits_{n\\to\\infty}x_n=0$ 用数学归纳法证明 $0<x_n\\le x_1$ 且 $x_{n+1}<x_n$。设 $x_n>0$，由 $e^{x_",
+  "ansSite": "$0$",
+  "refs": [
+   "48f95a9542e66b6d8932b0aad7582bd8ad9c25dac59686b306d8049369b97764",
+   "1801b6d11c8e0416fd79ac8e5c395babe9777c0408296a414ae704ee86bec20d"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-78_0.webp",
+   "data/img/zx_site/limit-78_1.webp"
+  ],
+  "sizes": [
+   47602,
+   282160
+  ]
+ },
+ {
+  "coreNo": 79,
+  "siteId": 3993,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 已知极限相关 / 已知极限（存在）确定参数",
+  "siteSrc": "1998年·数二",
+  "ansCore": "$a=1,\\ b=0,\\ c=\\dfrac{1}{2}$ 由 $\\int_{b}^{0}\\frac{\\ln(1+t^{3})}{t}d t=0$ 及 $t\\neq0,\\frac{\\",
+  "ansSite": "$a=1,\\ b=0,\\ c=\\dfrac{1}{2}$",
+  "refs": [
+   "b326263532e4b901e2480b8d025b675b2b7a0818d40ee70c68f40bcfc84c4b22"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-79_0.webp"
+  ],
+  "sizes": [
+   67314
+  ]
+ },
+ {
+  "coreNo": 80,
+  "siteId": 3998,
+  "match": "fuzzy",
+  "ratio": 0.9836,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 已知极限相关 / 已知极限（存在）确定参数",
+  "siteSrc": "2001年·数三·第12题；0.88k·第二章·综合·填空第5题",
+  "ansCore": "$\\frac{1}{2}$ 左边极限：$\\lim_{x\\to\\infty}\\left( \\frac{x + c}{x - c} \\right)^x = e^{\\lim\\limits",
+  "ansSite": "$c=\\dfrac12$。",
+  "refs": [
+   "06b3022be05092ff18c6f379c5d8707c32e4fcd2a7e34173dcda6598e76a27ab"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-80_0.webp"
+  ],
+  "sizes": [
+   27184
+  ]
+ },
+ {
+  "coreNo": 81,
+  "siteId": 3999,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2010",
+  "siteSrc": "2010年·数三·第1题",
+  "ansCore": "C $\\begin{aligned}I&=\\lim_{x\\to0}\\left[\\frac{1}{x}-\\left(\\frac{1}{x}-a\\right)e^x\\right] = ",
+  "ansSite": "C",
+  "refs": [
+   "7eef9e2e91e4a605f5b9927a69fb3e7fd6d5eff031137faab3d6709f75adbf71"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-81_0.webp"
+  ],
+  "sizes": [
+   22000
+  ]
+ },
+ {
+  "coreNo": 82,
+  "siteId": 4002,
+  "match": "fuzzy",
+  "ratio": 0.9123,
+  "sitePath": "历年真题 / 数二 / 2011",
+  "siteSrc": "2011年·数二·第15题",
+  "ansCore": "分两段讨论： (i) $x\\to 0^+$： $$\\int_0^x\\ln(1+t^2)\\,\\mathrm{d}t\\sim\\int_0^x t^2\\,\\mathrm{d}t=\\fra",
+  "ansSite": "$1\\lt\\alpha\\lt3$",
+  "refs": [
+   "2135387ed61e33cf939ceb80c94d7e67af371ec91bcf685db45d1bd991d6c5d3",
+   "02811a3572d3c8fa7d7ec5f196c1661267a13d6dbdc899870f9906a5082079a2"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-82_0.webp",
+   "data/img/zx_site/limit-82_1.webp"
+  ],
+  "sizes": [
+   600430,
+   106096
+  ]
+ },
+ {
+  "coreNo": 83,
+  "siteId": 4003,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2013",
+  "siteSrc": "2013年·数一·第1题",
+  "ansCore": "D （法一）当 $x \\rightarrow 0$ 时， $\\arctan x = x - \\frac{x^{3}}{3} + o(x^{3})$，于是 $0\\neq c=\\lim",
+  "ansSite": "D",
+  "refs": [
+   "83a587b2552d1e56f872e3370742477161ba7e57a1ce70c085f268c6df029823"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-83_0.webp"
+  ],
+  "sizes": [
+   160362
+  ]
+ },
+ {
+  "coreNo": 84,
+  "siteId": 4004,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2018",
+  "siteSrc": "2018年·数一·第9题",
+  "ansCore": "$-2$ 对原极限进行恒等变形，再凑重要极限。$\\lim_{x\\to0}\\left(\\frac{1-\\tan x}{1+\\tan x}\\right)^{\\frac{1}{\\sin ",
+  "ansSite": "$-2$",
+  "refs": [
+   "e697d88dba5a390ae438fe345e141b614752a10c4d77a504c2ae35f5a6ac3d84"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-84_0.webp"
+  ],
+  "sizes": [
+   239886
+  ]
+ },
+ {
+  "coreNo": 85,
+  "siteId": 4007,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2018",
+  "siteSrc": "2018年·数三·第15题",
+  "ansCore": "a=1, b=1 解（法一）令 $t=\\frac{1}{x}$，则 $$ \\lim_{x\\to+\\infty}\\left[\\left(ax+b\\right)\\mathrm{e}^{",
+  "ansSite": "a=1, b=1",
+  "refs": [
+   "0c64dc03ac8e3632972ed3b20521cadfd01afa8a9c779a5f1be4cf512d5f1d85"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-85_0.webp"
+  ],
+  "sizes": [
+   267122
+  ]
+ },
+ {
+  "coreNo": 86,
+  "siteId": 4008,
+  "match": "fuzzy",
+  "ratio": 0.963,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 已知极限相关 / 已知极限（存在）确定参数",
+  "siteSrc": "2024年·数一",
+  "ansCore": "6 $$ \\begin{aligned}I&=\\lim_{x\\rightarrow0}\\frac{e^{\\sin x\\ln (1+ax^{2})}-1}{x^{3}}\\\\&=\\li",
+  "ansSite": "6",
+  "refs": [
+   "80bbff891438a9179a80a65e591ba5d3ca8150b84bc29c83f6ffa2f238c0523d"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-86_0.webp"
+  ],
+  "sizes": [
+   21890
+  ]
+ },
+ {
+  "coreNo": 87,
+  "siteId": 4033,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2021",
+  "siteSrc": "2021年·数三·第17题",
+  "ansCore": "$\\frac{1}{\\pi}\\left(\\frac{1}{e}-e\\right)$ $x\\to0^+$ 时，$\\arctan\\frac1x\\to\\frac\\pi2$，且 $(1+x",
+  "ansSite": "$\\frac{1}{\\pi}\\left(\\frac{1}{e}-e\\right)$",
+  "refs": [
+   "763a691983a2671b12cf69c034da9ec7877f3fa5832d3eb705597a059a655310"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-87_0.webp"
+  ],
+  "sizes": [
+   52924
+  ]
+ },
+ {
+  "coreNo": 88,
+  "siteId": 4042,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 已知极限相关 / 已知一极限，求另一极限",
+  "siteSrc": "2000年·数二",
+  "ansCore": "C 由泰勒展开或等价无穷小： $$\\sin 6x = 6x-\\frac{(6x)^{3}}{6}+o(x^{3}) = 6x-36x^{3}+o(x^{3}).$$ 代入极限式： ",
+  "ansSite": "C",
+  "refs": [
+   "9eb4230a709c7a12bea79a95ca177c6f9874c81ed017307544383ad4a9f74b5c"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-88_0.webp"
+  ],
+  "sizes": [
+   134714
+  ]
+ },
+ {
+  "coreNo": 89,
+  "siteId": 4045,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2016",
+  "siteSrc": "2016年·数三·第9题",
+  "ansCore": "$6$ （法一）由极限的四则运算法则知， $$ \\lim_{x\\to0}(\\sqrt{1+f(x)\\sin2x}-1)=\\lim_{x\\to0}\\frac{\\sqrt{1+f(x)",
+  "ansSite": "$6$",
+  "refs": [
+   "639cae7927529735147c16fdbd2508dc34fe0c5fa4584a505c6b6d47873ae108"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-89_0.webp"
+  ],
+  "sizes": [
+   364728
+  ]
+ },
+ {
+  "coreNo": 90,
+  "siteId": 4047,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2020",
+  "siteSrc": "2020年·数三·第1题",
+  "ansCore": "B 由 $ \\lim_{x\\to a}\\frac{f(x)-a}{x-a}=b $ 可得, $ \\lim_{x\\to a}[f(x)-a]=0 $,即 $ \\lim_{x\\to a",
+  "ansSite": "B",
+  "refs": [
+   "45b660c7822884d9498fd9dd5fcc2bf68799b242fff961841f388e0656aa6459"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-90_0.webp"
+  ],
+  "sizes": [
+   210626
+  ]
+ },
+ {
+  "coreNo": 91,
+  "siteId": 4107,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2022",
+  "siteSrc": "2022年·数一·第1题",
+  "ansCore": "B 当 $x \\to 1$ 时，$\\lim_{x \\to 1} \\ln x = 0$，而 $\\lim_{x \\to 1} \\frac{f(x)}{\\ln x} = 1$，故分子 $",
+  "ansSite": "B",
+  "refs": [
+   "f0cbbe153707b0629fd42d4f3d8b6ddea4769d78b240a2f0014b4ce4e73ce64d"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-91_0.webp"
+  ],
+  "sizes": [
+   297582
+  ]
+ },
+ {
+  "coreNo": 93,
+  "siteId": 4149,
+  "match": "fuzzy",
+  "ratio": 0.9677,
+  "sitePath": "历年真题 / 数三 / 2024",
+  "siteSrc": "2024年·数三·第1题",
+  "ansCore": "D 计算得 $f(-1)=\\displaystyle\\lim_{n\\to\\infty}\\frac{0}{1+n}=0$，$f(1)=\\displaystyle\\lim_{n\\to\\",
+  "ansSite": "D",
+  "refs": [
+   "8762666dcbe7c8954bbb77a5877755aae20e1fe11012fc27d0f237e544486221",
+   "5da78feee9473bf9c5f9fe0b3f4b88763e7bda590b013b9a15c761bb9c607fe2"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-93_0.webp",
+   "data/img/zx_site/limit-93_1.webp"
+  ],
+  "sizes": [
+   307142,
+   19444
+  ]
+ },
+ {
+  "coreNo": 94,
+  "siteId": 4166,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2013",
+  "siteSrc": "2013年·数三·第1题",
+  "ansCore": "D 设 $o(x)=x\\alpha(x)$，$o(x^2)=x^2\\beta(x)$，其中 $\\alpha(x)\\to0,\\beta(x)\\to0$。则 $x\\cdot o(x^2",
+  "ansSite": "D",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 95,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "(C) ①显然成立。②不一定成立，例如 $\\beta=-\\alpha$ 时平方等价但 $\\alpha/\\beta\\to-1$。③由 $\\alpha/\\beta\\to1$ 得 $(\\",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 96,
+  "siteId": 4170,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数二 / 2025",
+  "siteSrc": "2025年·数二·第4题",
+  "ansCore": "(C) 由 $f=o(g)$ 即 $\\frac{f}{g}\\to0$。 (A) $\\frac{f+g}{g}\\to1\\ne0$，错； (B) $\\frac{fg}{f^2}=\\fr",
+  "ansSite": "C",
+  "refs": [
+   "bebc847840e9ba11ce877807c9353c8552ca1ef947675fe4a7b16f63180f7b09"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-96_0.webp"
+  ],
+  "sizes": [
+   1706
+  ]
+ },
+ {
+  "coreNo": 97,
+  "siteId": 10520,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数二 / 2013",
+  "siteSrc": "2013年·数二·第1题",
+  "ansCore": "(C) $$\\lim_{x\\to0}\\frac{x\\sin\\alpha(x)}{x^2}=\\lim_{x\\to0}\\frac{\\cos x-1}{x^2}=-\\frac12.$$ ",
+  "ansSite": "C",
+  "refs": [
+   "bb03a39fac5beb3df22abbd34f5b0a59f8938f93970043d00033068c752549a1"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-97_0.webp"
+  ],
+  "sizes": [
+   367960
+  ]
+ },
+ {
+  "coreNo": 98,
+  "siteId": 4210,
+  "match": "fuzzy",
+  "ratio": 0.9512,
+  "sitePath": "历年真题 / 数二 / 2016",
+  "siteSrc": "2016年·数二·第1题",
+  "ansCore": "(B) 当 $x\\to0^+$ 时，用等价无穷小： $$\\cos\\sqrt{x}-1\\sim-\\frac{(\\sqrt{x})^2}{2}=-\\frac{x}{2}\\ \\Right",
+  "ansSite": "B",
+  "refs": [
+   "baa23b83a8052d81e64690ab39a71dbe677a579e6059ea64a8a23eca5aa8d583"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-98_0.webp"
+  ],
+  "sizes": [
+   255170
+  ]
+ },
+ {
+  "coreNo": 99,
+  "siteId": 4205,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2020",
+  "siteSrc": "2020年·数一二（一1、二1）",
+  "ansCore": "(D) 利用结论：若 $f(x)$ 与 $g(x)$ 在 $x=0$ 某邻域内连续，且当 $x\\to0$ 时 $f(x)$ 是 $m$ 阶无穷小、上极限 $u(x)$ 是 $n$ ",
+  "ansSite": "D",
+  "refs": [
+   "e67f402da4341d9e80de748fbdf4f296ef1a07c90d3afe68b9ad37234a1d27cd"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-99_0.webp"
+  ],
+  "sizes": [
+   47528
+  ]
+ },
+ {
+  "coreNo": 100,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "方法1：用泰勒公式 将 $\\mathrm{e}^x=1+x+\\dfrac{x^2}{2}+\\dfrac{x^3}{6}+o(x^3)$ 代入题设等式整理得 $$1+(B+1)x+(",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 101,
+  "siteId": 4219,
+  "match": "fuzzy",
+  "ratio": 0.9355,
+  "sitePath": "历年真题 / 数二 / 2014",
+  "siteSrc": "2014年·数二·第1题",
+  "ansCore": "当 $x\\to0^{+}$ 时，$\\ln(1+2x)\\sim2x$，$1-\\cos x\\sim\\frac{1}{2}x^{2}$。于是 $$ \\ln^{a}(1+2x)\\sim(2",
+  "ansSite": "B",
+  "refs": [
+   "42b657ca344642bad4a168aac6a5fb4c1e04f1ec6612a4fc6b4bc429fbaba876"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-101_0.webp"
+  ],
+  "sizes": [
+   62838
+  ]
+ },
+ {
+  "coreNo": 102,
+  "siteId": 4226,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 无穷小阶数 / 无穷小 / 确定参数或阶数 / 已知同阶",
+  "siteSrc": "1996年·数一",
+  "ansCore": "C 因 $ F(x) = \\int_{0}^{x} (x^{2} - t^{2}) f(t) dt = x^{2} \\int_{0}^{x} f(t) dt - \\int_{0}^",
+  "ansSite": "C",
+  "refs": [
+   "6dbb8674c9faa81a5987cb432db19df3585317bcb65364eb45784809d681b871",
+   "872faac8cf9c6711c4a457dc40daf37dbe3af5f1b1bb9eeb80cfefc4273c1ff4"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-102_0.webp",
+   "data/img/zx_site/limit-102_1.webp"
+  ],
+  "sizes": [
+   106736,
+   146974
+  ]
+ },
+ {
+  "coreNo": 103,
+  "siteId": 4230,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数一 / 2019",
+  "siteSrc": "2019年·数一二三（一1、二1、三1）",
+  "ansCore": "(C) 由 $\\tan x=x+\\frac13x^3+o(x^3)$ 得 $x-\\tan x=-\\frac13x^3+o(x^3)$，故 $x-\\tan x$ 与 $x^3$ 同阶",
+  "ansSite": "C",
+  "refs": [
+   "30db91066f05d061eb3cd60721c8aeea9c8608c45999b316d89b547660f4a093"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-103_0.webp"
+  ],
+  "sizes": [
+   300862
+  ]
+ },
+ {
+  "coreNo": 104,
+  "siteId": 4231,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 无穷小阶数 / 无穷小 / 确定参数或阶数 / 已知同阶",
+  "siteSrc": "2024年·数三",
+  "ansCore": "3 $$ \\int_{0}^{x} \\frac{(1+t^{2})\\sin t^{2}}{1+\\cos^{2}t} dt \\sim \\int_{0}^{x} \\frac{t^{2}",
+  "ansSite": "3",
+  "refs": [
+   "6a06aa6a514acab5858e531adee5ad42672f7ef3d56b27150bfc9d45c47e6b6a"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-104_0.webp"
+  ],
+  "sizes": [
+   10550
+  ]
+ },
+ {
+  "coreNo": 105,
+  "siteId": 4190,
+  "match": "fuzzy",
+  "ratio": 0.9818,
+  "sitePath": "历年真题 / 数二 / 2013",
+  "siteSrc": "2013年·数二三（二15、三15）",
+  "ansCore": "$n=2,\\ a=7$ $$1-\\cos x\\cos2x\\cos3x =(1-\\cos x)+\\cos x(1-\\cos2x)+\\cos x\\cos2x(1-\\cos3x).$$ ",
+  "ansSite": "$a=7,\\ n=2$",
+  "refs": [
+   "4fecef33fdf4c74111fce62925fa772598069f62f322256c53715709d8978799"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-105_0.webp"
+  ],
+  "sizes": [
+   94996
+  ]
+ },
+ {
+  "coreNo": 106,
+  "siteId": 4185,
+  "match": "fuzzy",
+  "ratio": 0.9877,
+  "sitePath": "历年真题 / 数一 / 2015",
+  "siteSrc": "2015年·数一二三（一15、二15、三15）",
+  "ansCore": "$a=-1,\\ b=-\\dfrac12,\\ k=-\\dfrac13$ $$\\ln(1+x)=x-\\frac{x^2}{2}+\\frac{x^3}{3}+o(x^3),\\qquad ",
+  "ansSite": "$a=-1,\\ b=-\\dfrac12,\\ k=-\\dfrac13$",
+  "refs": [
+   "379c79cf96ea36774416beddf5e80b520bb7c40a45c29232a73e67dde1f134e2"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-106_0.webp"
+  ],
+  "sizes": [
+   48872
+  ]
+ },
+ {
+  "coreNo": 107,
+  "siteId": 4186,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2020",
+  "siteSrc": "2020年·数三·第15题",
+  "ansCore": "$a=1,\\ b=-\\dfrac{e}{2}$ 由等价无穷小定义， $ a>0,b\\neq0 $。计算极限： $ \\lim_{n\\rightarrow\\infty}\\frac{\\l",
+  "ansSite": "$a=1,\\ b=-\\dfrac{e}{2}$",
+  "refs": [
+   "b3bc3ee4c5e292e730a6e2bd3e86419f64dc6a63c4af56585106117e257b2aa8"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-107_0.webp"
+  ],
+  "sizes": [
+   235364
+  ]
+ },
+ {
+  "coreNo": 108,
+  "siteId": 4180,
+  "match": "fuzzy",
+  "ratio": 0.9841,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 无穷小阶数 / 无穷小 / 确定参数或阶数 / 已知等价",
+  "siteSrc": "2023年·数一二",
+  "ansCore": "$-2$ $\\ln(1+x)=x-\\frac{x^2}{2}+\\frac{x^3}{3}+o(x^3)$，故 $f(x)=(a+1)x+\\left(b-\\frac12\\right)",
+  "ansSite": "$-2$",
+  "refs": [
+   "f1587a989a2bffa261e229c9f2dce18f266e69b75298bedc26219a0a4ac0a3aa"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-108_0.webp"
+  ],
+  "sizes": [
+   123204
+  ]
+ },
+ {
+  "coreNo": 109,
+  "siteId": 7980,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数二 / 2026",
+  "siteSrc": "2026年·数二·第1题",
+  "ansCore": "(A) 当 $x\\to0$ 时，$\\sqrt[3]{1+x^2}-1\\sim\\dfrac13x^2$，而 $\\arcsin x=x+\\dfrac{x^3}{6}+o(x^3)$，故",
+  "ansSite": "A",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 110,
+  "siteId": 4273,
+  "match": "siteId",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 无穷小阶数 / 无穷大 / 无界与无穷大",
+  "siteSrc": "1993年·数二；0.88k·第一章·基础·选择第5题",
+  "ansCore": "D 当 $x \\to 0$ 时，$\\frac{1}{x^2}\\sin\\frac{1}{x}$ 是无界变量，但不是无穷大。 这是一个非常经典的分析学辨析题。为了严谨地说明这一点，我们",
+  "ansSite": "D",
+  "refs": [
+   "943101aa0d43fd4b4dd58490e07109c49d46098b70d8a0038d6a3c488f01e882"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-110_0.webp"
+  ],
+  "sizes": [
+   133698
+  ]
+ },
+ {
+  "coreNo": 111,
+  "siteId": 4274,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "历年真题 / 数三 / 2010",
+  "siteSrc": "2010年·数三·第4题",
+  "ansCore": "C 当 $x\\to+infty$ 时，幂函数增长快于任意对数幂，指数函数增长快于任意幂函数，因此 $$ \\ln^{10}x\\lt x\\lt e^{x/10} $$ 对充分大的 $x",
+  "ansSite": "C",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 388,
+  "siteId": 11053,
+  "match": "fuzzy",
+  "ratio": 0.9483,
+  "sitePath": "历年真题 / 数二 / 2010",
+  "siteSrc": "2010年·数一二三（一17、二16、三18）",
+  "ansCore": "（I）当 $0<t<1$ 时 $0<\\ln(1+t)<t$，故 $[\\ln(1+t)]^{n}<t^{n}$，两边乘正的 $|\\ln t|$ 后积分，得 $$\\int_{0}^{1",
+  "ansSite": "（I） $$ \\int_0^1|\\ln t|\\,[\\ln(1+t)]^n\\,\\mathrm{d}t <\\int_0^1t^n|\\ln t|\\,\\mathrm{d}t; $$ （II",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 609,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "（1）$\\frac12$；（2）$-\\frac12$ (1) $$ \\begin{aligned} \\lim_{x\\to+\\infty}\\frac{\\arctan2x-\\arcta",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 610,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "（1）$1$；（2）$-1$；（3）$2$ 先记 $$ \\sqrt{1+x}-\\mathrm e^x\\sim-\\frac{x}{2},\\qquad \\tan x-\\sin x\\si",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 611,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "由于 $$ \\lim_{x\\to+\\infty}\\frac{x}{\\ln\\left(e^{x}+x^{3}\\right)}\\xlongequal{ 洛必达 }\\lim_{x\\to+",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 612,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "分子分母同除以 $x^{2}\\mathrm{e}^{2x}$： $$ I=\\lim_{x\\to+\\infty}\\frac{1}{\\frac{1}{x^{2}\\mathrm{e}^{",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 613,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "提取 $n$ 的幂次： $$ I=\\lim_{n\\to\\infty}\\sqrt{n}\\cdot\\sqrt{n}\\left(\\sqrt[4]{1+\\frac{1}{n^{2}}}-\\",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 614,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "（I）$-\\frac{1}{2}$；（II）$e^{\\frac{1}{2}}$ 记 $a=\\ln\\left(x+\\sqrt{1+x^2}\\right)$，$b=\\ln(1+x)$。",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 615,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$e$ 设原极限为 $L$。取对数，得 $$ \\ln L=\\lim_{x\\to\\infty}\\frac{\\ln(e^{x^2}+x^3)}{x^2}=\\lim_{x\\to\\inft",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 616,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "通分： $$ \\text{原式}=\\lim_{x\\to a}\\frac{f(x)-f(a)-f^{\\prime}(a)(x-a)}{f^{\\prime}(a)(x-a)\\left[",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 617,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "凑出最接近的整数倍 $n\\pi$（$\\sin$ 的周期为 $2\\pi$，加减 $n\\pi$ 只差一个符号，平方后消失）： $$ \\sin^{2}\\!\\left(\\pi\\sqrt{n",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 618,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$\\frac15$ 方法一： $$ \\begin{aligned} \\lim_{x \\to 0} \\frac{\\int_{0}^{x} t f(x-t) \\, dt}{x \\int",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 619,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "（I）两积分等价；（II）$1$；（III）$\\dfrac32$ (I) $$ \\lim_{x\\to x_{0}}\\frac{\\int_{0}^{\\varphi(x)}f(t)dt",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 620,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$1$ 解 $\\int_{0}^{2x} \\left|1 - \\frac{t}{x}\\right| \\sin t \\, dt \\xlongequal{\\frac{t}{x} = u",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 621,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "（Ⅰ）$\\dfrac{16}{15}$；（Ⅱ）$\\dfrac{8}{15}$ 解（Ⅰ）一方面， $$ \\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{k=1}^",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 622,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "（1）$2\\ln2-\\ln3$；（2）$\\ln3-\\ln2$ (1) $$ \\begin{aligned}\\lim_{n\\rightarrow\\infty}\\sum_{i=n}^{",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 623,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "（1）$\\dfrac{1}{2}\\ln3$；（2）$\\dfrac{256}{\\mathrm{e}^{3}}$；（3）$\\mathrm{e}^{2\\ln5-4+2\\arctan2}$",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 624,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "两问都化为定积分定义。 (1) 把因子 $\\frac{1}{n}$ 提出，参数改写为 $\\left(\\frac{i}{n}-\\frac{1}{2n}\\right)\\frac{\\pi",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 625,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "四个和式都是二重积分和。把每个小矩形 $\\Delta\\sigma_{ij}$ 与求和范围翻译成积分区域： $$ D_{1}=\\{(x,y):x\\geqslant0,\\ y\\geqs",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 626,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "（I）$x-\\dfrac12x^{2}<\\ln(1+x)<x$（$x>0$）；（II）$\\sqrt{\\mathrm e}$ （I）证明不等式 先证右半部分 $\\ln(1+x)<x$",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 627,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "(1) $a=-2e^{2}, n=2$; (2) $a=-\\frac{9}{2}e^{3}, n=2$ (1) $$ \\begin{aligned}&\\lim_{x\\to0}\\f",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 628,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "把初始条件代入方程及其逐次导数，求 $y$ 在 $x=0$ 处的高阶导数。 由 $y(0)=0$，$y'(0)=1$ 代入原方程得 $$ y''(0)=1-y'(0)=0. $$ ",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 629,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$a=-2,\\ b=2$ 分别计算左右极限。当 $x\\to0^{+}$ 时，$[x]=0$， $$ \\begin{aligned}\\lim_{x\\rightarrow0^{+}}\\",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 630,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "B 因为 $\\lim_{x\\to+\\infty}e^{x}=+\\infty$，而极限存在，必有 $\\lim_{x\\to+\\infty}\\left(\\int_{0}^{\\sqrt{x",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 631,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "把根式按 $x\\to\\infty$ 展开（提出 $-x^{2}$，用 $\\frac{1}{x^{6}}\\to0$ 的二项式展开）： $$ \\sqrt[3]{1-x^{6}}=-x^",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 632,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "把第二项提出 $x^{2}$ 与第一项括号对比：若 $n\\neq6$，两项主项阶数不同，极限将为 $\\infty$ 而不存在，故 $n=6$。 令 $x=\\frac1t$，把无穷远",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 633,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$\\theta=k\\pi+\\dfrac{\\pi}{2}\\quad(k=0,\\pm1,\\cdots)$ $$ \\begin{aligned}\\lim_{x\\to0}\\int_{-x}",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 634,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$a=\\mathrm{e},\\ b=\\dfrac{1}{2}$ $$ \\begin{aligned}&\\lim_{x\\rightarrow+\\infty}\\frac{1}{x}\\i",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 635,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$a=\\pm1,\\ b=1$；该极限为 $\\dfrac{1}{6}$ 由于 $\\lim_{x\\to0}x^{4}=0$，故 $\\lim_{x\\to0}\\left[\\cos(a\\si",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 636,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$\\dfrac{1}{2}\\ln a$ 由已知极限及等价无穷小 $\\ln(1+x)\\sim x(x\\to0)$ 和 $a^x-1\\sim x\\ln a(x\\to0)$，可得 $\\l",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 637,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$-\\frac{1}{2}$ 由 $$ \\lim_{x\\to2a}\\frac{f(x)}{x-2a}=1,\\qquad \\lim_{x\\to4a}\\frac{f(x)}{x-4a}",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 638,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "由 $$ \\begin{aligned}\\lim_{x\\rightarrow0}\\frac{\\ln\\left(f(x+2)+e^{x^{2}}\\right)}{1-\\cos x}&",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 640,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$x=0$；$y=x+1$；$y=-x-1$ 当 $x\\to0^+$ 时，$e^{1/x}\\sqrt{1+x^2}\\to+\\infty$，故 $x=0$ 为铅直渐近线。无水平渐近线",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 641,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "把 $x=0$ 代入积分方程，与 $f(0)=f'(0)=0$ 相符。两边对 $x$ 求导得 $$ f(x)+2f'(x)+f''(x)=\\mathrm{e}^{-x}\\left(",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 860,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$-\\dfrac{1}{6}$ 当 $x\\to 0$ 时，$\\arctan x=x-\\dfrac{x^{3}}{3}+o(x^{3})$，$\\ln(1+2x^{3})\\sim 2x",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 863,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "答案为 $\\dfrac{3}{4}$。 由题设， $$\\lim_{x\\to 0}\\frac{\\beta(x)}{\\alpha(x)}=\\lim_{x\\to 0}\\frac{\\sqr",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 906,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$-\\dfrac{\\sqrt{2}}{6}$ 分子有理化： $$\\frac{\\sqrt{3-x}-\\sqrt{1+x}}{(x-1)(x+2)}\\cdot\\frac{\\sqrt{3",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 913,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "答案为 $0$。 本题属于确定由极限定义的函数的连续性与间断点。对不同的 $x$，先求极限的方法得出 $f(x)$ 的表达式，再讨论 $f(x)$ 的间断点。 由 $f(x)=\\l",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 985,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "A $f(x)=x-\\sin ax,g(x)=x^{2}\\ln(1-bx)$ 为等价无穷小，则 $$\\lim_{x\\to 0}\\frac{f(x)}{g(x)}=\\lim_{x\\t",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 123,
+  "siteId": 4087,
+  "match": "fuzzy",
+  "ratio": 0.9011,
+  "sitePath": "历年真题 / 数二 / 2025",
+  "siteSrc": "2025年·数二三（二18、三18）",
+  "ansCore": "$f'(0)=5$ 分母 $\\ln(1+x)+\\ln(1-x)=\\ln(1-x^2)\\sim-x^2$。 $\\lim\\limits_{x\\to0}\\frac{xf(x)-e^{2\\",
+  "ansSite": "$f'(0)=5$",
+  "refs": [
+   "a00663060a0d0d454c5d46109b2a27af77fb2174908988239f8e494676765432"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-123_0.webp"
+  ],
+  "sizes": [
+   122110
+  ]
+ },
+ {
+  "coreNo": 130,
+  "siteId": 1358,
+  "match": "fuzzy",
+  "ratio": 0.9822,
+  "sitePath": "历年真题 / 数二 / 2025",
+  "siteSrc": "2025年·数二·第7题；1k·26版·第三章·强化·第24题",
+  "ansCore": "(D) ① 存在 $\\Rightarrow$ 分子 $\\to0$，$f(0)\\ge0$；若 $f(0)>0$ 邻域内 $f>0$ 直接可导；若 $f(0)=0$ 设极限为 $A$，",
+  "ansSite": "D",
+  "refs": [
+   "465d28d0d9d14cb2dcbb261e04ab3dd12c9bd19126a9169151ee02c4c0f08e31",
+   "4c429b86adfbb5185f241be08a4761575ac0abcc20509bd9bf659f4c52437e15",
+   "17afcf840b5b21262f9001978695f730bf58640635acd30c909dc965d9fe5383"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-130_0.webp",
+   "data/img/zx_site/limit-130_1.webp",
+   "data/img/zx_site/limit-130_2.webp"
+  ],
+  "sizes": [
+   88094,
+   131710,
+   133074
+  ]
+ },
+ {
+  "coreNo": 192,
+  "siteId": 1670,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 一元微分 / 导数应用 / 渐近线 / 含幂/指函数",
+  "siteSrc": "1991年·数一；0.88k·第二章·基础·选择第23题",
+  "ansCore": "D 依题设有 $ \\lim_{x\\to\\infty}y=\\lim_{x\\to\\infty}\\frac{1+\\mathrm{e}^{-x^{2}}}{1-\\mathrm{e}^{-x",
+  "ansSite": "D",
+  "refs": [
+   "f3e41077e0670aec3681c9e130e49f509b122163d25393c7ba62f3652dc09073"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-192_0.webp"
+  ],
+  "sizes": [
+   54492
+  ]
+ },
+ {
+  "coreNo": 196,
+  "siteId": 1687,
+  "match": "fuzzy",
+  "ratio": 1.0,
+  "sitePath": "高等数学 / 函数极限与连续 / 极限 / 渐近线",
+  "siteSrc": "1989年·数一二",
+  "ansCore": "A 判断水平渐近线： $ \\lim_{x \\to \\infty} x \\sin \\frac{1}{x} = \\lim_{x \\to \\infty} \\frac{\\sin \\frac",
+  "ansSite": "A",
+  "refs": [
+   "62b41ff743d157baea696951a377e56962021261781fb35b6eecd9118c938452",
+   "19f3bfc910d409943878b41e0e16d11696717355ee068da8d1a41b7ed9354ef5"
+  ],
+  "paths": [
+   "data/img/zx_site/limit-196_0.webp",
+   "data/img/zx_site/limit-196_1.webp"
+  ],
+  "sizes": [
+   154058,
+   76818
+  ]
+ },
+ {
+  "coreNo": 672,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "$A=-\\frac{e}{2},\\quad B=\\frac{11e}{24}$ 先取对数： $$ \\ln f(x)=\\frac{\\ln(1+x)}{x}=1-\\frac{x}{2}",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 687,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "D 由 $ \\lim_{x\\to+\\infty}e^{x}[1+x+f(x)]=\\lim_{x\\to+\\infty}\\frac{1+x+f(x)}{e^{-x}} $ 存在，知 $",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ },
+ {
+  "coreNo": 691,
+  "siteId": null,
+  "match": null,
+  "ratio": 0.0,
+  "sitePath": null,
+  "siteSrc": null,
+  "ansCore": "（I）$\\mathrm{e}^{-1}$；（II）$1$ （I）方法一：令 $$ x_{n}=\\frac{\\sqrt[n]{n!}}{n}=\\sqrt[n]{\\frac{1}{n}",
+  "ansSite": "",
+  "refs": [],
+  "paths": [],
+  "sizes": []
+ }
+]
